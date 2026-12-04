@@ -21,7 +21,7 @@
 },
 "\"Nie są już w stanie opłacać rachunków\". W Belgii trwa strajk": {
 "ko": "“그들은 더 이상 청구서를 지불할 수 없습니다.” 벨기에에서 파업이 발생했습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "\"Respektlose\" Forderungen: IG Metall zeigt VW-Arbeitgebern vor Tarifrunde die kalte Schulter": {
 "ko": "“무례한” 요구: IG Metall은 단체 교섭 전에 폭스바겐 고용주에게 냉담한 태도를 취합니다.",
@@ -97,7 +97,7 @@
 },
 "'Carbon-negative' Panama takes on oil powers at UN climate summit": {
 "ko": "'탄소 부정적' 파나마, UN 기후 정상회담에서 석유 강국과 맞붙다",
-"last": "2026-11-23"
+"last": "2026-12-05"
 },
 "'Committed To European Integration': Student List's Srdanovic On Serbia's Post-Vucic Future": {
 "ko": "'유럽 통합에 전념': 세르비아의 Vucic 이후 미래에 대한 Student List의 Srdanovic",
@@ -273,7 +273,7 @@
 },
 "'Sharp rise' in cyclosporiasis cases in UK linked to Mexico travel. Here's what to know": {
 "ko": "멕시코 여행과 관련된 영국의 cyclosporiasis 사례의 '급격한 증가'. 알아두어야 할 사항",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "'Storm Chloe' poised to hit Scotland as fresh wind warning issued days after Boelo": {
 "ko": "보엘로 이후 며칠 만에 신선한 바람 경고가 발령되면서 '폭풍 클로이'가 스코틀랜드를 강타할 예정",
@@ -311,13 +311,9 @@
 "ko": "'예상치 못한' 거대 철도는 '미국의 모든 시민'에게 위험을 안겨준다. 노조는 대륙 횡단 합병을 앞두고 경고했다.",
 "last": "2026-11-23"
 },
-"'United in grief': Canadian Prime Minister leads moment of silence for those killed, injured in military base explosion": {
-"ko": "'슬픔에 찬 단결': 캐나다 총리는 군 기지 폭발로 사망하고 부상당한 사람들을 위해 침묵의 순간을 이끌고 있습니다.",
-"last": "2026-10-20"
-},
 "'Very Scary' Magnitude-5.3 Earthquake Hits Off Mackay, Australia": {
 "ko": "호주 맥케이에서 '매우 무서운' 규모 5.3 지진 발생",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "'Warmth from Poland for Kyiv': solidarity stronger than war": {
 "ko": "'키예프를 위한 폴란드의 온기': 전쟁보다 강한 연대",
@@ -402,6 +398,10 @@
 "100% học viên lớp bồi dưỡng nghiệp vụ cho Công đoàn Lào đạt loại giỏi, xuất sắc": {
 "ko": "라오스 노동조합 전문교육반 수강생 100% 우수,우수 성적 획득",
 "last": "2026-10-25"
+},
+"10th session of China-Australia High Level Dialogue held in Sydney": {
+"ko": "제10차 중국-호주 고위급 회담 시드니에서 개최",
+"last": "2026-12-05"
 },
 "11 Hanoi-based museums, heritage sites to offer free admission on Vietnam Culture Day": {
 "ko": "베트남 문화의 날에 하노이 소재 11개 박물관, 유적지 무료 입장 제공",
@@ -727,13 +727,13 @@
 "ko": "구름 저항이 가장 낮은 미쉐린 타이어 4개",
 "last": "2026-11-23"
 },
-"4 dead, 39 injured in explosion at Canadian military training base": {
-"ko": "캐나다 군사 훈련 기지에서 폭발로 4명 사망, 39명 부상",
-"last": "2026-10-20"
-},
 "4 explosions in Rotterdam-area day after shootings; Silent march for killed 19-year-old": {
 "ko": "총격 사건 다음날 로테르담 지역에서 4건의 폭발; 살해된 19세 소년을 위한 침묵의 행진",
 "last": "2026-11-11"
+},
+"4 killed, 23 injured in Russian drone attacks on Kyiv, including shopping center": {
+"ko": "키예프, 쇼핑센터 등 러시아 드론 공격으로 4명 사망, 23명 부상",
+"last": "2026-12-05"
 },
 "4.4-magnitude earthquake recorded in Morocco’s Azilal province": {
 "ko": "모로코 아질랄 지방에서 규모 4.4 지진이 기록됐다.",
@@ -857,7 +857,7 @@
 },
 "7 injured after sewer work triggers New Taipei gas blast": {
 "ko": "하수구 공사로 7명 부상 신베이 가스폭발",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "7 new rail freight carriers operationg in Austria": {
 "ko": "오스트리아에서 운영되는 7개의 새로운 철도 화물 운송업체",
@@ -866,6 +866,10 @@
 "7-0: Dumfries stars in the Netherlands' rout of Greece": {
 "ko": "7-0: 덤프리스, 네덜란드의 그리스 대패에 성공",
 "last": "2026-11-26"
+},
+"75 Years of IOM: Austria a Partner from the very beginning": {
+"ko": "IOM 75주년: 오스트리아는 처음부터 파트너였습니다.",
+"last": "2026-12-05"
 },
 "8,500-year-old settlement discovered in Egypt’s Western Desert": {
 "ko": "이집트 서부 사막에서 8,500년 된 정착지 발견",
@@ -910,6 +914,10 @@
 "A 7.0 earthquake hits China’s Tibet, killing 16 and injuring 32": {
 "ko": "중국 티베트에서 규모 7.0의 지진이 발생해 16명이 사망하고 32명이 부상당했다.",
 "last": "2026-10-26"
+},
+"A 70% plunge: What is behind Stellantis' stock price collapse?": {
+"ko": "70% 급락: 스텔란티스 주가 폭락의 원인은 무엇일까?",
+"last": "2026-12-05"
 },
 "A Breach in the Firewall: What Now for the AfD and Germany?": {
 "ko": "방화벽 침해: AfD와 독일은 이제 어떻게 되는가?",
@@ -975,10 +983,6 @@
 "ko": "일본을 위한 국가 정보 전략: 다카이치 정권, 국가 최초의 문서 초안 작성",
 "last": "2026-11-02"
 },
-"A National Vision Crisis? The US Now Ranks Alongside Poland and Romania for Eye Health Risks": {
-"ko": "국가 비전 위기? 미국은 현재 눈 건강 위험에 대해 폴란드와 루마니아와 함께 순위를 매기고 있습니다.",
-"last": "2026-10-20"
-},
 "A Runoff Election That Will Be Felt Way Beyond Brazil’s Borders": {
 "ko": "브라질 국경 너머에서도 느낄 수 있는 결선투표",
 "last": "2026-10-23"
@@ -1001,7 +1005,7 @@
 },
 "A Vendôme, les salariés de Bosch en grève illimitée face à l’avenir incertain de leur usine": {
 "ko": "Vendôme에서 보쉬 직원들은 공장의 불확실한 미래에 맞서 무기한 파업에 돌입했습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "A Wild Tiger in Thailand Has Had 9 Cubs, and Now She’s a Grandmother Too": {
 "ko": "태국의 야생 호랑이가 새끼 9마리를 낳았고 이제 그녀도 할머니가 되었습니다",
@@ -1187,6 +1191,10 @@
 "ko": "AI IP 보호 싱가포르: 창업자의 예산, 일정 및 운영 계획",
 "last": "2026-11-30"
 },
+"AI becomes the new engine of Vietnam’s tourism growth": {
+"ko": "AI가 베트남 관광 성장의 새로운 엔진이 된다",
+"last": "2026-12-05"
+},
 "AI boom could pose systemic financial risks, Romanian central bank official warns": {
 "ko": "AI 붐이 시스템적 금융 위험을 초래할 수 있다고 루마니아 중앙은행 관계자가 경고",
 "last": "2026-11-20"
@@ -1281,7 +1289,7 @@
 },
 "APTOPIX Russia Ukraine War": {
 "ko": "APTOPIX 러시아 우크라이나 전쟁",
-"last": "2026-12-03"
+"last": "2026-12-05"
 },
 "ARRESTS LOOM OVER SNS VOTE-BUYING SCHEME: Criminal complaints filed in Austria following revelations of election manipulation!": {
 "ko": "SNS 투표 구매 계획에 대한 체포: 선거 조작 폭로 이후 오스트리아에서 형사 고발이 접수되었습니다!",
@@ -1449,7 +1457,7 @@
 },
 "Aeroporturile unei țări europene vor fi paralizate luni de o grevă generală. Aproape toate zborurile, anulate": {
 "ko": "월요일 총파업으로 유럽 국가의 공항이 마비될 예정이다. 거의 모든 항공편이 취소되었습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "AfD leader Chrupalla says corporate Germany increasingly open to contacts with party": {
 "ko": "AfD 지도자 흐루팔라(Chrupalla)는 독일 기업이 당과의 접촉에 점점 더 개방적이라고 말했습니다.",
@@ -1501,7 +1509,7 @@
 },
 "After Nepal-China flood, rescuers race to reach survivors": {
 "ko": "네팔-중국 홍수 이후 구조대원들이 생존자들에게 다가가기 위해 분투하고 있습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "After Orbán and Vučić’s Fall, Could Slovakia’s Robert Fico Be Next?": {
 "ko": "오르반과 부치치의 몰락 이후 슬로바키아의 로베르트 피코가 다음 차례가 될 수 있을까?",
@@ -1595,6 +1603,10 @@
 "ko": "연령은 폴란드의 1차 진료 이용 및 만족도와 연관되어 있습니다.",
 "last": "2026-11-26"
 },
+"Aglomeraciones y largas colas en El Prat por la huelga de vigilantes de seguridad": {
+"ko": "경비원 파업으로 인해 엘프라트에는 인파와 긴 줄이 늘어서 있다",
+"last": "2026-12-05"
+},
 "Agony and anger after steel plant blast kills 17 in Turkey": {
 "ko": "터키 철강공장 폭발로 인한 고통과 분노로 17명 사망",
 "last": "2026-11-11"
@@ -1602,6 +1614,10 @@
 "Agreement of the Albanian parties from the south of Serbia again with Kurti: Redzepi remains at the head of the National Council of Albanians": {
 "ko": "세르비아 남부의 알바니아 정당과 Kurti의 합의: Redzepi는 알바니아 국가 협의회 의장으로 남아 있습니다.",
 "last": "2026-11-30"
+},
+"Air Cairo expands cooperation to boost Egypt-Greece tourism and connectivity - Urban & Transport - Egypt": {
+"ko": "에어카이로, 이집트-그리스 관광 및 연결성 강화를 위한 협력 확대 - 도시 및 교통 - 이집트",
+"last": "2026-12-05"
 },
 "Air Canada’s Charleston exit is part of a much bigger pullback": {
 "ko": "에어캐나다의 찰스턴 출구는 훨씬 더 큰 하락세의 일부이다",
@@ -1695,10 +1711,6 @@
 "ko": "캐나다가 기후 조치를 완화함에 따라 앨버타 가스 플레어링이 다시 증가하고 있습니다.",
 "last": "2026-11-25"
 },
-"Alberta voters reject a move toward independence in referendum backing Canadian unity": {
-"ko": "앨버타 유권자들은 캐나다 통일을 지지하는 국민투표에서 독립을 향한 움직임을 거부합니다.",
-"last": "2026-10-20"
-},
 "Alberta voters reject independence from Canada in victory for Carney": {
 "ko": "앨버타 유권자들은 카니의 승리로 캐나다로부터의 독립을 거부합니다.",
 "last": "2026-10-21"
@@ -1733,7 +1745,7 @@
 },
 "Algae bloom off Mexico's coast scares away tourists": {
 "ko": "멕시코 해안에 조류가 피어 관광객을 겁에 질리게 한다",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Algeria accuses France of mistreating detained consular official": {
 "ko": "알제리, 프랑스가 구금된 영사관 직원을 학대했다고 비난",
@@ -1817,7 +1829,7 @@
 },
 "Aláírták a béralkut - Ennyivel nő jövőre a minimálbér": {
 "ko": "임금교섭 타결 - 내년부터 최저임금 이만큼 인상",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Am Montag drohen erneut Busausfälle im Kreis Plön: Ver.di ruft zu Warnstreiks auf": {
 "ko": "월요일 플뢴(Plön) 지역에서 버스가 다시 취소될 위험이 있습니다. Ver.di는 경고 파업을 촉구하고 있습니다.",
@@ -1838,6 +1850,10 @@
 "Amazon ekipler genelinde 1.000’den az işten çıkarma yaptı": {
 "ko": "Amazon, 팀 전체에서 1,000명 미만의 일자리 감축",
 "last": "2026-10-22"
+},
+"Amazon'da işten çıkarma dalgası: Yüzlerce çalışanın görevine son verilecek": {
+"ko": "아마존 정리해고 물결: 수백 명의 직원이 해고될 것이다",
+"last": "2026-12-05"
 },
 "Amazon'da yeni işten çıkarma dalgası: Birçok birim etkilendi": {
 "ko": "Amazon의 새로운 해고 물결: 많은 부서가 영향을 받음",
@@ -1973,7 +1989,7 @@
 },
 "An Asian bat has reached Austria: Could DNA reveal whether it's already in Germany?": {
 "ko": "아시아 박쥐가 오스트리아에 도달했습니다. DNA가 그것이 이미 독일에 있는지 여부를 밝힐 수 있습니까?",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "An Assessment of Research Needs and Awareness Among First-Year Postgraduate Trainees at Qassim Health Cluster, Saudi Arabia": {
 "ko": "사우디아라비아 Qassim Health Cluster 대학원 연수생 1년차의 연구 요구 및 인식 평가",
@@ -2337,11 +2353,11 @@
 },
 "Arintia Group, Dielco, Toyota and ZEMobility Chart the Route for Transportation Electrification in Colombia toward 2027": {
 "ko": "Arintia Group, Dielco, Toyota 및 ZEMobility는 2027년까지 콜롬비아의 교통 전기화 경로를 계획합니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Armed men take hostages in Cartagena, one of Colombia's top tourist destinations": {
 "ko": "콜롬비아 최고의 관광지 중 하나인 카르타헤나에서 무장한 남성들이 인질을 잡았습니다.",
-"last": "2026-12-02"
+"last": "2026-12-05"
 },
 "Armenia and Panama express readiness to deepen environmental cooperation": {
 "ko": "아르메니아와 파나마, 환경 협력 심화 의지 표명",
@@ -2411,6 +2427,10 @@
 "ko": "UAE 노동법 120조: 더 이상 적용되지 않는 이유와 44조의 내용",
 "last": "2026-12-04"
 },
+"Article 88 Of The UAE Labour Law: Working For Another Employer During Leave, Then And Now": {
+"ko": "UAE 노동법 88조: 휴가 기간 동안 다른 고용주를 위해 일하는 경우와 현재",
+"last": "2026-12-05"
+},
 "Article | Australia tries to manage data center tensions: ‘That means bringing your own energy’": {
 "ko": "기사 | 호주는 데이터 센터 긴장을 관리하려고 노력합니다. '그것은 자신의 에너지를 가져오는 것을 의미합니다'",
 "last": "2026-11-11"
@@ -2459,10 +2479,6 @@
 "ko": "유럽의 우파가 전진하면서 독일의 AfD는 반유로의 뿌리를 다시 생각하게 되었습니다.",
 "last": "2026-11-03"
 },
-"As Flood Risks Increase, Most Americans Still Don't Have Insurance for It (Interactive Map)": {
-"ko": "홍수 위험이 증가함에 따라 대부분의 미국인들은 여전히 그것에 대한 보험을 가지고 있지 않습니다 (대화 형지도)",
-"last": "2026-10-20"
-},
 "As Houthis strike Riyadh, Saudi Arabia confronts the costs of U.S. war on Iran": {
 "ko": "후티 반군이 리야드를 공격하면서 사우디아라비아는 미국의 이란 전쟁 비용에 직면하게 되었습니다.",
 "last": "2026-10-26"
@@ -2501,7 +2517,7 @@
 },
 "As Spain’s far right eyes power, millions of migrants fear for their future": {
 "ko": "스페인 극우 세력, 수백만 명의 이주민이 미래를 두려워하다",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "As Trump basks in summit pomp, China's Xi strengthens his hand": {
 "ko": "트럼프가 정상회담의 화려함을 즐기자 중국 시은 손을 강화했다",
@@ -2577,7 +2593,7 @@
 },
 "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine": {
 "ko": "공기 중의 석면: 러시아의 공습으로 우크라이나의 숨겨진 건강 위기에 대한 우려가 촉발됨",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Asean Secretariat Backs Singapore's 2027 Chairmanship": {
 "ko": "아세안 사무국, 싱가포르의 2027년 의장직 지지",
@@ -2739,6 +2755,10 @@
 "ko": "콜롬비아 남서부에서 버스가 전복돼 최소 6명이 숨지고 11명이 부상당했다.",
 "last": "2026-11-18"
 },
+"At least 62 killed in Indonesia's Papua riots since Tuesday, police say": {
+"ko": "화요일 이후 인도네시아 파푸아 폭동으로 최소 62명이 사망했다고 경찰이 밝혔습니다.",
+"last": "2026-12-05"
+},
 "At least 64 killed in train collision on high-speed line in Spain": {
 "ko": "스페인 고속철도 열차 충돌로 최소 64명 사망",
 "last": "2026-10-30"
@@ -2758,10 +2778,6 @@
 "At least five killed, several others injured in shooting in Poland": {
 "ko": "폴란드에서 총격 사건이 발생해 최소 5명이 숨지고 여러 명이 부상당했다.",
 "last": "2026-11-10"
-},
-"At least four people die as floods sweep eastern Spain": {
-"ko": "홍수가 스페인 동부를 휩쓸면서 최소 4명이 사망합니다.",
-"last": "2026-10-20"
 },
 "At least four people killed as Russia and Ukraine trade strikes overnight": {
 "ko": "러시아와 우크라이나가 밤새 무역 파업으로 최소 4명이 사망했다.",
@@ -2861,7 +2877,7 @@
 },
 "Australia 'flirting with recession' but some feel they're already in one": {
 "ko": "호주는 경기 침체에 시달렸지만 일부는 이미 경기 침체에 빠졌다고 느낍니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Australia 21-43 New Zealand | Second Bledisloe Cup Test highlights": {
 "ko": "호주 21-43 뉴질랜드 | 두 번째 Bledisloe 컵 테스트 하이라이트",
@@ -3019,6 +3035,10 @@
 "ko": "호주, 수단 분쟁 책임 고위 사령관 제재",
 "last": "2026-11-05"
 },
+"Australia secure win in final T20 after England top-order collapse": {
+"ko": "잉글랜드 톱오더 붕괴 이후 호주가 최종 T20에서 승리를 거두었습니다.",
+"last": "2026-12-05"
+},
 "Australia seeks to change visa deal with UK after influx of Britons": {
 "ko": "호주, 영국인 유입 후 영국과 비자 계약 변경 모색",
 "last": "2026-11-04"
@@ -3102,6 +3122,10 @@
 "Australia's Pauline Hanson faces biggest test as debt and anger align in state vote": {
 "ko": "호주의 Pauline Hanson은 주 투표에서 빚과 분노가 일치하면서 가장 큰 시험에 직면해 있습니다.",
 "last": "2026-11-25"
+},
+"Australia's Santos sells Taroom Trough stake to Beach Energy for up to $150 million": {
+"ko": "호주의 산토스, 타룸 트로프 지분을 비치 에너지에 최대 1억 5천만 달러에 매각",
+"last": "2026-12-05"
 },
 "Australia's central bank hikes rates to highest since 2008 | Daily Sabah": {
 "ko": "호주 중앙은행, 금리를 2008년 이후 최고 수준으로 인상 | 데일리 사바",
@@ -3587,6 +3611,10 @@
 "ko": "오스트리아, 서발칸 반도 EU 통합 진전 위해 2027년 베를린 프로세스 의장 맡는다",
 "last": "2026-11-09"
 },
+"Austria to extend compulsory military service to nine months": {
+"ko": "오스트리아, 군복무 9개월로 연장",
+"last": "2026-12-05"
+},
 "Austria to launch parliamentary inquiry into use of smart glasses amid privacy concerns": {
 "ko": "오스트리아, 개인 정보 보호 우려로 스마트 안경 사용에 대한 의회 조사 시작",
 "last": "2026-10-30"
@@ -3931,6 +3959,10 @@
 "ko": "IMF는 인플레이션이 예상보다 높을 경우 BOJ가 더 빨리 긴축해야 할 수도 있다고 밝혔습니다.",
 "last": "2026-10-22"
 },
+"BOJ sees rising inflation risks, but no wage-price spiral, sources say": {
+"ko": "BOJ는 인플레이션 위험 증가를 보고 있지만 임금 가격 상승은 없을 것이라고 소식통은 말합니다.",
+"last": "2026-12-05"
+},
 "BOJ signals low hopes for consumer spending as population falls": {
 "ko": "BOJ는 인구 감소로 인해 소비자 지출에 대한 희망이 낮다는 신호를 보냈습니다.",
 "last": "2026-11-03"
@@ -4231,6 +4263,10 @@
 "ko": "캐나다 은행은 석유 급등으로 인플레이션 전망이 급격히 높아질 것이라고 Maccklem은 말했습니다.",
 "last": "2026-10-22"
 },
+"Bank of Canada set for rate hike after November broke ‘ugly streak’ for jobs: BMO": {
+"ko": "캐나다 은행, 11월 일자리 '추악한 행진' 깨뜨린 후 금리 인상 예정: BMO",
+"last": "2026-12-05"
+},
 "Bank of England under fire: Inflation could remain above 2 percent until 2030": {
 "ko": "위기에 처한 영란은행: 인플레이션은 2030년까지 2% 이상으로 유지될 수 있습니다.",
 "last": "2026-11-12"
@@ -4289,7 +4325,7 @@
 },
 "Bankzitters playing video games the most watched YouTube video in the Netherlands": {
 "ko": "네덜란드에서 가장 많이 본 YouTube 동영상 중 비디오 게임을 하는 Bankzitters",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Bannon says immigration stance was key to far right surge in Spain": {
 "ko": "배넌은 이민 입장이 스페인 극우파 급증의 핵심이었다고 말했습니다.",
@@ -4318,6 +4354,10 @@
 "Bargaining With a Giant: Lessons from Canada’s Trade Fight with the United States": {
 "ko": "거대 기업과의 협상: 캐나다와 미국의 무역 전쟁에서 얻은 교훈",
 "last": "2026-12-03"
+},
+"Baroni Scores Penalty as Argentina Take Lead Against Croatia": {
+"ko": "바로니가 페널티킥을 얻어 아르헨티나가 크로아티아를 상대로 선두를 달리고 있습니다.",
+"last": "2026-12-05"
 },
 "Barugzai Motors celebrates four years in Dubai": {
 "ko": "바루그자이 모터스, 두바이 진출 4주년 기념",
@@ -4415,6 +4455,10 @@
 "ko": "베이징, 중국 내 대만인들에게 투표에 영향을 미칠 여행 특혜 제공: 공식",
 "last": "2026-11-18"
 },
+"Beijing opposes politicizing trade, technology issues after Nvidia CEO says China poses threat to US national security": {
+"ko": "엔비디아 CEO가 중국이 미국 국가 안보에 위협이 된다고 말한 후 중국은 무역과 기술 문제의 정치화에 반대했습니다.",
+"last": "2026-12-05"
+},
 "Beijing threatens retaliation if UK follows EU in restricting Chinese EVs": {
 "ko": "영국이 EU를 따라 중국 전기차를 제한하면 중국은 보복하겠다고 위협",
 "last": "2026-11-04"
@@ -4471,6 +4515,10 @@
 "ko": "베넷은 잠재적 통합 정부에 관해 에미레이트 지도부와 논의하기 위해 UAE로 날아갔습니다.",
 "last": "2026-12-01"
 },
+"Berendsen says Netherlands will fight US sanctions against ICC": {
+"ko": "Berendsen은 네덜란드가 ICC에 대한 미국의 제재에 맞서 싸울 것이라고 말했습니다.",
+"last": "2026-12-05"
+},
 "Berlin Urges Ukraine to Avoid Escalation in Baltic Sea After Maritime Strikes": {
 "ko": "베를린, 해상 공격 이후 발트해의 확대를 피하기 위해 우크라이나에 촉구",
 "last": "2026-11-30"
@@ -4525,7 +4573,7 @@
 },
 "Beyond Foreign Campuses: Kazakhstan’s Push to Build a Research Economy": {
 "ko": "해외 캠퍼스를 넘어서: 연구 경제 구축을 위한 카자흐스탄의 추진",
-"last": "2026-12-03"
+"last": "2026-12-05"
 },
 "Beyond Moscow: Kazakhstan’s Push for Economic and Technological Independence": {
 "ko": "모스크바 너머: 카자흐스탄의 경제적, 기술적 독립 추진",
@@ -4534,6 +4582,10 @@
 "Beyond The Ballot: How Recent Elections In Brazil And The U.S. Impact Our Collective Economic Growth": {
 "ko": "투표를 넘어서: 브라질과 미국의 최근 선거가 어떻게 우리의 집단적 경제 성장에 영향을 미치는가",
 "last": "2026-11-05"
+},
+"Beyond fruit and veg: there’s been a major update to Australia’s dietary guidelines. Here’s what you need to know": {
+"ko": "과일과 채소를 넘어서: 호주의 식생활 지침이 크게 업데이트되었습니다. 당신이 알아야 할 사항은 다음과 같습니다",
+"last": "2026-12-05"
 },
 "Beyond technology: Dutch-Kazakh cooperation across the food value chain": {
 "ko": "기술을 넘어서: 식품 가치 사슬 전반에 걸친 네덜란드-카자흐 협력",
@@ -4586,6 +4638,10 @@
 "Bilbao targets stronger Colombia trade links at FITAC 2026": {
 "ko": "빌바오는 FITAC 2026에서 콜롬비아 무역 관계 강화를 목표로 하고 있습니다.",
 "last": "2026-12-01"
+},
+"Bill C-39 will soon be law. Here’s what it means for strikes in Canada": {
+"ko": "Bill C-39는 곧 법이 될 것입니다. 캐나다 파업의 의미는 다음과 같습니다.",
+"last": "2026-12-05"
 },
 "Bill C-39: Federal government proposes measures to reduce labour disruptions | Canada | Global law firm": {
 "ko": "법안 C-39: 연방 정부, 노동 중단을 줄이기 위한 조치 제안 | 캐나다 | 글로벌 로펌",
@@ -4645,7 +4701,7 @@
 },
 "Black Friday: Ver.di ruft zu Streiks bei Amazon auf": {
 "ko": "블랙 프라이데이: Ver.di, Amazon에 파업 촉구",
-"last": "2026-12-02"
+"last": "2026-12-05"
 },
 "Black women helped return Brazil’s Lula to power – can their gains convert into political power?": {
 "ko": "흑인 여성들은 브라질의 룰라가 권력을 되찾도록 도왔습니다. 그들의 이익이 정치적 권력으로 전환될 수 있을까요?",
@@ -4658,6 +4714,14 @@
 "Blame game over dwindling chance to stop Sweden's unfair deportations": {
 "ko": "스웨덴의 부당한 추방을 막을 수 있는 기회가 줄어들고 있다는 비난 게임",
 "last": "2026-11-16"
+},
+"Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked": {
+"ko": "러시아 주요 핵무기 연구센터에서 폭발이 발생해 5명이 사망했지만 관계자들은 방사선이 누출되지 않았다고 말했습니다.",
+"last": "2026-12-05"
+},
+"Blast at Singapore's Jurong Island silo: One dead, five still in hospital": {
+"ko": "싱가포르 주롱섬 사일로 폭발: 1명 사망, 5명 병원 입원",
+"last": "2026-12-05"
 },
 "Blue wave? Meh. It’s the Brazil election that matters at COP.": {
 "ko": "블루 웨이브? 윽. COP에서 중요한 것은 브라질 선거입니다.",
@@ -5075,6 +5139,10 @@
 "ko": "브라질의 룰라, 아세안 정상회담을 앞두고 역사적인 국빈 방문을 위해 필리핀에 도착",
 "last": "2026-11-14"
 },
+"Brazil's Lula breaks with Mercosur rules, warning South America's trade bloc is unraveling": {
+"ko": "브라질 룰라, 메르코수르 규칙 위반, 남미 무역 블록 붕괴 경고",
+"last": "2026-12-05"
+},
 "Brazil's Lula challenges Flavio Bolsonaro to make financial records public ahead of election": {
 "ko": "브라질의 룰라는 플라비오 보우소나루에게 선거를 앞두고 재정 기록을 공개하라고 요구했다.",
 "last": "2026-10-21"
@@ -5094,6 +5162,10 @@
 "Brazil's Lula plays it safe with first post-election fiscal plan": {
 "ko": "브라질의 룰라, 선거 후 첫 재정 계획으로 안전 보장",
 "last": "2026-11-14"
+},
+"Brazil's Lula says he never included health, education costs under general spending cap": {
+"ko": "브라질의 룰라는 일반 지출 한도에 의료비, 교육비를 포함하지 않았다고 말했습니다.",
+"last": "2026-12-05"
 },
 "Brazil's Lula shelves discussions to rein in health, education spending, Estadao reports": {
 "ko": "브라질 룰라, 건강, 교육 지출 통제 논의 보류",
@@ -5125,7 +5197,7 @@
 },
 "Brazil's Patria completes acquisition of UnitedHealth assets in Chile, Colombia": {
 "ko": "브라질 Patria, 칠레, 콜롬비아 소재 UnitedHealth 자산 인수 완료",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Brazil's Regulatory Transformation: Expanding Clinical Trial Participation": {
 "ko": "브라질의 규제 변화: 임상시험 참여 확대",
@@ -5182,6 +5254,10 @@
 "Brazil's tax revenue extends record run in October, buoyed by higher oil prices": {
 "ko": "브라질의 세수는 유가 상승에 힘입어 10월 사상 최대치를 기록했습니다.",
 "last": "2026-11-25"
+},
+"Brazil's trade surplus rises 33% as higher oil prices boost exports": {
+"ko": "유가 상승으로 수출이 증가하면서 브라질의 무역 흑자가 33% 증가했습니다.",
+"last": "2026-12-05"
 },
 "Brazil’s 70-plus voters gain clout in tight election": {
 "ko": "브라질의 70명 이상의 유권자들이 빡빡한 선거에서 영향력을 얻습니다.",
@@ -5363,6 +5439,10 @@
 "ko": "이란에서 10년 동안 투옥된 영국 부부, 단식투쟁 재개",
 "last": "2026-12-03"
 },
+"British foosball champion held by US immigration": {
+"ko": "미국 이민이 보유한 영국 축구 챔피언",
+"last": "2026-12-05"
+},
 "British minister acknowledges ‘trade-offs’ for closer ties with EU": {
 "ko": "영국 장관, EU와의 긴밀한 관계를 위한 '상충관계' 인정",
 "last": "2026-11-09"
@@ -5451,6 +5531,10 @@
 "ko": "부다페스트 시장, 수도에서 에어비앤비 임대 완전히 중단 제안",
 "last": "2026-11-29"
 },
+"Budapest’s tourism future under scrutiny: Experts warn of labour shortages, rising costs and a lack of strategy": {
+"ko": "면밀히 조사되는 부다페스트의 관광 미래: 전문가들은 노동력 부족, 비용 상승 및 전략 부족에 대해 경고합니다.",
+"last": "2026-12-05"
+},
 "Budget 2027 To Boost Malaysia’s Competitiveness In High-value Industries – Amir Hamzah": {
 "ko": "고부가가치 산업에서 말레이시아의 경쟁력을 강화하기 위한 2027년 예산 – Amir Hamzah",
 "last": "2026-10-22"
@@ -5501,7 +5585,7 @@
 },
 "Building The Future Summit Day 2: The Priorities Shaping Egypt’s Next Generation Of Cities": {
 "ko": "Building The Future Summit Day 2: 이집트의 차세대 도시를 형성하는 우선순위",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Building a resilient Netherlands together": {
 "ko": "회복력 있는 네덜란드를 함께 건설해 보세요",
@@ -5755,6 +5839,10 @@
 "ko": "CORTIS, 일본 레코드 대상 특별 국제 음악상 수상",
 "last": "2026-11-22"
 },
+"COVID-19 activity rising with new variant spreading in Canada, U.S.": {
+"ko": "캐나다, 미국에서 새로운 변종이 확산되면서 코로나19 활동이 증가하고 있습니다.",
+"last": "2026-12-05"
+},
 "CPI | Thailand Tightens Payment Rules to Ease Cash Crunch for Small Firms": {
 "ko": "소비자물가지수 | 태국, 중소기업의 현금 부족 완화를 위해 지급 규정 강화",
 "last": "2026-10-28"
@@ -5885,7 +5973,7 @@
 },
 "Can Indian IT Firms Create the Jobs Panama Needs?": {
 "ko": "인도 IT 기업이 파나마에 필요한 일자리를 창출할 수 있습니까?",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Can Indonesia protect its exports as EU and UK tariff benefits end?": {
 "ko": "EU와 영국의 관세 혜택이 종료되면 인도네시아가 수출을 보호할 수 있습니까?",
@@ -6087,6 +6175,10 @@
 "ko": "캐나다, 우크라이나 전쟁으로 러시아와의 아이스하키 경기 거부 연합에 합류",
 "last": "2026-11-05"
 },
+"Canada may use cyber 'offensive capabilities' after hit to military export system, Carney says": {
+"ko": "캐나다는 군사 수출 시스템에 타격을 입은 후 사이버 '공격 능력'을 사용할 수 있다고 Carney는 말했습니다.",
+"last": "2026-12-05"
+},
 "Canada modernizes the asylum system to support timely decisions": {
 "ko": "캐나다는 시기적절한 결정을 지원하기 위해 망명 시스템을 현대화합니다.",
 "last": "2026-11-04"
@@ -6206,6 +6298,10 @@
 "Canada's economy stalls again in August, likely lost ground in September": {
 "ko": "캐나다 경제는 8월에도 다시 정체되고, 9월에도 기반을 잃을 가능성이 높습니다.",
 "last": "2026-11-01"
+},
+"Canada's economy swings back to job growth after three months of losses": {
+"ko": "캐나다 경제, 3개월간 손실 이후 일자리 증가로 회복",
+"last": "2026-12-05"
 },
 "Canada's foreign minister urges G7 to turn up heat on Putin after deadly Ukraine strike": {
 "ko": "캐나다 외무장관, 우크라이나 총격 공격 이후 G7에 푸틴 대통령에 대한 분노를 표출할 것을 촉구",
@@ -6385,7 +6481,7 @@
 },
 "Canadian Auto Manufacturers Look to Build Drones, Interceptors and Military Equipment for Ukraine": {
 "ko": "캐나다 자동차 제조업체는 우크라이나를 위한 드론, 요격기 및 군사 장비 구축을 모색하고 있습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Canadian GDP growth slows in Q3 but underlying demand remains resilient": {
 "ko": "캐나다 GDP 성장은 3분기에 둔화되지만 기본 수요는 여전히 탄력적입니다.",
@@ -6486,6 +6582,10 @@
 "Cardiovascular Tech Prioritized in Colombia, With 3D Models Top for Education": {
 "ko": "교육용 3D 모델이 최고인 콜롬비아에서 심혈관 기술이 우선시됨",
 "last": "2026-10-29"
+},
+"Careers in Austria: What Draws Skilled Workers From Eastern and Southeastern Europe": {
+"ko": "오스트리아 취업: 동유럽과 남동부 유럽에서 숙련된 인력을 끌어들이는 이유",
+"last": "2026-12-05"
 },
 "Cargo Plane Crashes in Colombia, Killing 5 Crew Members": {
 "ko": "콜롬비아 화물기 추락, 승무원 5명 사망",
@@ -6769,7 +6869,7 @@
 },
 "Chemistry laureate Soai heads to Sweden for ceremony": {
 "ko": "화학계 수상자 소아이(Soai)가 시상식을 위해 스웨덴으로 향합니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Chery Wants To Team Up With An American Automaker": {
 "ko": "Chery는 미국 자동차 제조업체와 협력하고 싶어합니다.",
@@ -6935,13 +7035,17 @@
 "ko": "칠레는 법인세를 인하하고 조세 안정 체제를 만듭니다. 광업에 무엇이 포함됩니까?",
 "last": "2026-10-21"
 },
+"Chile economy minister concedes zero growth for 2026 as copper slump deepens": {
+"ko": "칠레 경제장관, 구리 부진 심화로 2026년 성장률 제로 인정",
+"last": "2026-12-05"
+},
 "Chile forms public-private data center working group to fast-track permits": {
 "ko": "칠레, 허가를 신속하게 처리하기 위해 공공-민간 데이터 센터 실무 그룹 구성",
 "last": "2026-11-11"
 },
 "Chile frees French runners who trespassed at Indigenous monument, fines and bans them": {
 "ko": "칠레, 원주민 기념물 무단 침입한 프랑스 선수 석방, 벌금 부과 및 금지",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Chile inaugurates the largest battery project in the Americas: \"It's a day we won't forget\"": {
 "ko": "칠레, 미주 최대 규모 배터리 프로젝트 개시: \"잊지 못할 날입니다\"",
@@ -6969,7 +7073,7 @@
 },
 "Chile protest demands minister resign over reduced sex abuse sentences": {
 "ko": "칠레 항의 시위, 성추행 형량 감소로 장관 사임 요구",
-"last": "2026-11-05"
+"last": "2026-12-05"
 },
 "Chile puts its entire disaster-response system on standby as forecasts point to a hotter 2026–27 summer": {
 "ko": "칠레는 2026~27년 여름이 더 더워질 것이라는 예측에 따라 전체 재난 대응 시스템을 대기 상태로 전환했습니다.",
@@ -7053,7 +7157,7 @@
 },
 "Chile's Mapuche live between resistance and change": {
 "ko": "칠레의 마푸체족은 저항과 변화 사이에서 살고 있습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Chile's education minister backs teachers' right to protest but urges them not to disrupt classes": {
 "ko": "칠레 교육부 장관, 교사의 항의 권리는 지지하지만 수업을 방해하지 말라고 촉구",
@@ -7198,6 +7302,10 @@
 "Chile’s president makes first state visit to Bolivia in 71 years as region shifts right": {
 "ko": "칠레 대통령, 71년 만에 처음으로 볼리비아 국빈 방문",
 "last": "2026-10-22"
+},
+"Chilling new details after California chocolate tycoon and friend executed on Panama farm – as victim’s mom speaks out": {
+"ko": "캘리포니아 초콜릿 재벌과 친구가 파나마 농장에서 처형된 후 소름 끼치는 새로운 세부 사항 - 피해자 엄마의 발언",
+"last": "2026-12-05"
 },
 "China & Taiwan Update, October 20, 2026": {
 "ko": "중국 및 대만 업데이트, 2026년 10월 20일",
@@ -7351,10 +7459,6 @@
 "ko": "중국, 49개국으로 무비자 정책 연장",
 "last": "2026-12-04"
 },
-"China flags APEC's role as key for a challenged global economy": {
-"ko": "중국은 도전적인 세계 경제의 핵심으로서 APEC의 역할에 깃발을 꽂는다.",
-"last": "2026-10-20"
-},
 "China flags six problems with Belgium-Chile BBNJ secretariat bid": {
 "ko": "중국, 벨기에-칠레 BBNJ 사무국 입찰에 6가지 문제 지적",
 "last": "2026-11-14"
@@ -7462,6 +7566,10 @@
 "China seeks joint efforts with Netherlands to ensure stable supply chains": {
 "ko": "중국, 안정적인 공급망 확보를 위해 네덜란드와 공동 노력 모색",
 "last": "2026-11-26"
+},
+"China sets ambitious goals for education reform by 2035": {
+"ko": "중국은 2035년까지 교육개혁을 위한 야심찬 목표를 세웠다.",
+"last": "2026-12-05"
 },
 "China shipped missile material to Bangladesh? Indonesia intercepts secret cargo": {
 "ko": "중국이 방글라데시에 미사일 재료를 보냈다고? 인도네시아, 비밀 화물 차단",
@@ -7615,6 +7723,10 @@
 "ko": "중국의 시은 독일과의 새로운 장을 환영하며 베이징에 대한 우호 정책을 촉구했습니다.",
 "last": "2026-10-31"
 },
+"China's central bank to assess AI impact, keep policy supportive": {
+"ko": "중국 중앙은행, AI 영향 평가하고 정책 지원 유지",
+"last": "2026-12-05"
+},
 "China's central bank to assess AI impact, keep policy supportive, governor says": {
 "ko": "중국 중앙은행은 AI 영향을 평가하고 정책 지원을 유지할 것이라고 주지사가 밝혔습니다.",
 "last": "2026-12-04"
@@ -7638,10 +7750,6 @@
 "China's economy falters as factory output, retail sales undershoot expectations": {
 "ko": "공장 생산량과 소매 판매가 예상치를 하회하면서 중국 경제가 흔들리고 있다.",
 "last": "2026-11-17"
-},
-"China's economy is better than expected — with one catch": {
-"ko": "중국 경제는 예상보다 낫습니다 — 한 번의 캐치로",
-"last": "2026-10-20"
 },
 "China's elderly now outnumber children for the first time as pension costs mount": {
 "ko": "중국, 연금 비용 상승으로 노인 수가 처음으로 어린이 수보다 많아",
@@ -7734,6 +7842,10 @@
 "China-Africa health ties bolster local capabilities": {
 "ko": "중국-아프리카 보건 유대로 현지 역량 강화",
 "last": "2026-11-21"
+},
+"China-Australia dialogue highlights efforts to consolidate improving ties, deepen cooperation": {
+"ko": "중국-호주 대화는 관계 개선을 공고히 하고 협력을 심화하기 위한 노력을 강조합니다",
+"last": "2026-12-05"
 },
 "China-Austria Relations: Austrian companies deepen roots in China as bilateral trade ties grow": {
 "ko": "중국-오스트리아 관계: 양국 무역 관계가 성장함에 따라 오스트리아 기업들은 중국에 뿌리를 깊게 하고 있습니다.",
@@ -7847,10 +7959,6 @@
 "ko": "트럼프의 글로벌 무역 중단 속에서 중국 시진핑, APEC에서 자유 무역 제안",
 "last": "2026-11-19"
 },
-"China’s capital city will become super-aged by 2035, but Africa’s youthful population faces a challenge that could waste its economic potential": {
-"ko": "2035년까지 중국의 수도는 초고령화될 것이지만, 아프리카의 젊은 인구는 경제적 잠재력을 낭비할 수 있는 도전에 직면해 있습니다.",
-"last": "2026-10-20"
-},
 "China’s captive giant panda population hits 830, with over 1 billion panda visits worldwide": {
 "ko": "중국의 사육 자이언트 판다 개체수는 830마리에 달하며 전 세계적으로 10억 건 이상의 팬더 방문이 이루어졌습니다.",
 "last": "2026-11-06"
@@ -7858,10 +7966,6 @@
 "China’s delaying tactics paying off: academics": {
 "ko": "중국의 지연 전술이 성과를 거두고 있다: 학계",
 "last": "2026-11-21"
-},
-"China’s economy grows faster than forecast after AI boom boosts exports": {
-"ko": "중국 경제는 AI 호황으로 수출이 증가한 이후 예상보다 빠르게 성장하고 있다.",
-"last": "2026-10-20"
 },
 "China’s economy may never overtake America — and it’s all due to an ill-fated 47-year-old policy": {
 "ko": "중국 경제는 결코 미국을 따라잡지 못할 수도 있습니다. 이는 모두 47년 동안의 불운한 정책 때문입니다",
@@ -7983,6 +8087,10 @@
 "ko": "만성절을 맞아 폴란드 주차장에 중국산 자동차 금지",
 "last": "2026-10-31"
 },
+"Chinese cuisine-themed tourism promotion event held in U.S.": {
+"ko": "중국요리 테마 관광홍보 행사 미국서 개최",
+"last": "2026-12-05"
+},
 "Chinese executive convicted in case linked to Bangkok building collapse": {
 "ko": "방콕 빌딩 붕괴 관련 중국 임원, 유죄 판결",
 "last": "2026-11-22"
@@ -8018,6 +8126,10 @@
 "Chinese language more than words; it's a culture bridge": {
 "ko": "말보다 중국어가 더 중요합니다. 문화의 다리다",
 "last": "2026-11-16"
+},
+"Chinese national deported over videos warning tourists against visiting Thailand": {
+"ko": "관광객들에게 태국 방문을 경고하는 동영상을 올린 중국인이 추방됐다.",
+"last": "2026-12-05"
 },
 "Chinese poets connect with European readers in Romania and Germany": {
 "ko": "중국 시인들이 루마니아와 독일의 유럽 독자들과 소통합니다",
@@ -8291,6 +8403,10 @@
 "ko": "콜롬비아 지진: 3개월이 지난 지금도 수천 명이 구호를 기다리고 있습니다",
 "last": "2026-11-11"
 },
+"Colombia Expects Deal with the United States to Eliminate Tariffs on Some Exports": {
+"ko": "콜롬비아, 미국과의 거래로 일부 수출품에 대한 관세 철폐 기대",
+"last": "2026-12-05"
+},
 "Colombia Fast-Tracks Venezuelan Pipeline Restoration to Ease Gas Shortage": {
 "ko": "콜롬비아, 가스 부족 완화를 위해 베네수엘라 파이프라인 복원 신속 추진",
 "last": "2026-11-10"
@@ -8355,6 +8471,10 @@
 "ko": "콜롬비아, 제네바 합의에 재가입",
 "last": "2026-10-26"
 },
+"Colombia Requires US Citizens to File Apostilled FBI Background Checks for Every Visa": {
+"ko": "콜롬비아는 미국 시민에게 모든 비자에 대해 아포스티유를 받은 FBI 신원 조사를 제출하도록 요구합니다.",
+"last": "2026-12-05"
+},
 "Colombia Rules Out Tsunami Threat After Panama Earthquake": {
 "ko": "콜롬비아, 파나마 지진 이후 쓰나미 위협 근절",
 "last": "2026-10-24"
@@ -8402,6 +8522,10 @@
 "Colombia amends regulation to streamline licensing for oil, mining, and energy projects": {
 "ko": "콜롬비아, 석유, 광업 및 에너지 프로젝트에 대한 라이센스를 간소화하기 위해 규정을 개정함",
 "last": "2026-12-04"
+},
+"Colombia and Spain Seek New Era of Cooperation After Government Change in Madrid": {
+"ko": "콜롬비아와 스페인, 마드리드 정부 교체 후 새로운 협력 시대 모색",
+"last": "2026-12-05"
 },
 "Colombia announces $855 million package to reduce blackout risk — The Rio Times": {
 "ko": "콜롬비아, 정전 위험을 줄이기 위해 8억 5500만 달러 규모의 패키지 발표 — The Rio Times",
@@ -8474,6 +8598,10 @@
 "Colombia illegal gold mine collapse kills 14 people": {
 "ko": "콜롬비아 불법 금광 붕괴로 14명 사망",
 "last": "2026-10-22"
+},
+"Colombia introduces a new general criminal record requirement for visa applications": {
+"ko": "콜롬비아, 비자 신청에 대한 새로운 일반 범죄 기록 요건 도입",
+"last": "2026-12-05"
 },
 "Colombia launches antidumping investigation into steel sections from China and Turkey": {
 "ko": "콜롬비아, 중국과 터키산 철강제품에 대한 반덤핑 조사 개시",
@@ -8553,7 +8681,7 @@
 },
 "Colombia strike late in 1-1 draw against Matildas": {
 "ko": "콜롬비아는 마틸다스와의 경기에서 후반 1-1 무승부를 기록했다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Colombia supermarket siege ends when security forces storm scene, rescue hostages": {
 "ko": "콜롬비아 슈퍼마켓 포위 공격은 보안군이 현장을 습격하고 인질을 구출하면서 종료됩니다.",
@@ -8637,7 +8765,7 @@
 },
 "Colombia: Global unions strengthen collective action against violence and harassment of LGBTI+ workers": {
 "ko": "콜롬비아: 글로벌 노조, LGBTI+ 근로자에 대한 폭력과 괴롭힘에 맞서 단체 행동 강화",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Colombia: The new government – it’s a miracle": {
 "ko": "콜롬비아: 새 정부 – 그것은 기적이다",
@@ -8669,7 +8797,7 @@
 },
 "Colombian authorities rescue all hostages held at Cartagena supermarket": {
 "ko": "콜롬비아 당국, 카르타헤나 슈퍼마켓에 억류된 인질 모두 구출",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Colombian president blames ex-FARC rebels for car bomb blast": {
 "ko": "콜롬비아 대통령, 차량폭탄 폭발 배후로 FARC 전 반군 비난",
@@ -8730,6 +8858,10 @@
 "Colombia’s National Beauty Pageant to Celebrate 92 Years of Tradition and Culture in 2026": {
 "ko": "2026년 92주년의 전통과 문화를 기념하는 콜롬비아 전국 미인 대회",
 "last": "2026-10-30"
+},
+"Colombia’s Peace Deal Is Under Strain. Why Is Violence Rising?": {
+"ko": "콜롬비아의 평화 협정은 압박을 받고 있습니다. 폭력이 증가하는 이유는 무엇입니까?",
+"last": "2026-12-05"
 },
 "Colombia’s Poultry Industry Is Growing; Layered Biosecurity Can Help Sustain that Growth": {
 "ko": "콜롬비아의 가금류 산업은 성장하고 있습니다. 계층화된 차단방역은 성장을 지속하는 데 도움이 될 수 있습니다",
@@ -8794,6 +8926,10 @@
 "Come inside the Ford Vault for a peek at the automaker's iconic cars": {
 "ko": "포드 볼트(Ford Vault)에 들어와 자동차 제조업체의 상징적인 차량을 살펴보세요.",
 "last": "2026-11-18"
+},
+"ComfortDelgro Sets $9 Zig Fare Floor In Singapore Union Pact": {
+"ko": "컴포트델그로, 싱가포르 노조와 합의로 기본 요금 9싱가포르달러로 책정",
+"last": "2026-12-05"
 },
 "Commerce Minister Piyush Goyal to Visit Germany and the Netherlands": {
 "ko": "피유시 고얄(Piyush Goyal) 상무장관, 독일과 네덜란드 방문",
@@ -8917,7 +9053,7 @@
 },
 "Continental Terra Competition Gravel Tires Review": {
 "ko": "콘티넨탈 Terra Competition 그라벨 타이어 리뷰",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Continental Tire Appoints New Mexico Director": {
 "ko": "콘티넨탈 타이어, 뉴멕시코 이사 임명",
@@ -9127,10 +9263,6 @@
 "ko": "H.E.가 이쿠이나 아키코(IKUINA Akiko) 외무부 차관을 의례적으로 방문합니다. Sigrid BERKA 주일 오스트리아공화국 대사",
 "last": "2026-10-22"
 },
-"Courtesy Call on State Minister for Foreign Affairs HORII, by Two Members of the U.S. House of Representatives": {
-"ko": "두 명의 미국 하원 의원이 HORII 외무부 장관에 대한 예우 요청",
-"last": "2026-10-20"
-},
 "Courtesy call on Parliamentary Vice-Minister for Foreign Affairs FUJII by the Japan-Australia Dialogue and Exchange for Next Generation (JADE) program delegation": {
 "ko": "일본-호주 차세대 대화 및 교류(JADE) 프로그램 대표단이 후지이(FUJII) 외무부 차관에게 의례 요청",
 "last": "2026-10-31"
@@ -9217,7 +9349,7 @@
 },
 "Croatia - Culture, Cuisine, Music": {
 "ko": "크로아티아 - 문화, 요리, 음악",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Croatia - Economy, Tourism, Agriculture": {
 "ko": "크로아티아 - 경제, 관광, 농업",
@@ -9263,6 +9395,10 @@
 "ko": "크로아티아 디지털 유목민 비자: 비용 및 계획 가이드",
 "last": "2026-11-28"
 },
+"Croatia Draw Republic of Ireland in Nations League": {
+"ko": "크로아티아, 네이션스리그에서 아일랜드와 무승부",
+"last": "2026-12-05"
+},
 "Croatia Eases Scholarship Requirements to Help Diaspora Descendants Learn Croatian": {
 "ko": "크로아티아, 디아스포라 후손들이 크로아티아어를 배울 수 있도록 장학금 요건 완화",
 "last": "2026-11-19"
@@ -9282,6 +9418,10 @@
 "Croatia Majorette Festival": {
 "ko": "크로아티아 마조레트 페스티벌",
 "last": "2026-10-22"
+},
+"Croatia November 2026: Geely Starray up to #2": {
+"ko": "크로아티아 2026년 11월: Geely Starray 최대 2위",
+"last": "2026-12-05"
 },
 "Croatia October 2026: Omoda cracks Top 10, places 5 at #4": {
 "ko": "크로아티아 2026년 10월: Omoda가 상위 10위권 진입, 4위 5위",
@@ -9471,6 +9611,10 @@
 "ko": "크로아티아, 몬테네그로가 국경 협상 없이 EU 가입 협상을 완료할 수 없다고 경고",
 "last": "2026-11-14"
 },
+"Croatia warns Montenegro its EU accession depends on resolving border dispute": {
+"ko": "크로아티아, 몬테네그로에 EU 가입은 국경 분쟁 해결에 달려 있다고 경고",
+"last": "2026-12-05"
+},
 "Croatia's 2027 budget plan exceeds spending limits - EU Commission": {
 "ko": "크로아티아의 2027년 예산 계획이 지출 한도를 초과했습니다 - EU 위원회",
 "last": "2026-11-26"
@@ -9561,7 +9705,7 @@
 },
 "Croatia's new car registrations up 3.6% in Jan-Oct - ACEA": {
 "ko": "크로아티아의 1~10월 신차 등록은 3.6% 증가 - ACEA",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Croatia's new car registrations up 4% in Jan-Sept, EV sales jump - ACEA": {
 "ko": "크로아티아, 1~9월 신차 등록 4% 증가, 전기차 판매 급증 - ACEA",
@@ -9602,6 +9746,10 @@
 "Croatia: The Court President meets with the Croatian Prime Minister": {
 "ko": "크로아티아: 법원장은 크로아티아 총리를 만납니다.",
 "last": "2026-11-06"
+},
+"Croatian Government Document on the Land Border with Montenegro: 2004. Deviations determined to be no greater than 220 meters": {
+"ko": "몬테네그로와의 육지 국경에 관한 크로아티아 정부 문서: 2004. 편차는 220미터를 넘지 않는 것으로 확인됨",
+"last": "2026-12-05"
 },
 "Croatian Government Gives 15,000 Unlicensed Apartments 4 More Years": {
 "ko": "크로아티아 정부, 무면허 아파트 15,000채에 4년 추가 유예",
@@ -9811,6 +9959,10 @@
 "ko": "사이버 공격은 유럽의 식품 공급망을 강타했습니다. 이탈리아도 표적 명단에 합류",
 "last": "2026-11-04"
 },
+"Cybercrime costs Brazil’s economy up to BRL 57.8B": {
+"ko": "사이버 범죄로 인한 브라질 경제 손실은 최대 BRL 578억입니다.",
+"last": "2026-12-05"
+},
 "Cycling holidays in Slovenia and Italy – Julian Alps, Lake Bled and the Venetian lagoon": {
 "ko": "슬로베니아와 이탈리아의 사이클링 휴가 – 율리안 알프스, 블레드 호수, 베네치아 석호",
 "last": "2026-11-23"
@@ -9879,6 +10031,10 @@
 "ko": "체코 총리 바비스, 상원 선거에서 빈손으로 출국",
 "last": "2026-10-22"
 },
+"Czech PM Babiš offers mild rebuke as President Pavel criticises defence minister": {
+"ko": "바비시 체코 총리는 파벨 대통령이 국방장관을 비난하자 가벼운 질책을 내놨다.",
+"last": "2026-12-05"
+},
 "Czech PM Visits Israel for Defense Talks as Netanyahu Warns Europe Is Iran’s Next Target": {
 "ko": "네타냐후가 유럽이 이란의 다음 목표라고 경고하자 체코 총리, 국방 회담을 위해 이스라엘을 방문",
 "last": "2026-11-20"
@@ -9909,15 +10065,19 @@
 },
 "Czech Prime Minister Andrej Babis to pay official visit to Vietnam": {
 "ko": "안드레이 바비스 체코 총리가 베트남을 공식 방문한다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Czech Republic - Manufacturing, Automotive, Tourism": {
 "ko": "체코 - 제조, 자동차, 관광",
-"last": "2026-12-02"
+"last": "2026-12-05"
 },
 "Czech Republic Autos sales - Data & Facts 2026": {
 "ko": "체코 자동차 판매 - 데이터 및 사실 2026",
 "last": "2026-11-29"
+},
+"Czech Republic St. Nicholas": {
+"ko": "체코 성 니콜라스",
+"last": "2026-12-05"
 },
 "Czech Republic advances media funding overhaul despite criticism": {
 "ko": "체코, 비판에도 불구하고 미디어 자금 개편 추진",
@@ -10065,7 +10225,7 @@
 },
 "Czech glass art on display at Hsinchu museum": {
 "ko": "신주 박물관에 전시된 체코 유리 예술품",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Czech government approves energy price regulation during market stress": {
 "ko": "체코 정부, 시장 스트레스 상황에서 에너지 가격 규제 승인",
@@ -10285,7 +10445,7 @@
 },
 "Czechia: Systematic mental health support for new mothers": {
 "ko": "체코: 산모를 위한 체계적인 정신건강 지원",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Czechia: Thousands protest against public media reform": {
 "ko": "체코: 대중 매체 개혁에 반대하는 수천 명의 시위",
@@ -10294,6 +10454,10 @@
 "Czechia’s Ukraine loan opt-out could complicate EU budget talks": {
 "ko": "체코의 우크라이나 대출 거부로 인해 EU 예산 협상이 복잡해질 수 있음",
 "last": "2026-11-05"
+},
+"Công bố quyết định thành lập Công đoàn phường Mỹ Hào": {
+"ko": "미하오구 노동조합 설립 결정 발표",
+"last": "2026-12-05"
 },
 "Công tác nữ công Công đoàn Đồng Tháp: Đổi mới thiết thực, hướng về cơ sở": {
 "ko": "동탑 노동조합의 여성노동: 풀뿌리를 지향하는 실천적 혁신",
@@ -10317,11 +10481,11 @@
 },
 "Công đoàn Hà Nội thăm người lao động nhân Ngày Văn hóa Việt Nam": {
 "ko": "하노이 노동조합, 베트남 문화의 날 근로자 방문",
-"last": "2026-12-02"
+"last": "2026-12-05"
 },
 "Công đoàn Hải Phòng: Hơn 669.000 dữ liệu đoàn viên được cập nhật, tạo nền tảng vững chắc cho chuyển đổi số hoạt động công đoàn": {
 "ko": "하이퐁 노동조합: 669,000명 이상의 조합원 데이터가 업데이트되어 노동조합 활동의 디지털 전환을 위한 견고한 기반 구축",
-"last": "2026-12-03"
+"last": "2026-12-05"
 },
 "Công đoàn Ninh Bình đổi mới hoạt động, nâng cao quyền lợi người lao động": {
 "ko": "닌빈 노동조합, 활동을 혁신하고 근로자 권리 향상",
@@ -10365,7 +10529,7 @@
 },
 "Công đoàn Đồng Nai giới thiệu trên 2 ngàn đoàn viên ưu tú cho Đảng": {
 "ko": "동나이 노동조합은 2000명이 넘는 뛰어난 조합원을 당에 소개했습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "D2L Signs First Strategic Vietnam Customer as Van Lang Education Group Adopts D2L Brightspace": {
 "ko": "Van Lang Education Group이 D2L Brightspace를 채택함에 따라 D2L은 첫 번째 전략적 베트남 고객과 계약을 맺었습니다.",
@@ -10373,7 +10537,7 @@
 },
 "DAB+ radio takes centre stage at WorldDAB in Vienna": {
 "ko": "DAB+ 라디오가 비엔나의 WorldDAB에서 중심 무대를 차지합니다.",
-"last": "2026-12-01"
+"last": "2026-12-05"
 },
 "DANH MỤC ĐỊA BÀN ÁP DỤNG MỨC LƯƠNG TỐI THIỂU tại 34 tỉnh, thành phố từ 01/01/2027": {
 "ko": "2027년 1월 1일부터 34개 성 및 시의 최저 임금 적용 지역 목록",
@@ -10415,6 +10579,10 @@
 "ko": "UAE 차량 물류 허브에 대한 DP World 및 MOL 서명 기간 시트",
 "last": "2026-10-22"
 },
+"DPP criticizes KMT over Taiwan defense budget cuts | Taiwan News | Dec. 4, 2026 18:06": {
+"ko": "DPP, 대만 국방 예산 삭감에 대해 KMT를 비판 | 대만 뉴스 | 2026년 12월 4일 18:06",
+"last": "2026-12-05"
+},
 "DPR sahkan UU Perlindungan Ketenagakerjaan, apa saja poin-poin penting bagi pekerja?": {
 "ko": "DPR이 고용보호법을 통과시켰는데, 근로자들에게 중요한 점은 무엇인가요?",
 "last": "2026-10-22"
@@ -10422,6 +10590,10 @@
 "DRC Overtakes Chile: The Shifting Landscape of China’s Refined Copper Imports": {
 "ko": "콩고민주공화국, 칠레 추월: 중국의 정제 구리 수입 환경 변화",
 "last": "2026-12-04"
+},
+"DWP Expands To Canada With Oro Open-Air, Bringing Back GoldenSky In Sacramento": {
+"ko": "DWP, Oro Open-Air를 통해 캐나다로 확장, 새크라멘토에서 GoldenSky 다시 가져옴",
+"last": "2026-12-05"
 },
 "Da Silva shares journey from Brazil to first-generation college student": {
 "ko": "다 실바(Da Silva)는 브라질에서 1세대 대학생이 되기까지의 여정을 공유합니다.",
@@ -10553,7 +10725,7 @@
 },
 "Death toll from missile attack on Yemeni troops in Saudi Arabia rises to 31: military source": {
 "ko": "사우디아라비아 내 예멘군에 대한 미사일 공격으로 인한 사망자 수는 31명으로 증가: 군 소식통",
-"last": "2026-12-03"
+"last": "2026-12-05"
 },
 "Death toll from strike on Saudi airport rises to 2, and other Mideast news": {
 "ko": "사우디 공항 파업으로 인한 사망자 수 2명으로 증가 등 중동 뉴스",
@@ -10739,6 +10911,10 @@
 "ko": "디자인 및 모래 언덕: Lamborghini Ad Personam은 사우디 고객을 위해 맞춤형 Revuelto 2개를 제작했습니다.",
 "last": "2026-11-04"
 },
+"DesignFest to Make Its Debut in Budapest with 55 Events across 30 Venues": {
+"ko": "DesignFest, 부다페스트에서 30개 장소에서 55개 이벤트로 데뷔",
+"last": "2026-12-05"
+},
 "Despite Democrats' sweeping midterm wins, Carney says Trump remains central to Canada-US trade talks": {
 "ko": "민주당의 압도적인 중간 승리에도 불구하고 카니는 트럼프가 캐나다-미국 무역 회담의 중심에 남아 있다고 말했습니다.",
 "last": "2026-11-12"
@@ -10885,7 +11061,7 @@
 },
 "Diretor de sindicato preso no Porto de Santos movimentou R$ 15,5 milhões, diz PF": {
 "ko": "PF에 따르면 산토스 항에서 체포된 노조 이사는 1,550만 헤알을 처리했다고 합니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Diretor de sindicato é preso em operação da PF contra o tráfico de drogas pelo Porto de Santos": {
 "ko": "노조 이사, 산토스 항을 통한 마약 밀매 반대 PF 활동 혐의로 체포",
@@ -11027,6 +11203,10 @@
 "ko": "스페인에서 고속열차가 선로에 멈춰 있는 다른 열차와 충돌해 수십 명이 사망했습니다.",
 "last": "2026-10-29"
 },
+"Dozens killed and thousands displaced as riots sweep Indonesia's Papua region": {
+"ko": "폭동이 인도네시아 파푸아 지역을 휩쓸면서 수십 명이 사망하고 수천 명이 난민이 되었습니다",
+"last": "2026-12-05"
+},
 "Dozens of Dutch government websites remain vulnerable on outdated PHP software": {
 "ko": "수십 개의 네덜란드 정부 웹사이트가 오래된 PHP 소프트웨어에 여전히 취약함",
 "last": "2026-10-26"
@@ -11065,7 +11245,7 @@
 },
 "Driving from Debrecen to Vienna Airport: what to prepare before you set off": {
 "ko": "데브레첸에서 비엔나 공항까지 운전: 출발 전 준비 사항",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Drone Attack Sparks Fire at Russia’s Ust-Luga Port, Injures 3": {
 "ko": "러시아 우스트루가 항구에서 드론 공격으로 화재 발생, 3명 부상",
@@ -11251,10 +11431,6 @@
 "ko": "네덜란드 국회의원들은 초등학교 학습에서 생성 AI를 제외하려고 노력하고 있습니다.",
 "last": "2026-11-01"
 },
-"Dutch PM Rob Jetten and partner expecting child via surrogate mother: 'Someone very special is on the way'": {
-"ko": "네덜란드 PM 롭 제텐 (Rob Jetten) 과 대리모를 통해 아이를 기대하는 파트너: '매우 특별한 사람이 오고 있습니다'",
-"last": "2026-10-20"
-},
 "Dutch PM and partner announce they are expecting a child via surrogacy": {
 "ko": "네덜란드 총리와 파트너가 대리모를 통해 아이를 낳을 것이라고 발표",
 "last": "2026-10-22"
@@ -11326,6 +11502,10 @@
 "Dutch government set for weekend crisis talks to avert collapse": {
 "ko": "네덜란드 정부, 붕괴 방지를 위해 주말 위기 회담 예정",
 "last": "2026-11-17"
+},
+"Dutch group sues government over abrupt end of solar net metering": {
+"ko": "네덜란드 단체, 태양광 계량 시스템의 갑작스러운 중단에 대해 정부를 고소",
+"last": "2026-12-05"
 },
 "Dutch health insurance premiums increasing by between €5.50 and €17.50 per month": {
 "ko": "네덜란드 건강 보험료는 월 €5.50에서 €17.50 사이로 인상됩니다.",
@@ -11466,10 +11646,6 @@
 "EFTA-Vietnam Free Trade Agreement: Practical Implications for Swiss Companies": {
 "ko": "EFTA-베트남 자유 무역 협정: 스위스 기업에 대한 실질적인 영향",
 "last": "2026-10-30"
-},
-"EGAN: Canada Is Key to NH’s North Country Economy": {
-"ko": "이건: 캐나다는 NH의 북부 국가 경제의 핵심입니다.",
-"last": "2026-10-20"
 },
 "EHang and CAAM Announce Sandbox Cooperation on Advanced Air Mobility in Malaysia, Deepening Its Presence in Southeast Asia's Low-Altitude Economy": {
 "ko": "EHang과 CAAM, 말레이시아의 첨단 항공 모빌리티에 대한 샌드박스 협력 발표, 동남아시아 저고도 경제에서의 입지 강화",
@@ -11655,6 +11831,10 @@
 "ko": "EU는 세르비아에게 멤버십 협상에 대한 새로운 희망을 제시하고 더 많은 국가가 곧 가입할 수 있다고 말했습니다.",
 "last": "2026-11-06"
 },
+"EU opens antidumping probe into China, Singapore SAF imports": {
+"ko": "EU, 중국, 싱가포르 SAF 수입품에 대한 반덤핑 조사 시작",
+"last": "2026-12-05"
+},
 "EU plan obliges Netherlands to take in asylum seekers or provide financial support": {
 "ko": "EU 계획은 네덜란드에 망명 신청자를 받아들이거나 재정 지원을 제공하도록 의무화합니다.",
 "last": "2026-11-08"
@@ -11733,7 +11913,7 @@
 },
 "EU's China-targeted hybrid import quotas extend to Serbia, other countries": {
 "ko": "EU의 중국 대상 하이브리드 수입 할당량이 세르비아 및 기타 국가로 확대됩니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "EU's Hansen says US trade uncertainty is drawing Mexico, Europe closer": {
 "ko": "EU의 Hansen은 미국의 무역 불확실성으로 인해 멕시코와 유럽이 더 가까워지고 있다고 말했습니다.",
@@ -11795,6 +11975,10 @@
 "ko": "독점: 브라질의 차기 재무장관은 은행 서류에 보고된 USP 철학 학위를 받지 못했습니다.",
 "last": "2026-12-03"
 },
+"EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say": {
+"ko": "독점: 중국이 전례 없는 우주 실험에서 미사일에 위성 무기를 발사했다고 소식통이 전했습니다.",
+"last": "2026-12-05"
+},
 "EXCLUSIVE: GM plans 20% boost in robotics as factory costs rise": {
 "ko": "독점: GM은 공장 비용이 상승함에 따라 로봇공학 분야를 20% 늘릴 계획입니다.",
 "last": "2026-11-19"
@@ -11830,6 +12014,10 @@
 "EXCLUSIVE: Pfizer to stop selling Premarin hormone therapy in Canada": {
 "ko": "독점: 화이자, 캐나다에서 프레마린 호르몬 치료제 판매 중단",
 "last": "2026-11-14"
+},
+"EXCLUSIVE: Polish defence chief warns NATO lacks air defence to handle Russian threats, letter shows": {
+"ko": "독점: 폴란드 국방장관은 나토가 러시아의 위협을 처리할 대공방어력이 부족하다고 경고했다.",
+"last": "2026-12-05"
 },
 "EXCLUSIVE: Taiwan tells Meta thousands of China-linked accounts seek to influence elections": {
 "ko": "독점: 대만, Meta에 수천 개의 중국 관련 계정이 선거에 영향을 미치려고 한다고 알려옴",
@@ -12015,6 +12203,10 @@
 "ko": "네덜란드와 바르셀로나의 에든버러 상공회의소 무역 사절단",
 "last": "2026-10-23"
 },
+"Edmundo González, Venezuela's election winner, returns from exile in Spain": {
+"ko": "베네수엘라의 선거 당선자 에드문도 곤살레스가 스페인 망명에서 귀국했다.",
+"last": "2026-12-05"
+},
 "Education Department holds Organizing class in Canada": {
 "ko": "교육부, 캐나다에서 조직 수업 개최",
 "last": "2026-10-29"
@@ -12058,6 +12250,10 @@
 "Egypt Advances Adoption of Hydraulic Fracturing, Horizontal Drilling Tech": {
 "ko": "이집트, 수압파쇄, 수평 시추 기술 채택 촉진",
 "last": "2026-11-05"
+},
+"Egypt And Italy Sign Fourth Debt Swap Tranche Agreement Worth $7.6M": {
+"ko": "이집트와 이탈리아, 760만 달러 규모의 네 번째 부채 교환 트랜치 계약 체결",
+"last": "2026-12-05"
 },
 "Egypt Eyes Billions in New Investment to Revive Oil and Gas Production": {
 "ko": "이집트, 석유 및 가스 생산 재개를 위해 수십억 달러의 신규 투자 주목",
@@ -12337,11 +12533,11 @@
 },
 "Egypt reiterates call for protection of its embassy in The Hague": {
 "ko": "이집트, 헤이그 주재 자국 대사관 보호 촉구",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Egypt reiterates support for US$550 million Alexandria tyre expansion": {
 "ko": "이집트, 알렉산드리아 타이어 확장에 대한 5억 5천만 달러 지원 재확인",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Egypt reopens embassy in Tripoli after a 12-year hiatus": {
 "ko": "이집트, 12년 만에 트리폴리 주재 대사관 재개장",
@@ -12425,7 +12621,7 @@
 },
 "Egypt to announce Chinese partnerships for local EV tyre, battery production - Economy - Business": {
 "ko": "이집트, 현지 EV 타이어, 배터리 생산을 위한 중국 파트너십 발표 - 경제 - 비즈니스",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Egypt to cut government spending, boost strategic reserves amid regional tensions": {
 "ko": "이집트, 지역적 긴장 속에서 정부 지출을 삭감하고 전략적 비축액을 늘릴 예정",
@@ -12434,6 +12630,10 @@
 "Egypt to receive IMF loans following economic reforms": {
 "ko": "이집트, 경제 개혁에 따라 IMF 대출 받을 예정",
 "last": "2026-11-21"
+},
+"Egypt to test cash subsidies in Beheira starting January 2027": {
+"ko": "이집트, 2027년 1월부터 베헤이라에서 현금 보조금 테스트",
+"last": "2026-12-05"
 },
 "Egypt to unveil major industrial project with African country in November: Industry minister - Economy - Business": {
 "ko": "이집트, 11월 아프리카 국가와 주요 산업 프로젝트 공개: 산업부 장관 - 경제 - 비즈니스",
@@ -12815,6 +13015,10 @@
 "ko": "이집트의 의료 관광 플랫폼, 외국 보험 계약 체결 당국으로 986개 제공업체 유치 - 건강 - 이집트",
 "last": "2026-11-19"
 },
+"Egypt’s minister of youth meets Saudi GEA Chairman Turki Al-Sheikh": {
+"ko": "이집트 청소년부 장관, 사우디 GEA 회장 투르키 알 셰이크(Turki Al-Sheikh) 만나",
+"last": "2026-12-05"
+},
 "Egypt’s parliament approves military support to defend Saudi Arabia": {
 "ko": "이집트 의회, 사우디아라비아 방어를 위한 군사 지원 승인",
 "last": "2026-10-29"
@@ -12857,7 +13061,7 @@
 },
 "El Banco Santander plantea 2.308 despidos en el ERE de sus filiales tecnológicas": {
 "ko": "Banco Santander는 기술 자회사 ERE에서 2,308명의 해고를 제안했습니다.",
-"last": "2026-12-03"
+"last": "2026-12-05"
 },
 "El Comité de Huelga establece su calendario de movilizaciones hasta las elecciones del 29 de noviembre": {
 "ko": "우엘가 위원회는 11월 29일 선거까지 동원 일정을 확정합니다.",
@@ -12897,7 +13101,7 @@
 },
 "El Niño pounds California and northern Mexico with flooding and landslides": {
 "ko": "엘니뇨로 인해 캘리포니아와 멕시코 북부에 홍수와 산사태가 발생",
-"last": "2026-12-03"
+"last": "2026-12-05"
 },
 "El Niño’s Double Edge: Chile’s Desert Blooms as Latin America Faces Peril": {
 "ko": "엘니뇨의 이중 가장자리: 라틴 아메리카가 위험에 직면하면서 칠레의 사막이 피어납니다",
@@ -13315,6 +13519,10 @@
 "ko": "Euronews의 Attila Kert가 헝가리 공영 방송사를 이끌게 되었습니다.",
 "last": "2026-11-23"
 },
+"Europe Rendezvous - Romania's 20 years in the EU: An unfinished European journey (part 2)": {
+"ko": "유럽 랑데부 - 루마니아의 EU 가입 20년: 끝나지 않은 유럽 여정(2부)",
+"last": "2026-12-05"
+},
 "Europe Struggles to Sustain Support for Ukraine": {
 "ko": "유럽은 우크라이나에 대한 지원을 유지하기 위해 고군분투하고 있습니다",
 "last": "2026-11-03"
@@ -13362,6 +13570,10 @@
 "Europe's highest ratio overnight stay/inhabitant is in Croatia": {
 "ko": "유럽에서 가장 높은 숙박비/거주자는 크로아티아입니다.",
 "last": "2026-10-21"
+},
+"Europe's timeline for next generation encryption must be sped up, Romanian minister says": {
+"ko": "유럽의 차세대 암호화 일정을 가속화해야 한다고 루마니아 장관이 밝혔습니다.",
+"last": "2026-12-05"
 },
 "European Antitrust Agenda: EU Commission Advances Nvidia Probe; Ministers Take on China Trade Strategy": {
 "ko": "유럽 반독점 의제: EU 집행위원회, 엔비디아 조사 진전; 장관들이 중국 무역 전략에 참여",
@@ -13617,7 +13829,7 @@
 },
 "Explicador: ¿Cómo se determina el aumento del salario mínimo en México?": {
 "ko": "설명자: 멕시코에서는 최저 임금 인상이 어떻게 결정되나요?",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Explicador: ¿Cómo se reducirá la jornada laboral en México a partir de 2027?": {
 "ko": "설명자: 2027년부터 멕시코의 근무일은 어떻게 단축되나요?",
@@ -13827,6 +14039,10 @@
 "ko": "팩토리얼 에너지(Factorial Energy)는 이름이 알려지지 않은 \"톱 10\" 자동차 제조업체와 파트너십을 맺었습니다.",
 "last": "2026-12-04"
 },
+"Facts, stats and trivia ahead of the 2026 Abu Dhabi GP": {
+"ko": "2026년 아부다비 GP에 대한 사실, 통계, 상식",
+"last": "2026-12-05"
+},
 "Fahmi: Malaysia considers accelerating quantum migration to boost data security": {
 "ko": "Fahmi: 말레이시아는 데이터 보안 강화를 위해 양자 마이그레이션 가속화를 고려하고 있습니다.",
 "last": "2026-11-10"
@@ -13929,7 +14145,7 @@
 },
 "Fed holds interest rates steady as inflation hits 3-year high": {
 "ko": "연준은 인플레이션이 3년래 최고치에 도달함에 따라 금리를 안정적으로 유지했습니다.",
-"last": "2026-11-23"
+"last": "2026-12-05"
 },
 "Fed leaves interest rates unchanged despite inflation in the US": {
 "ko": "연준은 미국의 인플레이션에도 불구하고 금리를 동결",
@@ -13999,6 +14215,10 @@
 "ko": "Fils-Aimé, 스위스 및 루마니아 대사로부터 신임장 수령",
 "last": "2026-10-31"
 },
+"Fim da greve: ônibus da BsBus voltam a circular no DF nesta quinta-feira (3)": {
+"ko": "파업 종료: 이번 주 목요일에 BsBus 버스가 DF로 돌아옵니다(3)",
+"last": "2026-12-05"
+},
 "FinMin Nazare says Romania has two offers for the construction of an AI Gigafactory": {
 "ko": "FinMin Nazare는 루마니아가 AI Gigafactory 건설에 대한 두 가지 제안을 가지고 있다고 말했습니다.",
 "last": "2026-11-09"
@@ -14065,7 +14285,7 @@
 },
 "Fireworks set balloons on fire, injuring spectators at Thailand festival": {
 "ko": "태국 불꽃축제 풍선에 불붙어 관중 부상",
-"last": "2026-11-29"
+"last": "2026-12-05"
 },
 "First Afghan Diaspora Dialogue Held in Sweden": {
 "ko": "첫 아프가니스탄 디아스포라 대화, 스웨덴에서 개최",
@@ -14171,6 +14391,10 @@
 "ko": "영국 가을 예산의 5가지 주요 시사점",
 "last": "2026-10-29"
 },
+"Five killed in explosion at Russian nuclear centre, officials say": {
+"ko": "러시아 원자력센터 폭발로 5명 사망",
+"last": "2026-12-05"
+},
 "Five months out, France's presidential race up in the air": {
 "ko": "5개월 앞으로 다가온 프랑스 대선 경선",
 "last": "2026-11-28"
@@ -14186,6 +14410,14 @@
 "Five things to know about Poland's constitutional crisis": {
 "ko": "폴란드의 헌법적 위기에 대해 알아야 할 5가지",
 "last": "2026-11-02"
+},
+"Five ways to beat the heatwave as temperatures hit 40C in many Australian states": {
+"ko": "호주 여러 주에서 기온이 40C에 도달할 때 폭염을 이겨내는 5가지 방법",
+"last": "2026-12-05"
+},
+"Five workers killed in blast at Russia’s main nuclear research center": {
+"ko": "러시아 주요 원자력 연구센터에서 폭발로 작업자 5명 사망",
+"last": "2026-12-05"
 },
 "Five-minute ride, years of effort: Meet the Immigration officer steering the RTS Link’s cross-border operations in Singapore": {
 "ko": "5분 소요, 수년간의 노력: 싱가포르에서 RTS Link의 국경 간 운영을 담당하는 출입국 관리관을 만나보세요",
@@ -14298,6 +14530,10 @@
 "Floodwaters Overwhelm Thailand": {
 "ko": "홍수가 태국을 덮치다",
 "last": "2026-10-21"
+},
+"Floodwaters sweep through Tijuana as Pacific storms batter Mexico": {
+"ko": "태평양 폭풍이 멕시코를 강타하면서 홍수가 티후아나를 휩쓸었습니다.",
+"last": "2026-12-05"
 },
 "Florin Jianu: În opinia mediului de afaceri, salariul minim pe economie pentru anul următor nu poate fi crescut": {
 "ko": "플로린 지아누: 기업 환경에 따르면 내년도 경제 최저 임금은 인상될 수 없습니다.",
@@ -14521,7 +14757,7 @@
 },
 "Formula Penetapan Upah Minimum dan Daftar UMP 2027": {
 "ko": "최저 임금 결정 공식 및 2027 UMP 목록",
-"last": "2026-12-03"
+"last": "2026-12-05"
 },
 "Four European nations sign FTA with Vietnam": {
 "ko": "유럽 4개국, 베트남과 FTA 체결",
@@ -14621,7 +14857,7 @@
 },
 "France Netherlands Industry": {
 "ko": "프랑스 네덜란드 산업",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "France Offers Students Funding, Reforms to Try to End Protests": {
 "ko": "프랑스, 학생 자금 지원, 시위 종식을 위한 개혁 제안",
@@ -14831,10 +15067,6 @@
 "ko": "프랑스, 슈퍼마켓 사이버공격 이란 용의자에 체포영장 요청",
 "last": "2026-11-12"
 },
-"France riot damage doubles: Who pays for thousands of destroyed shops?": {
-"ko": "프랑스 폭동 피해 2배 증가: 파괴된 수천 개의 상점에 대한 비용은 누가 지불하나요?",
-"last": "2026-10-20"
-},
 "France says Iran behind 'unprecedented' cyberattacks on fridges": {
 "ko": "프랑스는 냉장고에 대한 '전례 없는' 사이버 공격의 배후가 이란이라고 밝혔습니다.",
 "last": "2026-11-10"
@@ -15015,6 +15247,10 @@
 "ko": "프랑스와 UAE, 프랑스 예산 문제 속에서 라팔 전투기 개발 부활",
 "last": "2026-10-25"
 },
+"France, UK lead talks to squeeze Russia's 'shadow fleet'": {
+"ko": "프랑스, 영국 주도로 러시아의 '그림자 함대'를 압박하기 위한 회담",
+"last": "2026-12-05"
+},
 "France: Anti-torture Committee calls for improved conditions and security in immigration detention centres": {
 "ko": "프랑스: 고문방지위원회는 이민 구금센터의 환경과 보안 개선을 촉구",
 "last": "2026-10-30"
@@ -15058,6 +15294,10 @@
 "France’s Protests Fuel a Wider Fight Over Europe’s Future": {
 "ko": "프랑스의 시위, 유럽의 미래를 놓고 더욱 광범위한 싸움을 촉발하다",
 "last": "2026-10-29"
+},
+"France’s anti-establishment fervour is showing as wild-card entrants spice up the presidential race | Paul Taylor": {
+"ko": "와일드카드 참가자들이 대선 경쟁을 돋보이게 하면서 프랑스의 반체제 열정이 나타나고 있습니다 | 폴 테일러",
+"last": "2026-12-05"
 },
 "France’s crisis sounds familiar. Is America next?": {
 "ko": "프랑스의 위기는 익숙하게 들린다. 다음은 미국인가요?",
@@ -15169,7 +15409,7 @@
 },
 "French MPs back embryo screening to reduce miscarriages during IVF": {
 "ko": "프랑스 국회의원, IVF 중 유산을 줄이기 위해 배아 검사를 지지",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "French Parliament adopts law obliging internet giants to share revenue with media": {
 "ko": "프랑스 의회, 거대 인터넷 기업이 언론과 수익을 공유하도록 의무화하는 법안 채택",
@@ -15237,7 +15477,7 @@
 },
 "French election frontrunners make Germany a campaign target": {
 "ko": "프랑스 선거 선두 주자들, 독일을 캠페인 목표로 삼다",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "French ex-PM Philippe pledges to slash spending, hike retirement age as Elysée bid falters": {
 "ko": "프랑스 전 총리 필립은 엘리제 입찰이 흔들리면서 지출을 줄이고 은퇴 연령을 높이겠다고 약속했습니다.",
@@ -15259,6 +15499,10 @@
 "ko": "프랑스 정부, 우크라이나 파병으로 정치적 반발에 직면",
 "last": "2026-11-26"
 },
+"French government pays tribute to victims of racist attack: 'Loving France means facing up to the racism that kills'": {
+"ko": "프랑스 정부, 인종차별 공격 피해자 추모 \"프랑스를 사랑하는 것은 살인적인 인종차별에 맞서는 것\"",
+"last": "2026-12-05"
+},
 "French government says 320,000 people protested nationwide on Saturday, fewer than in previous weeks": {
 "ko": "프랑스 정부는 지난 토요일 전국적으로 32만 명이 시위를 벌였다고 밝혔다. 이는 지난주보다 적은 수치다.",
 "last": "2026-11-01"
@@ -15274,6 +15518,10 @@
 "French mayor convicted over refusal to marry undocumented Algerian": {
 "ko": "서류미비 알제리인과의 결혼 거부로 프랑스 시장 유죄 판결",
 "last": "2026-12-02"
+},
+"French mayor's conviction for blocking marriage exposes immigration tensions": {
+"ko": "결혼을 금지한 프랑스 시장의 유죄 판결로 이민 긴장이 드러났습니다.",
+"last": "2026-12-05"
 },
 "French media regulator says it will monitor top YouTubers for bias in election coverage": {
 "ko": "프랑스 언론 규제 당국은 선거 보도에 대한 편견이 있는지 최고의 YouTube 사용자를 모니터링할 것이라고 밝혔습니다.",
@@ -15333,7 +15581,7 @@
 },
 "French runners damaged Chilean geoglyph, says culture minister": {
 "ko": "프랑스 주자들이 칠레 지형을 손상시켰다고 문화부 장관이 밝혔습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "French school protests resume on smaller scale after holiday break": {
 "ko": "프랑스 학교 시위, 연휴 이후 소규모 재개",
@@ -15395,13 +15643,13 @@
 "ko": "칠레 과수원에서 심천 진열대까지: 무역 촉진을 통해 신선한 수입을 가속화하는 방법",
 "last": "2026-11-27"
 },
+"From Commitment to Action: Saudi Arabia Advancing Clean Cooking Through Global Partnerships": {
+"ko": "약속에서 행동으로: 글로벌 파트너십을 통해 청정 요리를 발전시키는 사우디아라비아",
+"last": "2026-12-05"
+},
 "From Debt to Jail, Panama’s New Strategy to Tackle Unpaid Child Support": {
 "ko": "부채에서 감옥까지, 무급 자녀 양육비 문제를 해결하기 위한 파나마의 새로운 전략",
 "last": "2026-11-27"
-},
-"From France to Albania, how social unrest is fueling protests across Europe": {
-"ko": "프랑스에서 알바니아에 이르기까지, 사회 불안이 유럽 전역에서 시위를 촉발하는 방법",
-"last": "2026-10-20"
 },
 "From Hardware Backstage to the Apple Summit: Who Is the New CEO John Ternus?": {
 "ko": "하드웨어 백스테이지부터 Apple Summit까지: 새로운 CEO John Ternus는 누구일까요?",
@@ -15757,7 +16005,7 @@
 },
 "Gazdaság - Megállapodtak a jövő évi bérekről, jelentősen emelkedhet a minimálbér": {
 "ko": "경제 - 내년도 임금 합의, 최저임금 대폭 인상 가능성",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Gazdaság - Mélyponton a Volvo, 333 millió eurós veszteség és tömeges leépítés az autógyárnál": {
 "ko": "경제 - 볼보는 3억 3300만 유로의 손실과 자동차 공장의 대규모 축소로 최악의 상황에 처해 있습니다.",
@@ -15765,7 +16013,7 @@
 },
 "Gazdaság: Országos sztrájk miatt leáll a légi közlekedés Belgiumban": {
 "ko": "경제: 전국 파업으로 인해 벨기에 항공 여행이 중단되었습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Gazdaság: Virovácz Péter: kisebb minimálbér-emelés is elég lesz, jövőre jöhet az első felminősítés": {
 "ko": "경제: Péter Virovácz: 최저 임금이 조금만 인상되더라도 충분할 것입니다. 첫 번째 업그레이드는 내년에 이루어질 것입니다.",
@@ -15943,6 +16191,10 @@
 "ko": "독일 국방장관 \"러시아는 우크라이나와의 평화에 관심 없다\"",
 "last": "2026-10-27"
 },
+"German econ minister rejects further power grid nationalisation": {
+"ko": "독일 경제장관, 추가 전력망 국유화 거부",
+"last": "2026-12-05"
+},
 "German film festival celebrates cinematic diversity in China": {
 "ko": "독일 영화제는 중국 영화의 다양성을 기념합니다.",
 "last": "2026-11-14"
@@ -16115,6 +16367,10 @@
 "ko": "독일은 우크라이나의 델타 전투 시스템에 접근할 수 있는 첫 번째 국가입니다.",
 "last": "2026-11-25"
 },
+"Germany has a bold plan to lock in EU support for Ukraine. Will it work?": {
+"ko": "독일은 우크라이나에 대한 EU의 지원을 확보하려는 대담한 계획을 가지고 있습니다. 작동할까요?",
+"last": "2026-12-05"
+},
 "Germany hopes for progress in ending conflicts after US election": {
 "ko": "독일은 미국 선거 이후 분쟁 종식에 진전이 있기를 희망합니다.",
 "last": "2026-11-05"
@@ -16253,7 +16509,7 @@
 },
 "Germany protests to Russian envoy over 'dangerous, provocative' attack near Kyiv embassy": {
 "ko": "독일, 키예프 대사관 근처 '위험하고 도발적인' 공격에 러시아 특사에 항의",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Germany raises defense spending while cutting aid and UN contributions": {
 "ko": "독일, 원조와 유엔 분담금을 삭감하면서 국방비 지출 늘리기",
@@ -16319,10 +16575,6 @@
 "ko": "독일, 격렬한 회담 후 에너지 비용 완화 계약 체결",
 "last": "2026-11-19"
 },
-"Germany summons Iranian amb. over attempted attack on Jewish leader": {
-"ko": "독일, 유태인 지도자에 대한 공격 시도에 대해 이란 앰브 소환",
-"last": "2026-10-20"
-},
 "Germany to Elect Bavarian as First Female President, Reports Say": {
 "ko": "독일, 최초의 여성 대통령으로 바이에른 출신 선출",
 "last": "2026-11-07"
@@ -16330,6 +16582,10 @@
 "Germany to allow site exit for offshore wind developers – media reports": {
 "ko": "독일, 해상 풍력 개발자의 현장 퇴출 허용 – 언론 보도",
 "last": "2026-10-30"
+},
+"Germany to expedite missile deliveries to Ukraine after Russian drones damage embassy": {
+"ko": "러시아 드론이 대사관을 손상시킨 후 독일, 우크라이나에 미사일 배송을 신속히 처리",
+"last": "2026-12-05"
 },
 "Germany to hold talks with Italy, Japan on next-generation fighter jet program": {
 "ko": "독일, 이탈리아·일본과 차세대 전투기 프로그램 논의",
@@ -16401,7 +16657,7 @@
 },
 "Germany's civil society alliance takes on the far right": {
 "ko": "독일 시민사회동맹, 극우파 장악",
-"last": "2026-12-02"
+"last": "2026-12-05"
 },
 "Germany's economic recovery is threatened by demographics and debt": {
 "ko": "독일의 경제 회복은 인구 통계와 부채로 인해 위협받고 있습니다.",
@@ -16461,7 +16717,7 @@
 },
 "Germany, partners aim to finalize 'return hubs' by year end": {
 "ko": "독일, 파트너들, 연말까지 '반환 허브' 완성 목표",
-"last": "2026-11-30"
+"last": "2026-12-05"
 },
 "Germany-Russia trade plummets in nearly 5 years of Ukraine war | Daily Sabah": {
 "ko": "독일-러시아 무역은 우크라이나 전쟁으로 거의 5년 만에 급락 | 데일리 사바",
@@ -16489,7 +16745,7 @@
 },
 "Germany: Is Saxony-Anhalt's economy really struggling?": {
 "ko": "독일: 작센안할트 경제가 정말 어려움을 겪고 있나요?",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Germany: More than 120,000 young people protest against crumbling education system and war": {
 "ko": "독일: 120,000명이 넘는 젊은이들이 무너지는 교육 시스템과 전쟁에 반대하며 시위를 벌이고 있습니다.",
@@ -16574,10 +16830,6 @@
 "GhanaFest Europe targets Dutch investment with second trade expo in Amsterdam": {
 "ko": "GhanaFest Europe은 암스테르담에서 열리는 두 번째 무역 박람회를 통해 네덜란드 투자를 목표로 하고 있습니다.",
 "last": "2026-11-25"
-},
-"Ghost Towns & Goosebumps: Poland’s Creepiest Places": {
-"ko": "유령 마을과 구스범스: 폴란드에서 가장 소름끼치는 장소",
-"last": "2026-10-20"
 },
 "Gibran Rakabuming Raka: Indonesia's vice president resigns amid signs ruling alliance is fraying": {
 "ko": "지브란 라카부밍 라카: 인도네시아 부통령, 통치 동맹 약화 조짐 속에 사임",
@@ -16730,6 +16982,10 @@
 "Goodyear Tire CEO Mark Stewart steps down as company continues turnaround plan": {
 "ko": "Goodyear Tire CEO 마크 스튜어트(Mark Stewart) 회사가 턴어라운드 계획을 계속함에 따라 사임",
 "last": "2026-11-12"
+},
+"Goodyear Tire Debt Gets Flattened Amid Tariff Headwinds": {
+"ko": "관세 역풍 속에서 굿이어 타이어 부채가 줄어들다",
+"last": "2026-12-05"
 },
 "Goodyear Tire stock hits 52-week low at 3.47 USD": {
 "ko": "Goodyear Tire 주가는 3.47 USD로 52주 최저치를 기록했습니다.",
@@ -16945,11 +17201,11 @@
 },
 "Grevă pentru majorări salariale: Angajaţii din sectorul public şi privat anunţă o nouă zi de mobilizare pentru marţi": {
 "ko": "급여 인상을 위한 파업: 공공 및 민간 부문 직원들이 화요일에 새로운 동원의 날을 발표",
-"last": "2026-11-30"
+"last": "2026-12-05"
 },
 "Groq names ex-Google Cloud executive Sachin Gupta CEO": {
 "ko": "Groq, 전 Google Cloud 임원 사친 구프타를 CEO로 임명",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Groq reportedly names new CEO after NVIDIA licensing deal and leadership shake-up": {
 "ko": "Groq는 NVIDIA 라이선스 계약 및 리더십 개편 이후 새 CEO를 임명한 것으로 알려졌습니다.",
@@ -17014,6 +17270,10 @@
 "Grève du 5 novembre à Paris : le parcours de la manifestation proposé par la Préfecture entre République et Nation validé par le tribunal administratif": {
 "ko": "11월 5일 파리 파업: 현이 제안한 공화국과 국민 사이의 시위 경로가 행정법원에서 승인됨",
 "last": "2026-11-07"
+},
+"Grève, transports, écoles… A quoi faut-il s’attendre ce mardi 1er décembre ?": {
+"ko": "파업, 교통, 학교… 12월 1일 화요일, 우리는 무엇을 기대해야 할까요?",
+"last": "2026-12-05"
 },
 "Grèves du 5 novembre : perturbations sur les réseaux ferroviaires régionaux, trafic quasi normal sur les TGV et dans le métro parisien": {
 "ko": "11월 5일 파업: 지역 철도 네트워크 중단, TGV 및 파리 지하철 교통 거의 정상화",
@@ -17195,6 +17455,10 @@
 "ko": "칠레 수도에서 우박과 홍수로 도로를 삼켜 환승 노점, 정전 발생",
 "last": "2026-10-21"
 },
+"Hakim Ziyech’s Botafogo Relegated to Brazil’s Second Division": {
+"ko": "하킴 지예흐의 보타포고가 브라질 2부리그로 강등됐다.",
+"last": "2026-12-05"
+},
 "Hamilton Lugar students connect with Japan’s Minister for Public Affairs": {
 "ko": "Hamilton Lugar 학생들, 일본 공보부 장관과 연결",
 "last": "2026-11-02"
@@ -17265,7 +17529,7 @@
 },
 "Hausse du smic au 1er décembre : un baromètre de la CGT pointe le retard des négociations dans les branches": {
 "ko": "12월 1일 최저임금 인상: CGT 지표는 지점 협상 지연을 강조",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Havacılık devinde kriz büyüyor: Bin kişilik işten çıkarma kararı!": {
 "ko": "항공 대기업의 위기가 커지고 있습니다. 수천 명의 직원을 해고하기로 결정했습니다!",
@@ -17367,6 +17631,10 @@
 "ko": "통계청에 따르면 말레이시아의 건강 인플레이션은 2025년에 3%로 두 배 이상 증가합니다.",
 "last": "2026-11-11"
 },
+"Health regulator Cofepris warns of fake Ozempic and Saxenda circulating in Mexico": {
+"ko": "보건 규제 기관인 Cofepris는 멕시코에서 가짜 Ozempic과 Saxenda가 유통되고 있다고 경고했습니다.",
+"last": "2026-12-05"
+},
 "Health-care report highlights chronic conditions, inequities in northern Ontario First Nations": {
 "ko": "의료 보고서는 북부 온타리오 원주민의 만성 질환과 불평등을 강조합니다.",
 "last": "2026-11-21"
@@ -17434,10 +17702,6 @@
 "Heavy rain raises flash flood risk in Thailand's South on 27–30 Nov as Bangkok and its suburbs cool by 1–3°C": {
 "ko": "방콕과 그 교외 지역이 1~3°C 냉각되면서 11월 27~30일 태국 남부에 폭우로 돌발 홍수 위험 증가",
 "last": "2026-11-26"
-},
-"Heavy rain shuts down Istanbul, causing flooding and 2 deaths": {
-"ko": "폭우로 인해 이스탄불이 폐쇄되어 홍수와 2명의 사망자가 발생했습니다.",
-"last": "2026-10-20"
 },
 "Heavy rain shuts down Istanbul, causing flooding and 3 deaths": {
 "ko": "폭우로 이스탄불 폐쇄, 홍수 발생 및 3명 사망",
@@ -17530,6 +17794,10 @@
 "High court orders Dutch government to reassess the security situation in Syria": {
 "ko": "고등법원, 네덜란드 정부에 시리아 안보 상황 재평가 명령",
 "last": "2026-11-13"
+},
+"High fuel prices a key driver of Thailand’s 3.13% inflation rate": {
+"ko": "태국 인플레이션율 3.13%의 주요 원인은 높은 연료비입니다.",
+"last": "2026-12-05"
 },
 "High school exam essay highlights universal health care in Brazil": {
 "ko": "고등학교 시험 에세이에서는 브라질의 보편적 의료 서비스를 강조합니다.",
@@ -17781,7 +18049,11 @@
 },
 "Houthi rebels kill 60 Yemeni soldiers in missile attack near Saudi border": {
 "ko": "후티 반군, 사우디 국경 인근에서 미사일 공격으로 예멘군 60명 사망",
-"last": "2026-12-04"
+"last": "2026-12-05"
+},
+"Houthi rebels strike central Riyadh for first time in years-long war": {
+"ko": "후티 반군, 수년간의 전쟁 만에 처음으로 리야드 중심부 공격",
+"last": "2026-12-05"
 },
 "Houthi strike injures six in southern Saudi Arabia": {
 "ko": "후티 반군 공습, 사우디 남부서 6명 부상",
@@ -17841,7 +18113,7 @@
 },
 "Houthis strike Saudi oil infrastructure as Riyadh intensifies attacks on Yemen": {
 "ko": "리야드가 예멘에 대한 공격을 강화함에 따라 후티 반군이 사우디 석유 기반 시설을 공격합니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Houthis target Saudi Arabia’s Red Sea ports as strikes escalate": {
 "ko": "후티 반군, 공습 확대로 사우디아라비아 홍해 항구 표적으로 삼아",
@@ -17898,6 +18170,10 @@
 "How China’s shrinking population is reshaping its education system": {
 "ko": "중국의 인구 감소가 교육 시스템을 어떻게 재편하고 있는지",
 "last": "2026-11-12"
+},
+"How Chinese EV makers are reshaping Spain's auto industry": {
+"ko": "중국 EV 제조업체가 스페인 자동차 산업을 어떻게 재편하고 있는지",
+"last": "2026-12-05"
 },
 "How Chinese Scholars View U.S. Think Tanks on Taiwan": {
 "ko": "중국 학자들은 대만에 대한 미국 싱크탱크를 어떻게 보는가",
@@ -18037,7 +18313,7 @@
 },
 "How Serbia’s youth fought back – and won": {
 "ko": "세르비아의 젊은이들이 어떻게 반격하고 승리했는지",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "How Should Japan Deal with Trump’s America?": {
 "ko": "일본은 트럼프의 미국을 어떻게 대해야 하는가?",
@@ -18050,6 +18326,10 @@
 "How Singapore supplement brand Recogen develops its joint, bone and muscle health products": {
 "ko": "싱가포르 보충제 브랜드 Recogen이 관절, 뼈, 근육 건강 제품을 개발하는 방법",
 "last": "2026-11-25"
+},
+"How Spain Could Make Remigration an Engine of Economic Modernization": {
+"ko": "스페인이 이민을 경제 현대화의 엔진으로 만들 수 있는 방법",
+"last": "2026-12-05"
 },
 "How Sweden's parties have reacted to the latest political drama": {
 "ko": "스웨덴 정당들이 최신 정치 드라마에 어떻게 반응했는지",
@@ -18086,6 +18366,10 @@
 "How Turkey's deal on Mediterranean maritime boundaries with Libya exacerbates a longtime feud with Greece": {
 "ko": "터키와 리비아의 지중해 해양 경계 협상이 어떻게 그리스와의 오랜 불화를 악화시키는가",
 "last": "2026-10-26"
+},
+"How Turkey’s Growing Michelin Guide Is Fueling Global Culinary Tourism": {
+"ko": "터키의 성장하는 미쉐린 가이드가 글로벌 요리 관광을 촉진하는 방법",
+"last": "2026-12-05"
 },
 "How U.S.-Canada trade tensions are shaping Maine's midterms": {
 "ko": "미국-캐나다 무역 긴장이 메인주 중간고사를 어떻게 형성하고 있는가",
@@ -18151,6 +18435,10 @@
 "ko": "투생 루베르튀르는 영국과 미국과 어떻게 무역 협상을 했나요?",
 "last": "2026-11-20"
 },
+"How did improvements in medicine nutrition and public health reduce mortality in the United Kingdom?": {
+"ko": "의학 영양과 공중 보건의 개선이 영국의 사망률을 어떻게 줄였습니까?",
+"last": "2026-12-05"
+},
 "How did the CAFTA-DR agreement affect trade between El Salvador and the United States?": {
 "ko": "CAFTA-DR 협정은 엘살바도르와 미국 간의 무역에 어떤 영향을 미쳤습니까?",
 "last": "2026-11-09"
@@ -18185,7 +18473,7 @@
 },
 "How many immigrants are in the US?": {
 "ko": "미국에는 얼마나 많은 이민자가 있습니까?",
-"last": "2026-11-21"
+"last": "2026-12-05"
 },
 "How many people live in the United States and how many Americans are eligible to vote in the 2026 midterm elec": {
 "ko": "미국에 얼마나 많은 사람이 살고 있으며, 2026년 중간선거에서 얼마나 많은 미국인이 투표할 자격이 있습니까?",
@@ -18275,6 +18563,10 @@
 "ko": "대량 해고에는 기업이 실수를 저지르기 쉬운 함정이 있다",
 "last": "2026-10-22"
 },
+"Hsiao backs Taiwan’s tourism industry": {
+"ko": "Hsiao는 대만의 관광 산업을 지원합니다",
+"last": "2026-12-05"
+},
 "Huang Backs Kazakhstan’s AI Plans as NVIDIA Expands Partnerships": {
 "ko": "NVIDIA가 파트너십을 확장함에 따라 Huang은 카자흐스탄의 AI 계획을 지지합니다.",
 "last": "2026-10-27"
@@ -18342,10 +18634,6 @@
 "Huelva Ibero-American Film Festival: Genre Mashups, a Vibrant Brazil and an Award for the One-Off Paulina García": {
 "ko": "우엘바 이베로-아메리칸 영화제: 장르 매쉬업, 활기찬 브라질, 일회성 파울리나 가르시아상 수상",
 "last": "2026-11-16"
-},
-"Huge Riots and Antigovernment Protests in France: What to Know": {
-"ko": "프랑스의 대규모 폭동과 반정부 시위: 알아두어야 할 사항",
-"last": "2026-10-20"
 },
 "Huge crowds gather at final pre-election rally of Serbia’s students": {
 "ko": "세르비아 학생들의 최종 선거 전 집회에 수많은 군중이 모였습니다.",
@@ -18443,6 +18731,10 @@
 "ko": "헝가리 언론인들은 오르반의 패배 이후 압박감을 느낀다",
 "last": "2026-10-22"
 },
+"Hungarian minister backs wealth tax despite business concerns": {
+"ko": "헝가리 장관, 기업 우려에도 부유세 지지",
+"last": "2026-12-05"
+},
 "Hungarian police arrest Orbán-era central bank governor on suspicion of fraud and other crimes": {
 "ko": "헝가리 경찰, 사기 등 범죄 혐의로 오르반 시대 중앙은행 총재 체포",
 "last": "2026-10-22"
@@ -18514,10 +18806,6 @@
 "Hungary Releases 50,000 Communist-Era Agent Files": {
 "ko": "헝가리, 공산주의 시대 요원 파일 50,000개 공개",
 "last": "2026-11-06"
-},
-"Hungary Set to Hold Rates After Magyar Unveils Budget Plan": {
-"ko": "헝가리, Magyar 예산 계획 발표 후 요금 보류 설정",
-"last": "2026-10-20"
 },
 "Hungary Weekly Briefing: EU budget showdown, Magyar’s historic Ukraine visit and sweeping tax reforms": {
 "ko": "헝가리 주간 브리핑: EU 예산 대결, 마자르의 역사적인 우크라이나 방문 및 대대적인 세금 개혁",
@@ -18621,7 +18909,7 @@
 },
 "Hungary parliament votes on top prosecutor to boost anti-graft drive": {
 "ko": "헝가리 의회, 청탁 반대 운동 강화 위해 최고 검사 임명 표결",
-"last": "2026-11-06"
+"last": "2026-12-05"
 },
 "Hungary plans to dismantle Orban-era tobacco distribution monopoly, minister says": {
 "ko": "헝가리는 오르반 시대의 담배 유통 독점을 해체할 계획이라고 장관은 밝혔다",
@@ -18630,6 +18918,10 @@
 "Hungary reaffirms support for Albania’s EU integration during Hoxha’s visit to Budapest": {
 "ko": "헝가리는 Hoxha의 부다페스트 방문 동안 알바니아의 EU 통합에 대한 지원을 재확인했습니다.",
 "last": "2026-11-12"
+},
+"Hungary reassesses Russian-backed Paks nuclear project amid energy shift": {
+"ko": "헝가리, 에너지 전환 속에서 러시아가 지원하는 팍스 원자력 프로젝트 재평가",
+"last": "2026-12-05"
 },
 "Hungary recovers $20 million cash in probe of Orban minister": {
 "ko": "헝가리, 오르반 장관 조사에서 현금 2천만 달러 회수",
@@ -18650,10 +18942,6 @@
 "Hungary says it is ready to ditch Russian gas by November 2027": {
 "ko": "헝가리는 2027년 11월까지 러시아산 가스를 버릴 준비가 되어 있다고 밝혔습니다.",
 "last": "2026-12-04"
-},
-"Hungary sees budget deficit falling to 2.8% of output by 2030, PM Magyar says": {
-"ko": "마자르 총리는 헝가리의 예산 적자가 2030년까지 생산량의 2.8% 로 떨어질 것으로 보고 있다고 말했습니다.",
-"last": "2026-10-20"
 },
 "Hungary summons Russian ambassador over drone strikes on western Ukraine": {
 "ko": "헝가리, 우크라이나 서부 드론 공격 관련 러시아 대사 소환",
@@ -18771,10 +19059,6 @@
 "ko": "헝가리: 연구부터 병상까지: 신생아 치료에서 AI의 규제 여정",
 "last": "2026-11-01"
 },
-"Hungary: International coalition to hold fact-finding mission amid media reforms": {
-"ko": "헝가리: 언론 개혁 속에서 진상 규명 임무를 수행하는 국제 연합",
-"last": "2026-10-20"
-},
 "Hungary–China education cooperation expands in Budapest": {
 "ko": "헝가리-중국 교육 협력, 부다페스트에서 확대",
 "last": "2026-11-23"
@@ -18846,6 +19130,10 @@
 "Hungary’s post-Orban shakeout ripples through auto industry as battery production is halted": {
 "ko": "헝가리의 오르반 사태 이후 배터리 생산이 중단되면서 자동차 산업에 파장이 일고 있다",
 "last": "2026-11-02"
+},
+"Hungary’s prime minister says spying on critics was rife during Orbán’s tenure": {
+"ko": "헝가리 총리는 오르반 재임 기간 동안 비평가 염탐이 만연했다고 말했다.",
+"last": "2026-12-05"
 },
 "Hungary’s “New Culture” on Display at the Frankfurt Book Fair": {
 "ko": "프랑크푸르트 도서전에서 헝가리의 '새로운 문화' 전시",
@@ -18973,7 +19261,7 @@
 },
 "IG Metall und Arbeitgeber einigen sich auf 4,3 Prozent mehr Gehalt": {
 "ko": "IG Metall과 고용주는 급여 4.3% 인상에 동의했습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "IG Metall weitet Streiks in Hessen deutlich aus: Was die Gewerkschaft fordert": {
 "ko": "IG Metall은 헤세에서 파업을 대폭 확대하고 있습니다. 노조가 요구하는 것",
@@ -19339,10 +19627,6 @@
 "ko": "칠레 남부 지역 주민들은 집중적인 연어 양식으로 피해를 입은 바다를 보호하기 위해 노력하고 있습니다.",
 "last": "2026-11-06"
 },
-"Income, Education NHL Mortality Gaps Widened in Canada in 2 Decades": {
-"ko": "소득, 교육 NHL 사망률 격차, 캐나다에서 20년 만에 확대",
-"last": "2026-10-20"
-},
 "Incoming Brazil finance minister vows growth amid market unease": {
 "ko": "신임 브라질 재무장관, 시장 불안 속에 성장 다짐",
 "last": "2026-12-04"
@@ -19390,6 +19674,10 @@
 "India's Minister Jitin Prasada visits Hungary": {
 "ko": "지틴 프라사다(Jitin Prasada) 인도 장관이 헝가리를 방문했습니다.",
 "last": "2026-11-09"
+},
+"India's Modi to visit Canada Dec. 11-12 as countries look to ink free trade deal": {
+"ko": "인도의 모디(Modi), 12월 11~12일 캐나다 방문, 국가들이 자유 무역 협정 체결을 모색 중",
+"last": "2026-12-05"
 },
 "India, Austria discuss new avenues in startups during FMs’ meeting": {
 "ko": "인도와 오스트리아, FM 회의에서 스타트업의 새로운 길 논의",
@@ -19462,6 +19750,10 @@
 "Indigenous protest against projects on Indonesia’s “geothermal island” | D+C - Development + Cooperation": {
 "ko": "인도네시아 '지열섬' 프로젝트에 반대하는 원주민 시위 | D+C - 개발 + 협력",
 "last": "2026-10-21"
+},
+"Indonesia 2026 energy subsidies seen topping $40 billion, government plans no increase in 2027 budget": {
+"ko": "인도네시아 2026년 에너지 보조금 400억 달러 돌파, 정부는 2027년 예산 증액 없을 계획",
+"last": "2026-12-05"
 },
 "Indonesia Asks Russia to Stop Recruiting Its Citizens for Ukraine War": {
 "ko": "인도네시아, 러시아에 우크라이나 전쟁을 위한 시민 모집 중단 요청",
@@ -19558,6 +19850,10 @@
 "Indonesia Takes Steps Toward Establishing National Super Pollutant Unit by 2027": {
 "ko": "인도네시아, 2027년까지 국가 초오염물질 관리국(National Super Pollutant Unit) 설립을 향한 발걸음",
 "last": "2026-10-29"
+},
+"Indonesia Targets Rp40 Trillion in National Online Shopping Festival Sales": {
+"ko": "인도네시아, 전국 온라인 쇼핑 페스티벌 매출 40조러피아 목표",
+"last": "2026-12-05"
 },
 "Indonesia Told to ‘Sign Trade Deals with Everyone’ Amid Trump Tariffs": {
 "ko": "인도네시아, 트럼프 관세 속에 '모든 사람과 무역 거래에 서명하라'는 지시",
@@ -19679,9 +19975,17 @@
 "ko": "인도네시아, 대통령을 겨냥한 도청 작전 혐의로 수천 명의 군대를 자카르타에 배치",
 "last": "2026-11-05"
 },
+"Indonesia deploys underwater drones to monitor coral reef health": {
+"ko": "인도네시아, 산호초 건강 모니터링을 위해 수중 드론 배치",
+"last": "2026-12-05"
+},
 "Indonesia deports two Chinese nationals for permit violations": {
 "ko": "인도네시아, 허가 위반 혐의로 중국인 2명 추방",
 "last": "2026-10-29"
+},
+"Indonesia discovers over $200 billion in rare earth reserves, Prabowo says": {
+"ko": "인도네시아, 2000억 달러 이상의 희토류 매장량 발견",
+"last": "2026-12-05"
 },
 "Indonesia discovers rare earth reserves worth over $200 billion, president says": {
 "ko": "인도네시아, 2천억 달러 상당의 희토류 매장량 발견",
@@ -19782,6 +20086,10 @@
 "Indonesia looks to experience-led tourism to broaden visitor offerings": {
 "ko": "인도네시아는 방문객 제공 범위를 넓히기 위해 체험 중심의 관광을 계획하고 있습니다.",
 "last": "2026-10-21"
+},
+"Indonesia looks to turn Indian Ocean trade into industrial growth": {
+"ko": "인도네시아는 인도양 무역을 산업 성장으로 전환하려고 합니다.",
+"last": "2026-12-05"
 },
 "Indonesia meeting Singapore gas terms despite supply cut, minister says": {
 "ko": "인도네시아, 공급 중단에도 불구하고 싱가포르 가스 조건 충족",
@@ -20071,9 +20379,13 @@
 "ko": "인도네시아와 말레이시아, 문화 유대 강화를 위해 공동 영화와 음악 추진",
 "last": "2026-10-22"
 },
+"Indonesia, Malaysia safeguard Mak Yong theater, recognized by UNESCO": {
+"ko": "인도네시아와 말레이시아, 유네스코가 인정한 막용 극장 보호",
+"last": "2026-12-05"
+},
 "Indonesia, Netherlands eye joint cooperation targets through 2030": {
 "ko": "인도네시아, 네덜란드, 2030년까지 공동 협력 목표",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Indonesia, Netherlands strengthen waste management cooperation": {
 "ko": "인도네시아, 네덜란드 폐기물 관리 협력 강화",
@@ -20082,6 +20394,10 @@
 "Indonesia, Saudi Arabia join hands to develop creative economy": {
 "ko": "인도네시아와 사우디아라비아가 창조경제 발전을 위해 손을 잡았다",
 "last": "2026-11-22"
+},
+"Indonesia, Sierra Leone explore stronger higher education partnerships": {
+"ko": "인도네시아, 시에라리온, 더욱 강력한 고등교육 파트너십 모색",
+"last": "2026-12-05"
 },
 "Indonesia, Singapore at odds as gas export cut raises energy concerns": {
 "ko": "가스 수출 감소로 인해 에너지 문제가 제기되면서 인도네시아와 싱가포르가 대립하고 있습니다.",
@@ -20118,6 +20434,10 @@
 "Indonesian Foreign Minister Invites Netherlands to Invest in Giant Sea Wall": {
 "ko": "인도네시아 외무부 장관, 네덜란드에 거대 방파제 투자 요청",
 "last": "2026-12-03"
+},
+"Indonesian Night in Cairo celebrates cultural ties as Egypt, Indonesia target $5 bln in trade by 2030": {
+"ko": "카이로에서 열린 인도네시아의 밤은 이집트와 인도네시아가 2030년까지 무역 50억 달러를 목표로 문화적 유대를 기념합니다.",
+"last": "2026-12-05"
 },
 "Indonesian immmigration denies leak of 90 million passport records": {
 "ko": "인도네시아 이민국, 여권 기록 9천만 건 유출 부인",
@@ -20362,6 +20682,10 @@
 "Integration of immigrants in Germany: Much has been accomplished but problems remain": {
 "ko": "독일 내 이민자 통합: 많은 성과가 있었지만 여전히 문제가 남아 있습니다.",
 "last": "2026-11-15"
+},
+"Inter-agency cooperation at the centre of Regional Political Finance Conference in Panama": {
+"ko": "파나마 지역정치재정회의 중심 기관간 협력",
+"last": "2026-12-05"
 },
 "Interconnected barriers hinder Indonesia’s tiered mental health referrals": {
 "ko": "상호 연결된 장벽이 인도네시아의 계층화된 정신건강 의뢰를 방해합니다.",
@@ -20651,6 +20975,10 @@
 "ko": "이스라엘은 모스크바를 화나게 할 것이라는 두려움에도 불구하고 우크라이나가 러시아를 공습하는 것을 조용히 돕습니다.",
 "last": "2026-12-02"
 },
+"Israel supporter Ebba Busch named as Sweden’s next foreign minister": {
+"ko": "이스라엘 차기 외무장관에 이스라엘 지지자 에바 부시(Ebba Busch)가 임명됐다.",
+"last": "2026-12-05"
+},
 "Israel to ban far-left French politician Jean-Luc Mélenchon from entry": {
 "ko": "이스라엘, 프랑스 극좌 정치인 장 뤽 멜렌숑 입국 금지",
 "last": "2026-11-13"
@@ -20674,6 +21002,10 @@
 "Israeli Woman Whose Husband Was Killed In Egypt Terror Attack On Oct. 8, 2023 Dies At 35": {
 "ko": "2023년 10월 8일 이집트 테러로 남편이 사망한 이스라엘 여성, 35세로 사망",
 "last": "2026-11-04"
+},
+"Israeli author Eshkol Nevo’s book event canceled in Rome; Italian culture minister: ‘Unacceptable’": {
+"ko": "이스라엘 작가 Eshkol Nevo의 로마 도서 행사가 취소되었습니다. 이탈리아 문화장관 \"받아들일 수 없다\"",
+"last": "2026-12-05"
 },
 "Israeli defense officials visit Morocco to deepen ties, inaugurate attaché office": {
 "ko": "이스라엘 국방부 관계자, 관계 강화를 위해 모로코를 방문하고 무관 사무실을 개설했습니다.",
@@ -20726,6 +21058,10 @@
 "Italian envoy highlights education for Indonesias coffee industry": {
 "ko": "이탈리아 특사, 인도네시아 커피 산업 교육 강조",
 "last": "2026-12-04"
+},
+"Italian film museum screens Taiwanese films on authoritarian era": {
+"ko": "이탈리아 영화 박물관, 권위주의 시대의 대만 영화 상영",
+"last": "2026-12-05"
 },
 "Italian government splits over aid to Kyiv after joining Abu Dhabi": {
 "ko": "이탈리아 정부, 아부다비 합류 후 키예프 지원 중단",
@@ -20807,10 +21143,6 @@
 "ko": "이탈리아, 파업 블록 도로에서 트럭 운전사 이후 식량 및 연료 부족 경험",
 "last": "2026-10-23"
 },
-"Italy Faces Parallel Protests in the North and South": {
-"ko": "이탈리아, 남북 병행 시위 직면",
-"last": "2026-10-20"
-},
 "Italy Keynote Speaker and Futurist | Hire #1 Scott Steinberg": {
 "ko": "이탈리아 기조연설자 겸 미래학자 | #1 Scott Steinberg를 고용하세요",
 "last": "2026-11-02"
@@ -20838,10 +21170,6 @@
 "Italy Proposes Restitution Panel for Nazi-Looted Art": {
 "ko": "이탈리아, 나치 약탈 미술품 배상 패널 제안",
 "last": "2026-11-04"
-},
-"Italy Protest": {
-"ko": "이탈리아 시위",
-"last": "2026-10-20"
 },
 "Italy Sees Collapse in its Homicide Rate to 3rd Lowest in the EU": {
 "ko": "이탈리아, 살인율이 유럽연합(EU)에서 세 번째로 낮은 수준으로 하락",
@@ -20959,6 +21287,10 @@
 "ko": "이탈리아, 미켈란젤로의 다비드 성기에 대한 농담으로 넷플릭스에 벌금 부과",
 "last": "2026-12-04"
 },
+"Italy fines Netflix over joke about Michelangelo’s David’s genitals": {
+"ko": "이탈리아, 미켈란젤로의 다비드 성기에 대한 농담으로 넷플릭스에 벌금 부과",
+"last": "2026-12-05"
+},
 "Italy flotilla torture case against IDF officials even broader than ICC war crimes": {
 "ko": "ICC 전쟁범죄보다 더 광범위한 IDF 관리들에 대한 이탈리아 소함대 고문 사건",
 "last": "2026-10-27"
@@ -21017,7 +21349,7 @@
 },
 "Italy ready to review tax hikes on banks following ECB criticism": {
 "ko": "이탈리아, ECB 비판에 은행 세금 인상 검토 준비",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Italy rebukes Ukraine over attacks on Russian ships in Libya": {
 "ko": "이탈리아, 리비아에서 러시아 선박 피습한 우크라이나 비난",
@@ -21086,6 +21418,10 @@
 "Italy to weigh tougher sanctions on Israeli occupiers after West Bank church attacks: Foreign minister": {
 "ko": "이탈리아, 서안 지구 교회 공격 이후 이스라엘 점령자들에 대한 더 강력한 제재를 가할 것 : 외무 장관",
 "last": "2026-12-02"
+},
+"Italy urges ‘balanced agreement’ on EU’s long-term budget in talks with von der Leyen": {
+"ko": "이탈리아, 폰 데어 라이엔과의 회담에서 EU 장기 예산에 대한 '균형 잡힌 합의' 촉구",
+"last": "2026-12-05"
 },
 "Italy working on changes to 'exit tax', economy minister tells industry lobby groups": {
 "ko": "이탈리아, '출국세' 변경 작업 중, 경제부 장관이 업계 로비 단체에 전함",
@@ -21265,7 +21601,7 @@
 },
 "Italy’s Salvini calls Islam the country’s ‘number one problem’": {
 "ko": "이탈리아의 살비니는 이슬람이 국가의 '가장 큰 문제'라고 부른다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Italy’s industry minister urges the EU to defend protected wine names from U.S. challenges": {
 "ko": "이탈리아 산업부 장관, 미국의 도전으로부터 보호받는 와인 이름을 보호할 것을 유럽연합에 촉구",
@@ -21286,6 +21622,10 @@
 "Italy’s proposed exit tax causes ructions": {
 "ko": "이탈리아가 제안한 출국세, 소동을 일으키다",
 "last": "2026-11-14"
+},
+"Italy’s right has made Islam itself the enemy": {
+"ko": "이탈리아의 우파는 이슬람 자체를 적으로 만들었다.",
+"last": "2026-12-05"
 },
 "Italy’s self-described ‘hellraiser’ wants a say in Meloni’s second term": {
 "ko": "이탈리아의 자칭 '헬레이저'가 멜로니 총리의 두 번째 임기에 발언권을 원합니다.",
@@ -21369,7 +21709,7 @@
 },
 "Janus Electric appoints former Renault Netherlands CEO to lead commercial and financing push": {
 "ko": "야누스 일렉트릭(Janus Electric), 상업 및 금융 추진을 이끌 전 르노 네덜란드 CEO 임명",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Japan 9.9 Earthquake Alert Retracted After System Error": {
 "ko": "시스템 오류 후 일본 9.9 지진 경보가 철회됨",
@@ -21583,6 +21923,10 @@
 "ko": "일본 축제에서는 일반적으로 어린이를 위한 의식을 통해 애완동물을 축복합니다.",
 "last": "2026-11-02"
 },
+"Japan finalising plan to hike 5-year defence budget to 70 trillion yen, sources say": {
+"ko": "일본, 5개년 국방예산 70조엔 증액 계획 최종 확정",
+"last": "2026-12-05"
+},
 "Japan firms say rate hikes are starting to bite, new study shows": {
 "ko": "일본 기업들은 금리 인상이 부담스러워지기 시작했다고 새로운 연구에서 밝혔습니다.",
 "last": "2026-11-27"
@@ -21601,7 +21945,7 @@
 },
 "Japan health ministry panel greenlights oral obesity drug Foundayo": {
 "ko": "일본 보건부 패널, 구강 비만 치료제 파운데이요 승인",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Japan holds second consular meeting with reporter detained by Russia": {
 "ko": "일본, 러시아 억류 기자와 2차 영사회담",
@@ -21699,9 +22043,17 @@
 "ko": "PMI에 따르면 일본 서비스 활동이 5개월 연속 확대",
 "last": "2026-11-05"
 },
+"Japan set to raise income requirements for ‘Highly Skilled Professional’ visa": {
+"ko": "일본, '고도 전문직' 비자 소득 요건 상향 조정",
+"last": "2026-12-05"
+},
 "Japan shifting to wage-driven inflation phase, finance minister says": {
 "ko": "일본 재무장관 \"임금주도 인플레이션 국면으로 전환 중\"",
 "last": "2026-10-21"
+},
+"Japan to Cut GSDF Personnel by 10,000 in 10 Years": {
+"ko": "일본, 10년 안에 GSDF 인원 1만명 감축",
+"last": "2026-12-05"
 },
 "Japan to No Longer Use “Abnormal Delivery” in Official Documents": {
 "ko": "일본, 더 이상 공식 문서에 '비정상 배송' 사용 금지",
@@ -21885,7 +22237,7 @@
 },
 "Japan, US finance chiefs reaffirm FX cooperation as yen slumps": {
 "ko": "일본, 미국 재무장관, 엔화 약세로 FX 협력 재확인",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Japan, Vietnam Eye Economic Security Ties as To Lam Visits Tokyo": {
 "ko": "일본과 베트남, To Lam의 도쿄 방문으로 경제 안보 관계에 주목",
@@ -21977,7 +22329,7 @@
 },
 "Japan’s Takaichi Meets Peru and Chile Leaders to Reduce Dependence on Chinese Minerals": {
 "ko": "일본 다카이치, 중국 광물에 대한 의존도 줄이기 위해 페루·칠레 지도자 만나",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Japan’s Top Labor Union Targets Big Pay Bump, in Line With BOJ Aims": {
 "ko": "일본 최고 노동조합, BOJ 목표에 맞춰 급여 대폭 인상 목표",
@@ -22046,10 +22398,6 @@
 "Jet-Powered Drone Violates Moldova’s Airspace Twice During Russian Attack on Ukraine": {
 "ko": "러시아의 우크라이나 공격 중 제트 추진 드론이 몰도바 영공을 두 번 침범했습니다.",
 "last": "2026-11-23"
-},
-"Jet-Powered Drones Push Ukraine, Poland and Brussels Toward New Countermeasures": {
-"ko": "제트 추진 드론, 우크라이나, 폴란드, 브뤼셀에 새로운 대응책 추진",
-"last": "2026-10-20"
 },
 "Ji.hlava takes stock of Czech documentary’s global success and domestic challenges": {
 "ko": "Ji.hlava는 체코 다큐멘터리의 글로벌 성공과 국내 과제를 살펴봅니다.",
@@ -22165,7 +22513,7 @@
 },
 "José Mulino, President of Panama, on Panama’s geopolitical importance": {
 "ko": "파나마 대통령 호세 물리노(José Mulino)가 파나마의 지정학적 중요성에 대해 이야기하다",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Journalist-Turned-PM Faces Daunting Challenges in Romania": {
 "ko": "언론인 출신 PM, 루마니아에서 어려운 도전에 직면하다",
@@ -22226,6 +22574,10 @@
 "KATSEYE Postpones Mexico City Show Due To Illness": {
 "ko": "Katseye, 질병으로 인해 멕시코 시티 쇼 연기",
 "last": "2026-11-30"
+},
+"KDM Tetapkan UMK di Jabar 2027, Kota Bekasi Terbesar Rp6.480.058": {
+"ko": "KDM, 2027년 자바주 최저임금(UMK) 결정. 브카시시가 6,480,058루피아로 가장 높음",
+"last": "2026-12-05"
 },
 "KHNP vows ‘no delay’ in Czech nuclear project after talks with builders collapse": {
 "ko": "한수원, 건설사들과 협상 결렬 후 체코 원전 프로젝트 '지연 없음' 다짐",
@@ -22430,6 +22782,10 @@
 "Kazakhstan Jails Activists for Peaceful Xinjiang Protest": {
 "ko": "카자흐스탄, 신장 평화 시위를 위해 활동가들을 감옥에 가두다",
 "last": "2026-10-21"
+},
+"Kazakhstan Keeps Base Rate at 15.75% as Inflation Remains Elevated": {
+"ko": "카자흐스탄은 인플레이션이 계속 상승함에 따라 기본 금리를 15.75%로 유지합니다.",
+"last": "2026-12-05"
 },
 "Kazakhstan Launches 125 Industrial Projects as It Seeks to Expand Domestic Manufacturing": {
 "ko": "카자흐스탄, 국내 제조 확대를 위해 125개 산업 프로젝트 착수",
@@ -22669,7 +23025,7 @@
 },
 "Kazakhstan congratulates Romania on Great Union Day": {
 "ko": "카자흐스탄은 루마니아의 위대한 연합의 날을 축하합니다",
-"last": "2026-12-02"
+"last": "2026-12-05"
 },
 "Kazakhstan cuts by 50bp as the region continues to defy global hawks": {
 "ko": "카자흐스탄은 지역이 글로벌 매파에 계속 저항함에 따라 50bp 인하되었습니다.",
@@ -22722,6 +23078,10 @@
 "Kazakhstan ratifies mutual legal assistance agreement with Singapore": {
 "ko": "카자흐스탄, 싱가포르와 상호 법률 지원 계약 비준",
 "last": "2026-12-02"
+},
+"Kazakhstan ready to boost manufactured exports to ECO countries by $1 billion": {
+"ko": "카자흐스탄은 ECO 국가에 대한 제조 수출을 10억 달러 늘릴 준비가 되어 있습니다.",
+"last": "2026-12-05"
 },
 "Kazakhstan reports surge in free hospital care for foreigners": {
 "ko": "카자흐스탄, 외국인을 위한 무료 병원 진료 급증",
@@ -22971,6 +23331,10 @@
 "ko": "카자흐스탄의 눈표범 개체수는 2000년대 초반 이후 거의 두 배로 증가했습니다.",
 "last": "2026-11-29"
 },
+"Kazakhstan’s Stock Market Capitalization Grows 22.9% Since Start of Year": {
+"ko": "카자흐스탄의 주식 시가총액은 연초 이후 22.9% 증가했습니다.",
+"last": "2026-12-05"
+},
 "Kazakhstan’s Tenge: Currency Surprise of 2026": {
 "ko": "카자흐스탄의 텡게: 2026년 환율 서프라이즈",
 "last": "2026-11-14"
@@ -23099,6 +23463,10 @@
 "ko": "베트남 북부 고산지대 유치원, 20년 만에 기숙사 주방 마련",
 "last": "2026-11-14"
 },
+"King Charles Promises Continued British Help for Panama's Earthquake-Hit Schools and Hospitals": {
+"ko": "찰스 국왕은 파나마의 지진 피해 학교와 병원에 대한 영국의 지속적인 지원을 약속합니다",
+"last": "2026-12-05"
+},
 "King Charles to ‘carefully’ consider a China visit": {
 "ko": "찰스 국왕, 중국 방문 '신중하게' 검토",
 "last": "2026-11-09"
@@ -23106,6 +23474,10 @@
 "King Congratulates UAE President on National Day": {
 "ko": "국왕, 국경일을 맞아 UAE 대통령에게 축하 인사",
 "last": "2026-12-03"
+},
+"King Mohammed VI Celebrates UAE Ties in Congratulatory Message on Emirates National Day": {
+"ko": "모하메드 6세 국왕, 에미레이트 국경일 축하 메시지로 UAE의 관계를 축하",
+"last": "2026-12-05"
 },
 "King Mohammed VI Sends Condolences to Spain After Train Crash Kills at Least 68": {
 "ko": "모하메드 6세 국왕, 열차 사고로 최소 68명 사망 후 스페인에 조의 전달",
@@ -23181,7 +23553,7 @@
 },
 "Korean Flavors Everywhere at Vietnam Food Festival": {
 "ko": "베트남 음식 축제에서 한국의 맛을 곳곳에서 만나보세요",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Korean tech helps uncover ancient Hellenistic city in Turkey": {
 "ko": "한국 기술, 터키 고대 헬레니즘 도시 발굴에 도움",
@@ -23219,6 +23591,10 @@
 "ko": "크렘린 \"차기 우크라이나 회담에 유럽 국가는 포함되지 않는다\"",
 "last": "2026-10-29"
 },
+"Kremlin says Foreign Minister Lavrov will lead Russia’s delegation to the G20 summit in Miami. The U.S. had invited Putin.": {
+"ko": "크렘린궁은 라브로프 외무장관이 마이애미에서 열리는 G20 정상회담에 러시아 대표단을 이끌 것이라고 밝혔습니다. 미국은 푸틴 대통령을 초청했다.",
+"last": "2026-12-05"
+},
 "Kuatnya Ekonomi Indonesia Triwulan III-2026 Diikuti Perbaikan Ketenagakerjaan": {
 "ko": "2026년 3분기 인도네시아 경제의 강력한 성장에 이어 고용 개선",
 "last": "2026-11-20"
@@ -23239,6 +23615,10 @@
 "ko": "쿠웨이트-이집트 공동위 회의에서 8건 협력문서 서명",
 "last": "2026-11-16"
 },
+"Kyiv's Libya strike gives Italy's Ukraine skeptics a new weapon": {
+"ko": "키예프의 리비아 공습으로 이탈리아의 우크라이나 회의론자들에게 새로운 무기 제공",
+"last": "2026-12-05"
+},
 "Kyrgyz Culture Day held in Hungary": {
 "ko": "헝가리에서 키르기스 문화의 날 개최",
 "last": "2026-10-28"
@@ -23250,10 +23630,6 @@
 "Közbiztonsági készültség - általános sztrájk és tüntetések Olaszországban": {
 "ko": "공공 안전 대비 - 이탈리아의 총파업 및 시위",
 "last": "2026-11-12"
-},
-"L-Nutra Health opens its metabolic health programme to UK clinics and practices": {
-"ko": "L-Nutra Health, 영국 클리닉 및 진료소에 신진대사 건강 프로그램 개설",
-"last": "2026-10-20"
 },
 "LA Search and Rescue Team Returns from Panama": {
 "ko": "LA 수색구조팀, 파나마에서 귀환",
@@ -23314,6 +23690,10 @@
 "La CGT appelle à une grève générale le 5 novembre, à l’issue de la réunion à Matignon des syndicats": {
 "ko": "CGT는 마티뇽에서 열린 노조 회의 이후 11월 5일 총파업을 촉구했다.",
 "last": "2026-10-22"
+},
+"La Comunidad de Madrid negociará con los docentes tras las elecciones sindicales y después de dos meses de huelga": {
+"ko": "마드리드 자치단체는 노조 선거와 두 달 간의 파업 이후 교사들과 협상할 예정이다.",
+"last": "2026-12-05"
 },
 "La Comunidad de Madrid refuerza los servicios mínimos de la huelga de educación y cifra en 413.076 las clases no impartidas": {
 "ko": "마드리드 자치단체는 교육 파업의 최소 서비스를 강화하고 가르치지 않는 수업의 수를 413,076명으로 추산합니다.",
@@ -23421,7 +23801,7 @@
 },
 "Lancia at 120: The Italian Marque That Transformed European Automotive Design": {
 "ko": "120세의 Lancia: 유럽의 자동차 디자인을 변화시킨 이탈리아 브랜드",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Landini: «Ai giovani viene sottratto il futuro». La Cgil verso lo sciopero del 20 novembre": {
 "ko": "Landini: “젊은이들이 미래를 빼앗기고 있습니다.” 11월 20일 파업을 향한 CGIL",
@@ -23549,7 +23929,7 @@
 },
 "Le Smic augmente de 24 euros, le gaz de près de 6%, la prime de Noël est versée... Tout ce qui change au 1er décembre": {
 "ko": "최저임금 24유로 인상, 주유비 거의 6% 인상, 크리스마스 보너스 지급… 12월 1일에 달라지는 모든 것",
-"last": "2026-12-02"
+"last": "2026-12-05"
 },
 "Le Smic porté à 1 502 euros net au 1ᵉʳ décembre, soit 24 euros de plus par mois": {
 "ko": "최저 임금은 12월 1일 순 1,502유로로 인상되었습니다. 즉, 월 24유로가 더 오른 것입니다.",
@@ -23597,7 +23977,7 @@
 },
 "Lee Valley Tools production still stalled by Canada Day flooding": {
 "ko": "캐나다 데이 홍수로 인해 Lee Valley Tools 생산이 여전히 중단됨",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Left and Right face off in Brazil's second round presidential election": {
 "ko": "브라질 2차 대선, 좌파와 우파 대결",
@@ -23653,7 +24033,7 @@
 },
 "Li Mega spotted testing in Malaysia — is the luxury electric MPV next to launch?": {
 "ko": "Li Mega가 말레이시아에서 테스트를 목격했습니다. 럭셔리 전기 MPV가 곧 출시될까요?",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Li Qiang and Russian Prime Minister Mikhail Mishustin Co-Chair the 31st Regular Meeting Between Chinese and Russian Heads of Government_Embassy of the People's Republic of China in the United States of America": {
 "ko": "리창(Li Qiang)과 미하일 미슈스틴(Mikhail Mishustin) 러시아 총리가 제31차 중국과 러시아 정부 수뇌 정례회의 공동 의장을 맡는다_주미 중화인민공화국 대사관",
@@ -23766,10 +24146,6 @@
 "Lithuania says Ukrainian drone that struck car entered its airspace from Poland": {
 "ko": "리투아니아 \"우크라이나 드론, 폴란드서 리투아니아 영공 진입했다\"",
 "last": "2026-10-22"
-},
-"Lithuania says drone that crashed on its territory crossed from Poland": {
-"ko": "리투아니아, 폴란드에서 건너온 자국 영토에 추락한 드론",
-"last": "2026-10-20"
 },
 "Lithuanian opposition warns foreign minister faces dismissal over Taiwan office dispute": {
 "ko": "리투아니아 야당, 대만 공직 분쟁으로 외무장관 해임 경고",
@@ -23914,6 +24290,10 @@
 "Los sindicatos llaman a España a una huelga general por primera vez en 14 años": {
 "ko": "노조, 14년 만에 스페인에 총파업 촉구",
 "last": "2026-11-23"
+},
+"Los sindicatos que apoyan la huelga indefinida de profesores en Madrid barren en las elecciones": {
+"ko": "마드리드 교사들의 무기한 파업을 지지하는 노조가 선거를 휩쓸었다.",
+"last": "2026-12-05"
 },
 "Los sindicatos rechazan firmar la subida del SMI en plena campaña electoral y valoran plantar a Díaz por primera vez en siete años": {
 "ko": "노조는 선거 캠페인 도중 SMI 증가에 대한 서명을 거부하고 7년 만에 처음으로 디아스에 맞서는 것을 고려합니다.",
@@ -24257,7 +24637,7 @@
 },
 "Magnitude 3.6 earthquake recorded in Kazakhstan’s Zhetysu region": {
 "ko": "카자흐스탄 제티수(Zhetysu) 지역에서 규모 3.6의 지진이 기록됐다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Magnitude 4.2 earthquake jolts central Taiwan | Taiwan News | Nov. 9, 2026 13:04": {
 "ko": "규모 4.2의 지진으로 대만 중부 지진 발생 | 대만 뉴스 | 2026년 11월 9일 13:04",
@@ -24293,7 +24673,7 @@
 },
 "Magnitude 5.5 earthquake strikes central Turkey, AFAD says": {
 "ko": "AFAD는 규모 5.5의 지진이 터키 중부를 강타했다고 밝혔습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Magnitude 5.6 earthquake strikes off coast of northeastern Taiwan": {
 "ko": "대만 북동부 해안에서 규모 5.6의 지진이 발생했습니다.",
@@ -24733,7 +25113,7 @@
 },
 "Malaysia to negotiate tariff terms with US 'as friends', says Anwar": {
 "ko": "안와르 \"말레이시아, 친구로서 미국과 관세 조건 협상할 것\"",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Malaysia to not remain visa free for Indian visitors from Jan 1, 2027": {
 "ko": "말레이시아, 2027년 1월 1일부터 인도 방문객에 대한 비자 면제 유지 중단",
@@ -24989,7 +25369,7 @@
 },
 "Maltepe Üniversitesi 10 araştırma görevlisini daha işten çıkardı": {
 "ko": "말테페 대학은 연구 조교 10명을 추가로 해고했습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Mamdani loves Arsenal. He should challenge them to cut ties with the UAE over Sudan": {
 "ko": "맘다니는 아스날을 좋아합니다. 그는 수단 문제로 UAE와의 관계를 끊도록 그들에게 도전해야 한다",
@@ -25289,11 +25669,11 @@
 },
 "Mega Motors and TLS Services Strengthen Tyre Recycling Partnership in Chile": {
 "ko": "Mega Motors와 TLS Services, 칠레 타이어 재활용 파트너십 강화",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Megjött a legfontosabb táblázat a 2027-es minimálbérről - Ennyi lesz a bruttó és nettó minimálbér": {
 "ko": "2027년 최저임금에 관한 가장 중요한 표가 나왔습니다. 총 최저임금과 순 최저임금은 다음과 같습니다.",
-"last": "2026-12-03"
+"last": "2026-12-05"
 },
 "Megsemmisül Orbán Viktor minimálbér-megállapodása: súlyos figyelmeztetést kaptak a bértárgyalások résztvevői – megtudtuk, mikor ül össze legközelebb a kormány és a vállalkozások": {
 "ko": "Viktor Orbán의 최저 임금 합의가 무효화되었습니다. 임금 협상 참가자들은 심각한 경고를 받았습니다. 우리는 정부와 기업이 다음 회의를 언제 만날지 알아냈습니다.",
@@ -25445,7 +25825,7 @@
 },
 "Metall- und Elektroindustrie: Gewerkschaft und Arbeitgeber erzielen Einigung in Metall-Tarifrunde": {
 "ko": "금속 및 전기 산업: 노조와 사용자가 금속 단체 교섭 라운드에서 합의에 도달",
-"last": "2026-12-03"
+"last": "2026-12-05"
 },
 "Metall- und Elektroindustrie: IG Metall beschließt ganztägige Warnstreiks": {
 "ko": "금속 및 전기 산업: IG Metall, 하루 종일 경고 파업 결정",
@@ -25725,7 +26105,7 @@
 },
 "Mexico wants lower US autos, metals tariffs, exemptions from future duties, envoy says": {
 "ko": "멕시코는 미국 자동차, 금속 관세 인하, 향후 관세 면제를 원한다고 특사는 말했습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Mexico works to block passage of US-bound migrant caravan": {
 "ko": "멕시코, 미국으로 향하는 이민자 캐러밴 통과 차단 노력",
@@ -25743,6 +26123,10 @@
 "ko": "멕시코 외무부, 텍사스에 응답하다: 리오 브라보강의 국경은 주정부에 의해 수정될 수 없다",
 "last": "2026-11-01"
 },
+"Mexico's GDP to Grow 2% Through 2028 Amid Trade Risks: OECD": {
+"ko": "멕시코의 GDP는 무역 위험 속에서 2028년까지 2% 성장할 것입니다: OECD",
+"last": "2026-12-05"
+},
 "Mexico's Gig Workers Fight Efforts to Hollow Out Their Employee Status Win": {
 "ko": "멕시코의 공연 노동자들은 직원 지위 획득을 위해 노력하고 있습니다.",
 "last": "2026-10-21"
@@ -25753,7 +26137,7 @@
 },
 "Mexico's Maya Train fails to deliver economic boost": {
 "ko": "멕시코 마야열차, 경제 부양 실패",
-"last": "2026-12-03"
+"last": "2026-12-05"
 },
 "Mexico's Regulatory Push Unlocks Billions in Mining Investments": {
 "ko": "멕시코의 규제 추진으로 수십억 달러의 광업 투자 실현",
@@ -26062,14 +26446,6 @@
 "Migrants trek north through Mexico, buoyed by US election result": {
 "ko": "미국 선거 결과에 힘입어 이민자들이 멕시코를 거쳐 북쪽으로 이동",
 "last": "2026-11-13"
-},
-"Milan luxury shops close as Italy prepares to deploy troops in the city after days of protests": {
-"ko": "이탈리아가 며칠간의 시위 끝에 도시에 군대를 배치할 준비를 하고 있기 때문에 밀라노 명품 상점과 가깝습니다.",
-"last": "2026-10-20"
-},
-"Milan luxury shops close for fear of new unrest as government prepares to deploy troops": {
-"ko": "밀라노 명품 매장은 정부가 군대를 배치할 준비를 하면서 새로운 불안에 대한 두려움으로 문을 닫습니다.",
-"last": "2026-10-20"
 },
 "Milano, venerdì 13 novembre sciopero di 24 ore del personale Atm. A rischio metro, bus e tram": {
 "ko": "밀라노, 11월 13일 금요일 ATM 직원의 24시간 파업. 지하철, 버스, 트램이 위험하다",
@@ -26559,6 +26935,10 @@
 "ko": "모로코 - 산, 고원, 계곡",
 "last": "2026-10-26"
 },
+"Morocco 2027 budget bill passes House of Councillors": {
+"ko": "모로코 2027 예산 법안이 하원을 통과했습니다.",
+"last": "2026-12-05"
+},
 "Morocco Africa – Cooperation : USD 360 million in trade with DRC and Senegal": {
 "ko": "모로코 아프리카 – 협력 : 콩고민주공화국, 세네갈과 3억 6천만 달러 교역",
 "last": "2026-10-26"
@@ -26606,6 +26986,10 @@
 "Morocco Launches VigiMobile,VigiUp Platforms to Improve Health Safety Monitoring": {
 "ko": "모로코, 건강 안전 모니터링 개선을 위해 VigiMobile, VigiUp 플랫폼 출시",
 "last": "2026-11-06"
+},
+"Morocco Lobbies EU to Avoid Becoming ‘Collateral Damage’ of ‘Made in Europe’ Scheme": {
+"ko": "모로코, 'Made in Europe' 계획의 '부수적 피해'가 되지 않도록 EU에 로비",
+"last": "2026-12-05"
 },
 "Morocco Opens First Museum Dedicated to Jewish Culture in an Arab Muslim Country": {
 "ko": "모로코, 아랍 무슬림 국가에서 유대 문화를 전문으로 하는 최초의 박물관 개관",
@@ -26815,6 +27199,10 @@
 "ko": "모로코 유치원 교사들이 고용 불안으로 파업하고 의회 항의를 계획하다",
 "last": "2026-11-26"
 },
+"Morocco presses EU to shield its automotive industry from «Made in Europe» rules": {
+"ko": "모로코, 유럽연합(EU)에 자동차 산업을 '메이드 인 유럽' 규정으로부터 보호하라고 압박",
+"last": "2026-12-05"
+},
 "Morocco proposes $19.4 billion cap on defense contracts — The Rio Times": {
 "ko": "모로코, 국방 계약 상한액 194억 달러 제안 - The Rio Times",
 "last": "2026-10-25"
@@ -26854,6 +27242,10 @@
 "Morocco sees improvements in english proficiency among younger people, report finds": {
 "ko": "보고서에 따르면 모로코에서는 젊은층의 영어 능력이 향상되었습니다.",
 "last": "2026-11-20"
+},
+"Morocco sets out its AI ambitions at the Adopt AI Summit in Paris": {
+"ko": "모로코, 파리 AI 채택 서밋에서 AI 야망 제시",
+"last": "2026-12-05"
 },
 "Morocco sets out new employment drive for one million young people from 2027": {
 "ko": "모로코, 2027년부터 청년 100만 명 신규 고용 추진",
@@ -26949,7 +27341,7 @@
 },
 "Morocco trade unions demand higher wages and pensions in government talks": {
 "ko": "모로코 노조, 정부 회담에서 임금 인상과 연금 인상 요구",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Morocco vs Chile: Preview, Kickoff Time and Where to Watch": {
 "ko": "모로코 대 칠레: 미리보기, 킥오프 시간 및 시청 장소",
@@ -26979,6 +27371,10 @@
 "ko": "모로코의 관광객 숙박 일수, 2026년 9월 말까지 7% 증가해 3,480만 일에 이를 전망",
 "last": "2026-11-17"
 },
+"Morocco's ambassador congratulates Chinese cuisine on UNESCO inscription": {
+"ko": "모로코 대사, 중국 요리의 유네스코 등재 축하",
+"last": "2026-12-05"
+},
 "Morocco's annual inflation rises to 0.5% in September": {
 "ko": "모로코의 9월 연간 인플레이션은 0.5%로 상승했다.",
 "last": "2026-10-23"
@@ -26989,7 +27385,7 @@
 },
 "Morocco's new government inherits MAD 50 billion in social commitments as unions seek more": {
 "ko": "모로코의 새 정부는 노조가 더 많은 것을 추구함에 따라 MAD 500억의 사회적 약속을 물려받았습니다.",
-"last": "2026-11-30"
+"last": "2026-12-05"
 },
 "Morocco's new government targets 5% growth in 2027-2031": {
 "ko": "모로코 새 정부, 2027 ~ 2031년 5% 성장 목표",
@@ -27057,7 +27453,11 @@
 },
 "Morocco: Unions call for action on wages and social dialogue": {
 "ko": "모로코: 노동조합, 임금과 사회적 대화에 대한 조치 촉구",
-"last": "2026-12-04"
+"last": "2026-12-05"
+},
+"Morocco–Canada: Toronto meeting aims to strengthen economic ties": {
+"ko": "모로코-캐나다: 토론토 회의는 경제적 유대 강화를 목표로 함",
+"last": "2026-12-05"
 },
 "Morocco–Mauritania: Trade grew 15% in 2025": {
 "ko": "모로코-모리타니아: 2025년 무역 15% 증가",
@@ -27325,7 +27725,7 @@
 },
 "Motoristas fazem greve em São Paulo e paralisam 24 linhas de ônibus": {
 "ko": "상파울루에서 운전자들이 파업에 돌입해 24개 버스 노선이 마비됐다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Mouvement social : ce 5 novembre, un rêve de grève générale ?": {
 "ko": "사회운동: 올해 11월 5일, 총파업을 꿈꾸는가?",
@@ -27437,7 +27837,7 @@
 },
 "México inicia en enero la reducción de jornada laboral; empresas enfrentan rezago en preparación": {
 "ko": "멕시코는 1월부터 노동시간 단축을 시작한다. 기업들 준비가 늦어지고 있다",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "México instala comisión para decidir salario mínimo de 2027: con estas propuestas inicia la discusión": {
 "ko": "멕시코는 2027년 최저 임금을 결정하기 위한 위원회를 설치합니다. 이 제안으로 논의가 시작됩니다.",
@@ -27466,14 +27866,6 @@
 "N. Korea slams Japan's missile reinforcement, joint drills with US": {
 "ko": "북한, 일본의 미사일 강화와 미국과의 합동훈련 비난",
 "last": "2026-11-05"
-},
-"N. Korea, Russia discuss ways to expand exchanges in education": {
-"ko": "N. 한국, 러시아, 교육 교류 확대 방안 논의",
-"last": "2026-10-20"
-},
-"N. Korea-Russia education talks": {
-"ko": "N. 한국-러시아 교육 간담회",
-"last": "2026-10-20"
 },
 "N.D.N.Y.: Judge Dismisses U.S. Suit Over Protect Our Courts Act": {
 "ko": "N.D.N.Y.: 판사, 법원 보호법에 대한 미국 소송 기각",
@@ -27573,7 +27965,7 @@
 },
 "NYK Group Company Hosts Shipping Education Program for Students at Maritime School in Chile – Sharing Maritime Expertise to Help Develop the Next Generation of Industry Professionals –": {
 "ko": "NYK 그룹 회사, 칠레 해양 학교 학생들을 위한 해운 교육 프로그램 주최 - 차세대 산업 전문가 개발을 돕기 위해 해양 전문 지식 공유 -",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Nahyan bin Mubarak attends Diwali celebrations in Abu Dhabi": {
 "ko": "Nahyan bin Mubarak은 아부다비에서 열린 디왈리 축하 행사에 참석했습니다.",
@@ -27626,10 +28018,6 @@
 "National Pavilion of the Kyrgyz Republic Opens at International Tourism Exhibition in Italy": {
 "ko": "이탈리아 국제 관광 전시회에서 키르기스스탄 국가관 개관",
 "last": "2026-10-22"
-},
-"National Security & Investing in China Tech": {
-"ko": "국가 안보 및 중국 기술 투자",
-"last": "2026-10-20"
 },
 "National Security Review Mexico: A Founder's Budget, Timeline and Workplan": {
 "ko": "국가 안보 검토 멕시코: 창립자의 예산, 일정 및 작업 계획",
@@ -27709,7 +28097,7 @@
 },
 "Nearly 20 percent of aid, service workers in Netherlands have received death threats": {
 "ko": "네덜란드 구호 활동의 거의 20%가 살해 위협을 받았습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Nearly 200 Portuguese man-of-war wash ashore in Chile, prompting Playa Cucao closure": {
 "ko": "약 200명의 포르투갈군이 칠레 해변으로 밀려와 플라야 쿠카오 폐쇄",
@@ -27741,7 +28129,7 @@
 },
 "Nearly one in five people in Croatia has a disability": {
 "ko": "크로아티아인 5명 중 거의 1명이 장애를 갖고 있습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Nearly two-thirds of Dutch health policies to top €2,000 a year in 2027": {
 "ko": "2027년에는 네덜란드 건강보험의 거의 3분의 2가 연간 €2,000를 초과할 예정입니다.",
@@ -27761,7 +28149,7 @@
 },
 "Neighbours should be sensitive to surge in Israeli nationals: Malaysia minister": {
 "ko": "이웃들은 이스라엘 국민의 급증에 민감해야 합니다: 말레이시아 장관",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Největší italská odborová centrála stávkuje proti zdražování a rozpočtu": {
 "ko": "이탈리아 최대 노조 본부가 물가 인상과 예산안에 반대하며 파업에 돌입했다.",
@@ -28095,6 +28483,10 @@
 "ko": "네덜란드: 난민의 자립을 돕습니다",
 "last": "2026-11-29"
 },
+"New Czech health portal helps patients find trials of new medicines": {
+"ko": "새로운 체코 건강 포털은 환자들이 새로운 의약품의 시험판을 찾는 데 도움을 줍니다",
+"last": "2026-12-05"
+},
 "New FAIR Health platform maps chronic disease prevalence across the United States": {
 "ko": "새로운 FAIR Health 플랫폼은 미국 전역의 만성 질환 유병률을 매핑합니다.",
 "last": "2026-11-03"
@@ -28114,6 +28506,10 @@
 "New Leadership for Lower Austria’s Cable Car Sector Signals a Broader Shift in Alpine Tourism": {
 "ko": "로여외스터라이히(Lower Austria) 케이블카 부문의 새로운 리더십은 알파인 관광의 더 넓은 변화를 예고합니다.",
 "last": "2026-10-22"
+},
+"New Media Design student uses design to open conversations about intimacy | RIT Croatia | RIT": {
+"ko": "뉴미디어 디자인 학생은 디자인을 사용하여 친밀감에 대한 대화를 시작합니다 | RIT 크로아티아 | RIT",
+"last": "2026-12-05"
 },
 "New Mexico seeks federal emergency after record San Juan River flooding, United States": {
 "ko": "뉴멕시코주, 미국 산후안강 홍수로 인한 기록적인 홍수 발생 후 연방정부 비상사태 신청",
@@ -28174,6 +28570,10 @@
 "New car sales in Croatia down 5% in Oct": {
 "ko": "10월 크로아티아 신차 판매 5% 감소",
 "last": "2026-11-18"
+},
+"New car sales in Croatia fall 3% in Nov": {
+"ko": "크로아티아 11월 신차 판매 3% 감소",
+"last": "2026-12-05"
 },
 "New car sales in Ukraine fell by 41%: which brands were purchased most often in November": {
 "ko": "우크라이나의 신차 판매는 41% 감소했습니다. 11월에 가장 자주 구매된 브랜드는 무엇입니까?",
@@ -28254,6 +28654,10 @@
 "News Digest: Foreign Media on Kazakhstan’s Aviation Ambitions, Digital Progress and Tourism Appeal": {
 "ko": "뉴스 다이제스트: 카자흐스탄의 항공 야망, 디지털 발전 및 관광 매력에 대한 외국 언론",
 "last": "2026-11-23"
+},
+"News Digest: Foreign Media on Kazakhstan’s Transport Links, Green Energy, Chess and More": {
+"ko": "뉴스 다이제스트: 카자흐스탄의 운송 링크, 녹색 에너지, 체스 등에 대한 외국 언론",
+"last": "2026-12-05"
 },
 "News | Hoteliers say UK budget is step in the right direction, but underwhelming on the whole": {
 "ko": "뉴스 | 호텔리어들은 영국 예산이 올바른 방향으로 나아가고 있지만 전체적으로는 실망스럽다고 말합니다.",
@@ -28431,6 +28835,10 @@
 "ko": "올가미, 전 헝가리 총리 빅토르 오르반을 압박하다",
 "last": "2026-11-20"
 },
+"Norris Leads Friday Practice as McLaren Sets Early Pace in Abu Dhabi Finale": {
+"ko": "Norris는 McLaren이 Abu Dhabi Finale에서 초기 속도를 설정하면서 금요일 연습을 주도합니다.",
+"last": "2026-12-05"
+},
 "North Atlantic right whales no match for vessel strikes, entanglements between Canada and U.S.": {
 "ko": "북대서양 참고래는 캐나다와 미국 사이에서 선박 충돌 및 그물에 걸리는 사고에 취약합니다.",
 "last": "2026-11-17"
@@ -28477,7 +28885,7 @@
 },
 "Norway and the United Kingdom expand defence cooperation": {
 "ko": "노르웨이와 영국, 국방 협력 확대",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Norway concerned over detained citizen’s health in Vietnam": {
 "ko": "노르웨이, 베트남에 구금된 시민의 건강 문제 우려",
@@ -28567,6 +28975,14 @@
 "ko": "폴란드와 슬로바키아의 간호사들은 스트레스는 비슷하지만 건강 습관은 다릅니다",
 "last": "2026-10-28"
 },
+"Nvidia \"core\" partner is part-owned by China, has links to its military": {
+"ko": "Nvidia의 \"핵심\" 파트너는 중국이 일부 소유하고 있으며 중국 군대와 연결되어 있습니다.",
+"last": "2026-12-05"
+},
+"Nvidia CEO Huang rejects resignation calls, defends leadership structure": {
+"ko": "엔비디아 황 CEO, 사임 요구 거부하고 리더십 구조 옹호",
+"last": "2026-12-05"
+},
 "Nvidia CEO Jensen Huang Affair Strains Taiwan’s Devotion to Its Hometown Hero": {
 "ko": "엔비디아 CEO 젠슨 황 사건으로 대만의 고향 영웅에 대한 헌신이 위축됐다",
 "last": "2026-11-12"
@@ -28593,7 +29009,7 @@
 },
 "Nvidia board reportedly preparing to oust CEO Jensen Huang after alleged affairs": {
 "ko": "엔비디아 이사회는 불륜 혐의로 CEO 젠슨 황을 축출할 준비를 하고 있는 것으로 알려졌습니다.",
-"last": "2026-11-29"
+"last": "2026-12-05"
 },
 "Nvidia has a new CEO…Jensen Huang": {
 "ko": "엔비디아, 새 CEO에 젠슨 황 선임",
@@ -28658,6 +29074,10 @@
 "OECD Development Centre includes Kazakhstan's initiative on landlocked countries in key communiqué": {
 "ko": "OECD 개발 센터는 주요 성명서에 내륙 국가에 대한 카자흐스탄의 이니셔티브를 포함합니다.",
 "last": "2026-12-01"
+},
+"OECD cuts Croatia's 2026 economic growth forecast to 2.2%": {
+"ko": "OECD, 크로아티아 2026년 경제성장률 전망 2.2%로 하향",
+"last": "2026-12-05"
 },
 "ONCF and Maersk sign agreement to develop rail freight in Morocco": {
 "ko": "ONCF와 Maersk, 모로코에서 철도 화물 개발 계약 체결",
@@ -28797,7 +29217,7 @@
 },
 "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant": {
 "ko": "UAE 원자력 발전소에 대한 드론 공격 이후 유가가 2주 최고치를 기록했습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Oil and shipping disruption adds urgency to Turkey’s renewable energy plans": {
 "ko": "석유 및 운송 중단으로 터키의 재생 가능 에너지 계획이 시급해졌습니다.",
@@ -28829,7 +29249,7 @@
 },
 "Oil-rich Saudi Arabia bets on futuristic luxury cars to build an EV industry": {
 "ko": "석유가 풍부한 사우디아라비아, EV 산업 구축을 위해 미래형 고급 자동차에 투자",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Old Czech cemetery in Lypliany: memory of Volhynian Czechs": {
 "ko": "리플리아니의 오래된 체코인 묘지: 볼히니아 체코인들의 기억",
@@ -28931,14 +29351,6 @@
 "ko": "OpenAI는 세 명의 연구원이 해고된 것에 대해 설명하고, 그들은 AI 보안에 대한 논평에 관여하지 않았다고 주장합니다.",
 "last": "2026-10-23"
 },
-"Opinion | How to stop Putin’s missiles before they even leave Russia": {
-"ko": "의견 | 러시아를 떠나기도 전에 푸틴의 미사일을 막는 방법",
-"last": "2026-10-20"
-},
-"Opinion | The U.S. badly needs new tariff laws": {
-"ko": "의견 | 미국은 새로운 관세법이 절실히 필요합니다",
-"last": "2026-10-20"
-},
 "Opponents of Germany's far-right AfD mobilize to stand up to new government": {
 "ko": "독일 극우 성향의 AfD 반대자들, 새 정부에 맞서기 위해 집결",
 "last": "2026-12-04"
@@ -28971,10 +29383,6 @@
 "ko": "오르반, 헝가리가 동맹국 체포 후 자신에게 접근할 수도 있다고 말함",
 "last": "2026-11-14"
 },
-"Orbán allies protest in Hungary against new prime minister's plans to oust President Sulyok": {
-"ko": "헝가리에서 신임 총리가 술료크 대통령을 축출하려는 계획에 반대하는 오르반 동맹국들의 시위",
-"last": "2026-10-20"
-},
 "Orbán allies protest in Hungary against plans to oust President Tamás Sulyok": {
 "ko": "헝가리에서 타마스 술료크 대통령 축출 계획에 반대하는 오르반 동맹국들의 시위",
 "last": "2026-10-21"
@@ -28993,7 +29401,7 @@
 },
 "Orlen's Czech refining unit takes windfall tax fight to EU": {
 "ko": "Orlen의 체코 정유소, EU에 대한 횡재 세금 싸움",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Otomobil devine Porsche darbesi! Fabrika kapatma ve toplu işten çıkarma endişeleri arttı": {
 "ko": "포르쉐가 거대 자동차 기업에 맞서 쿠데타를 일으키다! 공장 폐쇄·대량 해고 우려 커져",
@@ -29018,6 +29426,10 @@
 "Ottawa’s proposed labour code changes praised by industry, criticized by unions at C-39 hearings": {
 "ko": "오타와의 노동법 변경 제안은 업계에서는 칭찬을 받았고 C-39 청문회에서는 노조에서 비판을 받았습니다.",
 "last": "2026-10-25"
+},
+"Out of Gaza to Kazakhstan: Palestinian Students Start Over": {
+"ko": "가자에서 카자흐스탄으로: 팔레스타인 학생들이 다시 시작합니다",
+"last": "2026-12-05"
 },
 "Outcry after Taiwan asks mainland Chinese tourist to sign independence statement": {
 "ko": "대만, 중국 본토 관광객에게 독립성명서 서명 요구하자 거센 반발",
@@ -29063,9 +29475,13 @@
 "ko": "카자흐스탄의 237,000명 이상의 어린이에게 통합 교육이 필요합니다.",
 "last": "2026-10-29"
 },
+"Over 65,000 Migrants Stranded in Mexico Awaiting Democrats’ Softer Border Regime": {
+"ko": "민주당의 완화된 국경 체제를 기다리며 멕시코에 발이 묶인 65,000명 이상의 이민자",
+"last": "2026-12-05"
+},
 "Over half a million people are in health poverty in Italy says report": {
 "ko": "이탈리아 보고서에 따르면 50만 명이 넘는 사람들이 건강 빈곤에 처해 있습니다.",
-"last": "2026-12-03"
+"last": "2026-12-05"
 },
 "Overseas use of MediSave to be expanded to diagnostic scans in Malaysia by mid-2027": {
 "ko": "2027년 중반까지 MediSave 해외 사용을 말레이시아 진단 스캔으로 확대",
@@ -29123,6 +29539,10 @@
 "ko": "PKK는 회원들의 터키 복귀를 법적 개혁과 연관시킵니다.",
 "last": "2026-11-16"
 },
+"PM Anutin, Tony Blair discuss free trade deal and Thailand’s OECD bid": {
+"ko": "아누틴 총리와 토니 블레어 총리, 자유무역협정(FTA)과 태국의 OECD 입찰에 대해 논의",
+"last": "2026-12-05"
+},
 "PM Babiš blames press for ANO election loss, renews calls to abolish license fees for Czech public media": {
 "ko": "PM Babiš는 ANO 선거 패배에 대해 언론을 비난하고 체코 공공 미디어에 대한 라이센스 수수료를 폐지하라는 통화를 갱신합니다.",
 "last": "2026-10-22"
@@ -29145,7 +29565,7 @@
 },
 "PM Niculescu: Over one third of Romania's exports come from automotive industry; contribution to GDP - 14%": {
 "ko": "PM Niculescu: 루마니아 수출의 1/3 이상이 자동차 산업에서 나옵니다. GDP 기여도 - 14%",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "PM Niculescu: Royal House made essential contribution to modernization and development of Romania": {
 "ko": "PM Niculescu: 왕실은 루마니아의 현대화와 발전에 필수적인 공헌을 했습니다.",
@@ -29219,6 +29639,10 @@
 "ko": "보도 자료: 태국은 이민국에 구금되어 있는 위구르인 두 명을 추방해서는 안 됩니다!",
 "last": "2026-10-31"
 },
+"PSA Singapore and MOL Commence Operations at Joint Venture Ro-Ro Terminal": {
+"ko": "PSA 싱가포르와 MOL, 합작 투자 Ro-Ro 터미널에서 운영 시작",
+"last": "2026-12-05"
+},
 "PSD hardliner Neacșu given super-powers in Romania's government": {
 "ko": "PSD 강경파 네아슈에게 루마니아 정부의 초능력 부여",
 "last": "2026-11-20"
@@ -29282,10 +29706,6 @@
 "Pakistan’s donkey trade to China puts rural livelihoods at risk": {
 "ko": "파키스탄의 중국 당나귀 거래로 인해 농촌 생계가 위험에 처해 있습니다.",
 "last": "2026-11-30"
-},
-"Palestinian activist Mahmoud Khalil asks US to review deportation case": {
-"ko": "팔레스타인 활동가 마흐무드 칼릴 (Mahmoud Khalil) 은 미국에 추방 사건을 검토해 달라고 요청합니다.",
-"last": "2026-10-20"
 },
 "Palme d’Or Winner ‘Fjord’ to Open 26th European Film Festival Malaysia, Astro First to Stream Selected Titles": {
 "ko": "황금종려상 수상작 '피요르드', 제26회 말레이시아 유럽 영화제 개막, Astro 최초로 엄선된 타이틀 스트리밍",
@@ -29789,7 +30209,7 @@
 },
 "Peste 23.000 de angajaţi din industria auto şi navală din Germania sunt chemaţi la grevă luni. Oamenii cer...": {
 "ko": "독일의 자동차 및 해군 산업에 종사하는 23,000명 이상의 직원이 월요일 파업에 나섰습니다. 사람들이 묻고 있어요...",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Pet Fair South East Asia 2026 Opens Global Trade Opportunities for Thailand’s Pet Industry": {
 "ko": "2026년 동남아시아 애완동물 박람회, 태국 애완동물 산업에 글로벌 무역 기회 열어",
@@ -29911,6 +30331,10 @@
 "ko": "피렐리, BMW M 3개 모델용 세미슬릭 부품 개발",
 "last": "2026-11-10"
 },
+"Pirelli leads tyre makers in CDP Forests assessment": {
+"ko": "Pirelli는 CDP 산림 평가에서 타이어 제조업체를 이끌고 있습니다.",
+"last": "2026-12-05"
+},
 "Pirelli revenue hits $2B in Q3 on premium segment gains": {
 "ko": "Pirelli 매출은 프리미엄 부문 이익으로 3분기에 20억 달러를 기록했습니다.",
 "last": "2026-11-09"
@@ -29979,6 +30403,10 @@
 "ko": "Pocan은 콜롬비아의 공중 훈증소독에 대한 미국의 지원에 반대하는 19명의 회원을 이끌고 있습니다.",
 "last": "2026-10-30"
 },
+"Pocha Rhapsody in Singapore Begins Production": {
+"ko": "싱가포르 포차 랩소디, 생산 시작",
+"last": "2026-12-05"
+},
 "Pod tisíc eur nemakám. Minimální mzda roste rychleji než inflace i průměrné výdělky": {
 "ko": "1000유로 이하로는 못 받거든요. 최저임금은 물가상승률과 평균소득보다 빠르게 오르고 있다.",
 "last": "2026-10-22"
@@ -30038,6 +30466,10 @@
 "Poland Moves To Secure Border With Russia After ‘Disturbing Movement’": {
 "ko": "폴란드, '불온한 운동' 이후 러시아와의 국경 확보 움직임",
 "last": "2026-11-04"
+},
+"Poland November 2026: BYD and Seal U break into Top 10": {
+"ko": "폴란드 2026년 11월: BYD와 Seal U가 상위 10위권 진입",
+"last": "2026-12-05"
 },
 "Poland Proposes Changes to Drug Funding to Improve Patient Access & Treatment Continuity": {
 "ko": "폴란드, 환자 접근성 및 치료 연속성 개선을 위해 약물 자금 지원 변경 제안",
@@ -30162,6 +30594,10 @@
 "Poland must be present at all key forums where Europe's future is decided – Sybiha": {
 "ko": "폴란드는 유럽의 미래가 결정되는 모든 주요 포럼에 참석해야 합니다 – Sybiha",
 "last": "2026-11-13"
+},
+"Poland opposes Russian athletes competing on its soil, including under neutral status": {
+"ko": "폴란드는 중립 상태를 포함하여 자국 땅에서 경쟁하는 러시아 선수들을 반대합니다",
+"last": "2026-12-05"
 },
 "Poland orders Russians, Belarusians to leave over attempt to defy karate ban": {
 "ko": "폴란드는 러시아인, 벨라루스인들에게 가라데 금지령에 저항하기 위해 떠날 것을 명령한다.",
@@ -30543,6 +30979,10 @@
 "ko": "폴란드 야당 지도자, 개혁을 강요하기 위해 EU 탈퇴 협상 제안",
 "last": "2026-10-30"
 },
+"Polish parliament rejects citizens’ bill to tighten hunting rules, exposing coalition divisions": {
+"ko": "폴란드 의회, 사냥 규칙 강화를 위한 시민 법안 거부, 연합 분열 폭로",
+"last": "2026-12-05"
+},
 "Polish parliament votes to liberalize abortion access": {
 "ko": "낙태 접근 자유화를 위한 폴란드 의회 투표",
 "last": "2026-10-21"
@@ -30819,6 +31259,10 @@
 "ko": "헝가리 민주투쟁에서 칭찬이 수치심을 능가한다",
 "last": "2026-11-03"
 },
+"Precipitation Analysis Along the Gulf Coast of the United States During the 2020 Hurricane Season": {
+"ko": "2020년 허리케인 시즌 동안 미국 걸프만 연안의 강수량 분석",
+"last": "2026-12-05"
+},
 "Precision Convergence in Reproductive Medicine: How Vietnam Is Advancing Assisted Reproductive Technologies": {
 "ko": "생식 의학의 정밀 융합: 베트남이 보조 생식 기술을 발전시키는 방법",
 "last": "2026-11-02"
@@ -30862,6 +31306,10 @@
 "Presentación del Plan México y reuniones bilaterales: así fue la primera jornada laboral de Sheinbaum en la APEC": {
 "ko": "멕시코 계획 발표 및 양자 회의: 이번이 APEC에서 Sheinbaum의 첫 근무일이었습니다.",
 "last": "2026-11-18"
+},
+"President Dan optimistic Romania will adopt 2027 budget by year-end": {
+"ko": "댄 루마니아 대통령, 연말까지 2027년 예산안 채택할 것이라고 낙관",
+"last": "2026-12-05"
 },
 "President Dan: Black Sea under major attack; Romania is acting correctly, strengthening its response capabilities": {
 "ko": "댄 대통령: 흑해는 심각한 공격을 받고 있습니다. 루마니아는 올바르게 행동하고 대응 능력을 강화하고 있습니다.",
@@ -31039,10 +31487,6 @@
 "ko": "아이코 공주는 싱가포르 방문 중 제2차 세계대전에서 목숨을 잃은 사람들을 언급했습니다.",
 "last": "2026-11-20"
 },
-"Princess Catharina-Amalia of the Netherlands Gets a Military Promotion": {
-"ko": "네덜란드의 카타리나-아말리아 공주가 군사 승진을 하다",
-"last": "2026-10-20"
-},
 "Private sector imports financed through banks in Saudi Arabia decline by 6.4% in the third quarter": {
 "ko": "사우디아라비아의 은행을 통해 자금을 조달한 민간 부문 수입은 3분기에 6.4% 감소했습니다.",
 "last": "2026-11-03"
@@ -31125,7 +31569,7 @@
 },
 "Propouštění úředníků? Náklady přes veškeré sliby neustále rostou": {
 "ko": "공무원을 해고한다고요? 모든 약속에도 불구하고 비용은 계속 증가",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Protecting pregnancy in a warming world: Kazakhstan’s call for action at COP31": {
 "ko": "따뜻한 세상에서 임신 보호: COP31에서 카자흐스탄의 행동 촉구",
@@ -31230,6 +31674,10 @@
 "Public Morality and National Sovereignty in Egypt": {
 "ko": "이집트의 공공도덕과 국가주권",
 "last": "2026-10-24"
+},
+"Public Procurement In Panama: Challenges And Opportunities": {
+"ko": "파나마 공공조달: 도전과 기회",
+"last": "2026-12-05"
 },
 "Public kindergartens decline or vanish in over 30% of Japan municipalities over past decade": {
 "ko": "지난 10년 동안 일본 자치단체의 30% 이상에서 공립 유치원이 쇠퇴하거나 사라졌습니다.",
@@ -31459,10 +31907,6 @@
 "ko": "RBA의 헌터는 AI 붐이 CPI에 단기적인 압력을 가할 것이라고 말합니다.",
 "last": "2026-11-10"
 },
-"REVIEW: Toronto Cocktail Festival’s Little Italy Crawl": {
-"ko": "리뷰: 토론토 칵테일 페스티벌 '리틀 이탈리아' 투어",
-"last": "2026-10-20"
-},
 "RFAs: KIC Human Potential – Digital Innovation and Workforce Productivity Grant (Netherlands)": {
 "ko": "RFA: KIC Human Potential – 디지털 혁신 및 인력 생산성 보조금(네덜란드)",
 "last": "2026-12-01"
@@ -31681,7 +32125,7 @@
 },
 "Renault expands Ukrainian dealer network to 40 centers with new Kyiv showroom": {
 "ko": "르노, 새로운 키예프 쇼룸을 통해 우크라이나 딜러 네트워크를 40개 센터로 확장",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Renault-Sofasa Plans US$150M Investment to Build New Car in Colombia": {
 "ko": "르노-소파사, 콜롬비아에서 새 자동차 생산에 1억 5천만 달러 투자 계획",
@@ -31709,7 +32153,7 @@
 },
 "Rengo Municipality in Chile Sends Waste Tyres to Arrigoni NFU for Recycling": {
 "ko": "칠레 Rengo 지방자치단체는 재활용을 위해 폐타이어를 Arrigoni NFU에 보냅니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Rep. Ilhan Omar says she will move out of her Washington, DC, home after federal search": {
 "ko": "일한 오마르(Ilhan Omar) 하원의원은 연방 수색 이후 워싱턴 DC에 있는 집에서 이사할 것이라고 말했습니다.",
@@ -31735,6 +32179,10 @@
 "ko": "보고서는 미국-멕시코-캐나다(USMCA) 무역 협정의 업그레이드와 갱신을 촉구합니다.",
 "last": "2026-10-30"
 },
+"Report: 8 Journalists Arrested Within a Month in Turkey": {
+"ko": "보고서: 터키에서 한 달 만에 기자 8명 체포",
+"last": "2026-12-05"
+},
 "Report: Drivers at Qatar GP must pit twice over tire concerns": {
 "ko": "보고서: 카타르 GP의 드라이버들은 타이어 문제 때문에 두 번이나 고민해야 합니다",
 "last": "2026-11-22"
@@ -31754,6 +32202,10 @@
 "Reporter covering Australia flooding rescues man from sinking car": {
 "ko": "호주 홍수 취재 기자, 침몰한 차에서 남성 구출",
 "last": "2026-10-26"
+},
+"Reporter for state-run Channel One Russia arrested on alleged immigration violations and could be deported": {
+"ko": "국영 채널원 러시아 기자, 이민법 위반 혐의로 체포돼 추방될 수도",
+"last": "2026-12-05"
 },
 "Republic of Kazakhstan: From Declaration of State Sovereignty to Middle-Power Status in 36 Years": {
 "ko": "카자흐스탄 공화국: 국가 주권 선언에서 36년 만에 중견국 지위로",
@@ -31859,6 +32311,10 @@
 "ko": "크로아티아 하이퍼카를 끝내는 Rimac Nevera 생산이 마지막 장에 도달했습니다",
 "last": "2026-11-27"
 },
+"Rio Carnival 2027 targeted to boost trade ties with Brazil": {
+"ko": "브라질과의 무역 관계 강화를 목표로 하는 2027년 리우 카니발",
+"last": "2026-12-05"
+},
 "Riot police deployed to Poland’s constitutional court after judge suspended": {
 "ko": "판사가 정직되자 폭동 경찰이 폴란드 헌법 재판소에 배치되었습니다.",
 "last": "2026-11-01"
@@ -31886,6 +32342,10 @@
 "Riots in France: How anti-government protests spiraled out of control": {
 "ko": "프랑스의 폭동: 반정부 시위가 통제 불능으로 치닫는 과정",
 "last": "2026-11-15"
+},
+"Riots linked to Papua independence movement in Indonesia kill at least 64": {
+"ko": "인도네시아 파푸아 독립운동 관련 폭동으로 최소 64명 사망",
+"last": "2026-12-05"
 },
 "Rising H-1B Visa Barriers and Sponsorship Cuts Drive STEM Workers Toward UK and Global Visas": {
 "ko": "높아지는 H-1B 비자 장벽과 후원 삭감으로 STEM 근로자가 영국 및 글로벌 비자로 전환",
@@ -31951,14 +32411,6 @@
 "ko": "로슈, 독일이 신뢰할 수 있는 투자처로 재구축할 수 있는 '마지막 기회' 포착",
 "last": "2026-10-24"
 },
-"Roche puts future German investments 'on hold'": {
-"ko": "로슈, 향후 독일 투자 '보류'",
-"last": "2026-10-20"
-},
-"Roche to review investment in Germany over health insurance reform": {
-"ko": "Roche, 건강 보험 개혁을 통해 독일에 대한 투자 검토",
-"last": "2026-10-20"
-},
 "Rock Spire Collapses at Popular Turkish Tourist Site, Killing Three": {
 "ko": "터키 인기 관광지 바위 첨탑 붕괴, 3명 사망",
 "last": "2026-11-02"
@@ -31973,7 +32425,7 @@
 },
 "Rockwell Automation, Incorporated, has entered into a definitive agreement to acquire Austria-based high-end autonomous mobile robot creator AGILOX": {
 "ko": "로크웰 오토메이션(Rockwell Automation, Incorporated)은 오스트리아에 본사를 둔 고급 자율 이동 로봇 제조사인 AGILOX를 인수하기 위한 최종 계약을 체결했습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Rodoviários de Manaus fazem greve por tempo indeterminado": {
 "ko": "마나우스 버스노조 무기한 파업",
@@ -32074,6 +32526,10 @@
 "Romania Violence Against Women": {
 "ko": "루마니아 여성에 대한 폭력",
 "last": "2026-10-22"
+},
+"Romania achieves transhumance nomination file extension, youghurt making inscription on UNESCO list": {
+"ko": "루마니아, 트랜스휴먼스 후보 파일 확장 달성, 유네스코 목록에 등재",
+"last": "2026-12-05"
 },
 "Romania aims to “relaunch the economy,” prime minister says after meeting with foreign investors": {
 "ko": "루마니아 총리는 외국 투자자들과의 만남 후 \"경제 재개\"를 목표로 한다고 밝혔습니다.",
@@ -32183,6 +32639,10 @@
 "ko": "루마니아는 올해 상반기에 가정용 전기 및 가스 가격이 EU에서 가장 큰 연간 인상을 기록했습니다.",
 "last": "2026-11-02"
 },
+"Romania records the largest decline on automotive market in the EU,": {
+"ko": "루마니아는 EU에서 자동차 시장에서 가장 큰 감소세를 기록했으며,",
+"last": "2026-12-05"
+},
 "Romania reduced its budget deficit by 1.72 percentage points through spending cuts": {
 "ko": "루마니아는 지출 삭감을 통해 예산 적자를 1.72%포인트 줄였습니다.",
 "last": "2026-12-01"
@@ -32242,6 +32702,14 @@
 "Romania supports Armenia’s closer ties with EU, president says": {
 "ko": "루마니아는 아르메니아와 EU의 긴밀한 관계를 지지한다고 대통령은 말했습니다.",
 "last": "2026-11-25"
+},
+"Romania supports just and lasting peace in Ukraine, foreign minister says at OSCE meeting": {
+"ko": "루마니아는 우크라이나의 정의롭고 지속적인 평화를 지지한다고 OSCE 회의에서 외무장관이 밝혔습니다.",
+"last": "2026-12-05"
+},
+"Romania tests EU satellite-based emergency warning system that works without mobile networks": {
+"ko": "루마니아, 모바일 네트워크 없이 작동하는 EU 위성 기반 비상 경고 시스템 테스트",
+"last": "2026-12-05"
 },
 "Romania to double presence at international tourism fairs in 2027": {
 "ko": "루마니아, 2027년 국제 관광 박람회에서 입지를 두 배로 늘릴 예정",
@@ -32475,6 +32943,10 @@
 "ko": "루마니아인, '출산 관광' 반대 미국 대사관 경고에 아이러니",
 "last": "2026-11-25"
 },
+"Romania’s 2026 Christmas Trees Festival raises EUR 1 mln for vulnerable children": {
+"ko": "루마니아의 2026년 크리스마스 트리 축제, 취약 아동을 위해 100만 유로 모금",
+"last": "2026-12-05"
+},
 "Romania’s CFA macroeconomic confidence indicator plunges in October despite new government": {
 "ko": "루마니아의 CFA 거시경제 신뢰지수는 새 정부에도 불구하고 10월 급락했습니다.",
 "last": "2026-11-18"
@@ -32655,6 +33127,10 @@
 "ko": "루비오 \"미국, 룰라 정부와 협상할 것\"",
 "last": "2026-11-11"
 },
+"Rubio sees no problem with Poland intercepting Russian missiles over Ukraine": {
+"ko": "루비오는 폴란드가 우크라이나 상공에서 러시아 미사일을 요격하는 데 아무런 문제가 없다고 본다",
+"last": "2026-12-05"
+},
 "Rubio urges G20 cooperation amid rifts over wars in Ukraine, Middle East": {
 "ko": "루비오 총리, 우크라이나와 중동 전쟁을 둘러싼 갈등 속에서 G20의 협력 촉구",
 "last": "2026-10-31"
@@ -32729,7 +33205,7 @@
 },
 "Russia Pakistan": {
 "ko": "러시아 파키스탄",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Russia Refinery Payouts Hit Highest Since 2022 in Blow to Budget": {
 "ko": "러시아 정유소 지급액, 예산에 타격을 입어 2022년 이후 최고 기록",
@@ -32749,7 +33225,7 @@
 },
 "Russia Strikes Kyiv National Opera: 125-Year-Old Theater Damaged, Honored Musician Killed": {
 "ko": "러시아, 키예프 국립 오페라 공습: 125년 된 극장 손상, 명예로운 음악가 사망",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Russia Strikes Ukraine’s Capital Days After Trump-Putin Meeting": {
 "ko": "러시아, 트럼프-푸틴 회담 며칠 후 우크라이나 수도 공습",
@@ -32855,6 +33331,10 @@
 "ko": "러시아가 Iskander-M/S-400 미사일과 드론 88대로 우크라이나를 공격: 대공 방어로 UAV 71대 격추, 타격 기록",
 "last": "2026-10-29"
 },
+"Russia bombards Kyiv with drones on third day of terror, several killed in shopping center strike": {
+"ko": "러시아, 테러 3일째 키예프에 드론 공습, 쇼핑센터 파업으로 여러 명 사망",
+"last": "2026-12-05"
+},
 "Russia bombards Kyiv with drones third day of terror, several killed in shopping center strike": {
 "ko": "러시아, 테러 3일째 키예프에 드론 공습, 쇼핑센터 파업으로 여러 명 사망",
 "last": "2026-12-04"
@@ -32898,6 +33378,10 @@
 "Russia hits Ukraine gas facilities after Trump claims ‘energy ceasefire’": {
 "ko": "러시아, 트럼프 '에너지 휴전' 주장에 우크라이나 가스시설 공습",
 "last": "2026-10-26"
+},
+"Russia is amplifying a phone call Britain and France say never happened. Here’s why": {
+"ko": "러시아는 영국과 프랑스가 전혀 그런 일이 없었다고 전화통화를 증폭시키고 있다. 이유는 다음과 같습니다",
+"last": "2026-12-05"
 },
 "Russia is in contact with US on diesel supply, Novak says": {
 "ko": "노박 \"러시아, 디젤 공급 문제로 미국과 접촉 중\"",
@@ -33059,9 +33543,9 @@
 "ko": "러시아, 우크라이나 에너지 시설 공습에 북한 KN-23 미사일 사용: 젤렌스키",
 "last": "2026-11-11"
 },
-"Russia vows continued Iran ties as Trump welcomes limits on support": {
-"ko": "러시아는 트럼프가 지원 제한을 환영함에 따라 이란과의 관계를 지속하겠다고 서약했다.",
-"last": "2026-10-20"
+"Russia warns diplomats to flee Kyiv as deadly daylight strike damages UK ambassador's home": {
+"ko": "러시아는 치명적인 일광 파업으로 영국 대사의 자택이 손상됨에 따라 외교관들에게 키예프를 떠나라고 경고했습니다.",
+"last": "2026-12-05"
 },
 "Russia will not play at World Juniors due to Canadian government’s restrictions, IIHF says": {
 "ko": "IIHF는 캐나다 정부의 제한으로 인해 러시아가 월드 주니어스에 출전하지 않을 것이라고 밝혔습니다.",
@@ -33106,10 +33590,6 @@
 "Russia's own figures show it has lost nearly 500,000 people in Ukraine war": {
 "ko": "러시아 자체 통계에 따르면 우크라이나 전쟁에서 거의 50만 명의 사망자가 발생했습니다.",
 "last": "2026-11-28"
-},
-"Russia's public health watchdog denies a second infection in suspected pneumonic plague case": {
-"ko": "러시아의 공중 보건 감시단은 폐렴 전염병 의심 사례에서 두 번째 감염을 부인합니다",
-"last": "2026-10-20"
 },
 "Russia's top independent newspaper closes under relentless government pressure": {
 "ko": "러시아 최고의 독립 신문은 정부의 끊임없는 압력으로 문을 닫습니다",
@@ -33173,7 +33653,7 @@
 },
 "Russian Drone Attacks Across Ukraine Kill Dozens": {
 "ko": "우크라이나 전역에서 러시아 드론 공격으로 수십 명이 사망",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Russian Hackers Use Experimental Network In Ukraine Strike": {
 "ko": "러시아 해커, 우크라이나 파업에서 실험적 네트워크 사용",
@@ -33257,7 +33737,7 @@
 },
 "Russian gasoline deficit breaks records as output trails demand by 43%": {
 "ko": "러시아 휘발유 적자는 생산량이 수요를 43%나 뒤처지면서 기록을 경신했습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Russian hybrid attacks are constantly happening in Europe, says Polish FM": {
 "ko": "폴란드 FM은 러시아의 하이브리드 공격이 유럽에서 지속적으로 발생하고 있다고 밝혔습니다.",
@@ -33322,6 +33802,10 @@
 "Russian society being ‘systematically crushed’ says Novaya Gazeta as newspaper announces closure": {
 "ko": "신문이 폐쇄를 발표하자 노바야 가제타(Novaya Gazeta)는 러시아 사회가 '체계적으로 무너졌다'고 말했습니다.",
 "last": "2026-10-31"
+},
+"Russian strike kills 10 in Kyiv as Ukraine launches massive drone attack": {
+"ko": "우크라이나, 대규모 드론 공격으로 키예프서 러시아 공습으로 10명 사망",
+"last": "2026-12-05"
 },
 "Russian strike kills four in Kyiv as Ukraine launches massive drone attack": {
 "ko": "우크라이나가 대규모 드론 공격을 감행하자 러시아의 공습으로 키예프에서 4명이 사망했다",
@@ -33451,6 +33935,10 @@
 "ko": "러시아와 아프리카 국가의 무역은 2025년에 270억 달러를 초과했습니다: 크렘린 보좌관",
 "last": "2026-10-27"
 },
+"Russia’s war against Ukraine could spread across the globe, US warns": {
+"ko": "미국, 러시아의 우크라이나 전쟁이 전 세계로 확산될 수 있다고 경고",
+"last": "2026-12-05"
+},
 "Russia’s war dead: the hidden toll of the Ukraine conflict": {
 "ko": "러시아 전쟁 사망자: 우크라이나 분쟁의 숨겨진 희생자",
 "last": "2026-11-26"
@@ -33493,7 +33981,7 @@
 },
 "SAP 10 bin kişiyi işten çıkarmaya hazırlanıyor": {
 "ko": "SAP, 1만명 해고 준비 중",
-"last": "2026-11-30"
+"last": "2026-12-05"
 },
 "SAP Hungary and KPMG Partner on AI and Cloud Transformation": {
 "ko": "AI 및 클라우드 혁신을 위한 SAP 헝가리와 KPMG 파트너십",
@@ -33501,11 +33989,15 @@
 },
 "SAP chystá rozsáhlá propouštění. Kvůli umělé inteligenci může zrušit deset tisíc míst": {
 "ko": "SAP는 대규모 정리해고를 계획하고 있다. 인공지능 때문에 1만석 취소도 가능",
-"last": "2026-12-04"
+"last": "2026-12-05"
+},
+"SAP plant massiven Stellenabbau": {
+"ko": "SAP는 대규모 인력 감축을 계획하고 있습니다.",
+"last": "2026-12-05"
 },
 "SAP สะเทือนวงการซอฟต์แวร์ เล็งเลิกจ้าง 10,000 ตำแหน่ง เร่งพลิกธุรกิจสู่ยุค AI | การเงินธนาคาร": {
 "ko": "SAP, 소프트웨어 업계를 뒤흔들고 10,000명의 일자리를 삭감할 계획이며 AI 시대로의 비즈니스 전환 가속화 | 금융 및 은행",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "SEERS targets UAE national health screening program with AI arrhythmia test": {
 "ko": "SEERS, AI 부정맥 테스트로 UAE 국가 건강 검진 프로그램 목표",
@@ -33513,15 +34005,15 @@
 },
 "SGL Carbon expands composite production capacity in Austria": {
 "ko": "SGL Carbon, 오스트리아 복합소재 생산 능력 확장",
-"last": "2026-12-04"
-},
-"SIGEP World Heads to Warsaw Ahead of 2027 Trade Show": {
-"ko": "2027년 전시회를 앞두고 바르샤바로 향하는 Sigep World",
-"last": "2026-10-20"
+"last": "2026-12-05"
 },
 "SIXT Car Rental in Croatia: Deposit Dispute and Intimidation": {
 "ko": "크로아티아의 SIXT 렌터카: 보증금 분쟁 및 협박",
 "last": "2026-10-25"
+},
+"SKC Names Former SK hynix Executive as ISC CEO": {
+"ko": "SKC, ISC 대표이사에 SK하이닉스 전 임원 선임",
+"last": "2026-12-05"
 },
 "SMA Inspects Tyre Importers for EPR Law Compliance in Chile": {
 "ko": "SMA는 칠레의 EPR 법률 준수를 위해 타이어 수입업체를 검사합니다",
@@ -33546,6 +34038,10 @@
 "SS United States to be sunk to become the world’s largest artificial reef - watch live": {
 "ko": "SS United States가 침몰하여 세계 최대의 인공 암초가 될 예정 - 실시간 시청",
 "last": "2026-11-13"
+},
+"STV Group pozastavila v Poličce část odměn, nevylučuje propouštění": {
+"ko": "STV 그룹은 Polička의 보수 일부를 중단했으며 해고도 배제하지 않았습니다.",
+"last": "2026-12-05"
 },
 "STÁVKA ‚ROZHLASÁKŮ‘: Jak bude vypadat vysílání stanic a co čekat na webu iROZHLAS?": {
 "ko": "'BROADCASTS' BET: 방송국의 방송은 어떤 모습이며 iROZHLAS 웹사이트에서는 무엇을 기대할 수 있나요?",
@@ -33601,15 +34097,15 @@
 },
 "Salario mínimo en México castiga la experiencia laboral de profesionistas y técnicos": {
 "ko": "멕시코의 최저 임금은 전문가와 기술자의 업무 경험을 처벌합니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Salario mínimo en México: Sheinbaum revela las cifras de recuperación y los cambios en los derechos laborales": {
 "ko": "멕시코의 최저 임금: Sheinbaum은 회복 수치와 노동권 변화를 공개합니다.",
-"last": "2026-12-03"
+"last": "2026-12-05"
 },
 "Salariul minim brut poate crește de la 1 ianuarie 2027, la cerința sindicatelor. Patronatele vor mărirea din vară": {
 "ko": "최저임금 총액은 노조의 요청에 따라 2027년 1월 1일부터 인상될 수 있다. 고용주는 여름 인상을 원합니다",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Salariul minim din Bulgaria va ajunge la 660 euro în 2027: Cum se compară cu România și ce scenarii sunt...": {
 "ko": "불가리아의 최저 임금은 2027년에 660유로에 도달할 것입니다. 루마니아와 비교하면 어떻고 시나리오는 무엇입니까?",
@@ -33793,7 +34289,7 @@
 },
 "Saudi Arabia aluminium plan moves closer": {
 "ko": "사우디아라비아의 알루미늄 계획이 가까워지고 있습니다",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Saudi Arabia and Türkiye Seek to Strengthen Security Cooperation": {
 "ko": "사우디아라비아와 터키, 안보 협력 강화 모색",
@@ -33935,6 +34431,10 @@
 "ko": "사우디아라비아, 2027년 초호화 사막 열차 출시 예약 시작",
 "last": "2026-11-12"
 },
+"Saudi Arabia places increasing emphasis on empowering people with disabilities": {
+"ko": "사우디아라비아는 장애인의 역량 강화에 점점 더 중점을 두고 있습니다.",
+"last": "2026-12-05"
+},
 "Saudi Arabia postpones big investor conference to 2027 as Iran-backed Houthis escalate attacks on kingdom": {
 "ko": "사우디아라비아, 이란 지원 후티 반군의 왕국 공격 확대로 대규모 투자자 회의를 2027년으로 연기",
 "last": "2026-10-21"
@@ -34013,7 +34513,7 @@
 },
 "Saudi Arabia signs $40bn deals to strengthen industrial, mining supply chains": {
 "ko": "사우디아라비아, 산업 및 광업 공급망 강화를 위해 400억 달러 규모의 계약 체결",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 0.37%": {
 "ko": "거래 마감시 사우디아라비아 주식 상승; 타다울 전체 지분율 0.37%",
@@ -34113,7 +34613,7 @@
 },
 "Saudi Arabia's Non-Oil Economy Shows Signs of Strain": {
 "ko": "사우디아라비아의 비석유 경제는 긴장의 조짐을 보이고 있습니다",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Saudi Arabia's first cultural counselor to China tells youth to seize 'golden opportunities' in bilateral ties": {
 "ko": "사우디아라비아 최초의 중국 문화 상담가, 젊은이들에게 양국 관계에서 '황금의 기회'를 포착하라고 지시",
@@ -34241,7 +34741,7 @@
 },
 "Saudi Arabia’s upbeat government budget for 2027": {
 "ko": "2027년 사우디아라비아의 낙관적인 정부 예산",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Saudi Aramco Tower Targeted in Rare Strike on Riyadh Finance Hub": {
 "ko": "사우디 아람코 타워, 리야드 파이낸스 허브에 대한 드문 공격 표적",
@@ -34427,6 +34927,10 @@
 "ko": "사우디-미국 비즈니스 협의회, 무역 및 투자 우선순위 논의",
 "last": "2026-11-09"
 },
+"Saudi-US business council urges practical steps on trade ties at Washington roundtable": {
+"ko": "사우디-미국 비즈니스 협의회, 워싱턴 원탁회의에서 무역 관계에 대한 실질적인 조치 촉구",
+"last": "2026-12-05"
+},
 "Saudi-led coalition intercepts Houthi attacks after Hodeidah strike": {
 "ko": "사우디 주도 연합군, 호데이다 공습 이후 후티 반군 공격 차단",
 "last": "2026-12-04"
@@ -34442,6 +34946,10 @@
 "Saudi-led coalition intercepts Houthi cruise missile fired toward capital Riyadh": {
 "ko": "사우디 주도 연합군, 수도 리야드를 향해 발사된 후티 순항미사일 요격",
 "last": "2026-12-01"
+},
+"Saudi-led coalition intercepts Houthi cruise missile over Riyadh, vows firm response": {
+"ko": "사우디 주도 연합군, 리야드 상공에서 후티 순항미사일 요격, 단호한 대응 다짐",
+"last": "2026-12-05"
 },
 "Saudi-led coalition intercepts Houthi cruise missile targeting Riyadh": {
 "ko": "사우디 주도 연합군, 리야드를 겨냥한 후티 순항미사일 요격",
@@ -34627,6 +35135,10 @@
 "ko": "10월 30일 파업, 이탈리아 전역의 행진 및 시위: 혼란에 빠질 위험이 있는 부문",
 "last": "2026-11-07"
 },
+"Sciopero 4 dicembre, dai trasporti alla scuola cosa si ferma in città. Orari e servizi garantiti": {
+"ko": "12월 4일 파업은 대중교통에서 학교까지 도시에 정차합니다. 보장된 시간과 서비스",
+"last": "2026-12-05"
+},
 "Sciopero 4 dicembre, stop treni e mezzi pubblici: chi si ferma e gli orari": {
 "ko": "12월 4일 파업, 기차와 대중교통 중단: 정차하는 사람과 시간",
 "last": "2026-12-04"
@@ -34671,6 +35183,10 @@
 "ko": "10월 30일 파업, 이탈리아 중단. USB는 Salvini의 원칙에 도전합니다.",
 "last": "2026-11-11"
 },
+"Sciopero di 24 ore dei sindacati di base, cominciato quello per i treni": {
+"ko": "노조 24시간 파업, 열차파업 시작됐다",
+"last": "2026-12-05"
+},
 "Sciopero di 24 ore dei sindacati di base, da stasera al via per i treni": {
 "ko": "풀뿌리노조 24시간 파업, 오늘부터 열차 운행",
 "last": "2026-12-04"
@@ -34703,6 +35219,10 @@
 "ko": "12월 4일 총파업, 오늘부터 오후 9시부터 열차 운행 중단",
 "last": "2026-12-04"
 },
+"Sciopero generale 4 dicembre: treni fermi 24 ore, stop a bus, aerei e scuola. Le fasce garantite": {
+"ko": "12월 4일 총파업: 기차가 24시간 동안 정지했고, 버스, 비행기, 학교가 정지했습니다. 보장된 밴드",
+"last": "2026-12-05"
+},
 "Sciopero generale dalla scuola ai bus, niente stop per aerei e treni": {
 "ko": "학교부터 버스까지 총파업, 비행기·기차 정차 금지",
 "last": "2026-11-19"
@@ -34714,6 +35234,10 @@
 "Sciopero generale del 4 dicembre: a rischio treni, aerei, bus e metro": {
 "ko": "12월 4일 총파업: 기차, 비행기, 버스, 지하철이 위험에 처해 있다",
 "last": "2026-12-03"
+},
+"Sciopero generale del 4 dicembre: chi si ferma, dove sono previsti cortei e quali sono le richieste dei sindacati": {
+"ko": "12월 4일 총파업: 누가 멈추고, 어디에서 행진을 계획하고, 노조의 요구는 무엇인가",
+"last": "2026-12-05"
 },
 "Sciopero generale di tutte le categorie pubbliche e private per la giornata del 20 novembre 2026": {
 "ko": "2026년 11월 20일 모든 공공 및 민간 부문의 총파업",
@@ -34963,6 +35487,10 @@
 "ko": "보안 경고: 사우디아라비아 주재 미국 대표부 – 2026년 10월 30일",
 "last": "2026-10-31"
 },
+"Security Extends to the Economy and Cyberspace Japan and Southeast Asia Work to “Co-Create” Resilient Societies": {
+"ko": "보안이 경제와 사이버 공간으로 확장됩니다. 일본과 동남아시아는 회복력 있는 사회를 \"공동 창조\"하기 위해 협력합니다.",
+"last": "2026-12-05"
+},
 "See how Big Tech is transforming Spain's landscape": {
 "ko": "거대 기술이 스페인의 풍경을 어떻게 변화시키고 있는지 알아보세요",
 "last": "2026-10-23"
@@ -34978,6 +35506,10 @@
 "Sem Sindicato, salário médio dos bancários seria R$ 5 mil menor": {
 "ko": "노조가 없으면 은행 직원의 평균 급여는 R$5,000 낮아질 것입니다.",
 "last": "2026-11-04"
+},
+"Sembcorp unit enters agreement with Malaysia’s Petronas to trade LNG": {
+"ko": "Sembcorp 사업부, 말레이시아 페트로나스와 LNG 거래 계약 체결",
+"last": "2026-12-05"
 },
 "Semester at Sea: Coconuts, Culture, and Connection in Brazil": {
 "ko": "바다에서의 학기: 브라질의 코코넛, 문화, 연결",
@@ -35031,6 +35563,10 @@
 "ko": "세르비아 - 정치, 헌법, 경제",
 "last": "2026-12-04"
 },
+"Serbia After Vučić": {
+"ko": "부치치 이후 세르비아",
+"last": "2026-12-05"
+},
 "Serbia After Vučić: Is A New Republic Emerging, Or Merely A New Political Elite? – Analysis": {
 "ko": "부치치 이후 세르비아: 새로운 공화국이 부상하고 있습니까, 아니면 단지 새로운 정치 엘리트에 불과합니까? – 분석",
 "last": "2026-11-23"
@@ -35041,7 +35577,7 @@
 },
 "Serbia Air Quality Alert": {
 "ko": "세르비아 대기질 경보",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Serbia Canopy Collapse": {
 "ko": "세르비아 캐노피 붕괴",
@@ -35049,7 +35585,7 @@
 },
 "Serbia Car sales - Facts & Data 2026": {
 "ko": "세르비아 자동차 판매 - 사실 및 데이터 2026",
-"last": "2026-11-11"
+"last": "2026-12-05"
 },
 "Serbia Detains Police Officers Over Alleged Use of Force Against Protesters": {
 "ko": "세르비아, 시위대에 무력을 행사한 혐의로 경찰관 구금",
@@ -35185,7 +35721,7 @@
 },
 "Serbia will continue to have ties with Moscow and Beijing: Speaker of Parliament": {
 "ko": "세르비아는 모스크바 및 베이징과 계속 관계를 유지할 것입니다: 국회의장",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Serbia's Parliament To Meet For First Time Since Opposition's Landslide Election Victory": {
 "ko": "세르비아 의회, 야당의 압도적 선거 승리 이후 처음으로 회의 개최 예정",
@@ -35351,6 +35887,10 @@
 "ko": "세르비아 유치원 교사들, 시위를 10월 17일로 연기",
 "last": "2026-10-21"
 },
+"Serbian Prime Minister candidate will be chosen by university assemblies": {
+"ko": "세르비아 총리 후보는 대학 총회에서 선출됩니다",
+"last": "2026-12-05"
+},
 "Serbian authorities detain ex-strongman Vucic's main media ally": {
 "ko": "세르비아 당국, 전 독재자 부치치의 주요 언론 동맹자를 구금",
 "last": "2026-11-26"
@@ -35365,7 +35905,7 @@
 },
 "Serbian police arrest 2 Russian citizens tied to alleged $294M crypto laundering scheme": {
 "ko": "세르비아 경찰, 2억 9400만 달러 규모의 암호화폐 세탁 계획 혐의로 러시아 시민 2명 체포",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Serbian populist leader Aleksandar Vucic returns to tragedy-hit Novi Sad for preelection rally": {
 "ko": "세르비아 포퓰리스트 지도자 알렉산다르 부치치 (Aleksandar Vucic) 가 선거운동 집회를 위해 비극의 히트작 노비 사드 (Novi Sad) 로 돌아갑니다.",
@@ -35449,7 +35989,7 @@
 },
 "Serbia’s student movement formally nominates chemistry professor for upcoming presidential vote": {
 "ko": "세르비아 학생운동, 다가오는 대선 투표에 공식적으로 화학 교수 지명",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Serbia’s student-led movement nominates chemistry professor for presidency": {
 "ko": "세르비아 학생 주도 운동, 화학 교수를 대통령 후보로 지명",
@@ -35486,6 +36026,10 @@
 "Seventh Arab Competition Forum opens in Dubai to advance fair, competitive digital markets": {
 "ko": "공정하고 경쟁적인 디지털 시장을 발전시키기 위해 제7차 아랍 경쟁 포럼이 두바이에서 개최됩니다",
 "last": "2026-10-29"
+},
+"Seventy Years On: What Austria And Pakistan Can Do Where Governments Move Slowly": {
+"ko": "70년 후: 정부가 천천히 움직이는 곳에서 오스트리아와 파키스탄이 할 수 있는 일",
+"last": "2026-12-05"
 },
 "Several Molson Coors beers brewed in N.L. part of Canada-wide recall due to metal": {
 "ko": "N.L.에서 양조된 여러 Molson Coors 맥주 금속으로 인한 캐나다 전역 리콜의 일부",
@@ -35559,6 +36103,10 @@
 "ko": "독일·오스트리아·헝가리 할로윈 과자에서 날카로운 물건 발견",
 "last": "2026-11-05"
 },
+"Sheinbaum 'optimistic' as Mexico, US near interim trade deal: Thursday's mañanera recapped": {
+"ko": "Sheinbaum은 멕시코와 미국이 임시 무역 협상을 앞두고 '낙관적'입니다. 목요일의 mañanera 요약",
+"last": "2026-12-05"
+},
 "Sheinbaum phones in from Shenzhen after meeting with Chinese president: Tuesday's mañanera recapped": {
 "ko": "셰인바움, 중국 대통령과 회담 후 선전에서 전화: 화요일 마냐네라 요약",
 "last": "2026-11-18"
@@ -35631,6 +36179,10 @@
 "ko": "Siam Legal International, 심사가 5개 기관으로 확대됨에 따라 태국 특권 배경 확인 일정을 명확히 했습니다.",
 "last": "2026-10-21"
 },
+"Silicon Valley digital arts pioneer and her friend murdered in Panama, authorities say": {
+"ko": "실리콘밸리 디지털 아트 선구자와 그녀의 친구가 파나마에서 살해됐다고 당국이 밝혔습니다.",
+"last": "2026-12-05"
+},
 "Simon Harmer and Rabada dismantle Australia in Cape Town; South Africa storm to 2-1 series win": {
 "ko": "Simon Harmer와 Rabada는 케이프 타운에서 호주를 해체합니다. 남아공 폭풍, 2-1 시리즈 승리",
 "last": "2026-11-04"
@@ -35665,7 +36217,7 @@
 },
 "Sindicato de jogadores pede proteção contra sobrecarga de trabalho": {
 "ko": "선수노조, 업무과다 방지 촉구",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Sindicato protesta contra assédio moral em agência do Banco do Brasil": {
 "ko": "브라질 방코두지부 도덕적 괴롭힘에 항의하는 노조 항의",
@@ -35747,9 +36299,17 @@
 "ko": "2026년 10월 싱가포르: BYD 점유율 25.6%, GAC 217.2% 상승",
 "last": "2026-12-01"
 },
+"Singapore PM Lawrence Wong arrives in Malaysia for 13th Leaders’ Retreat": {
+"ko": "싱가포르 총리 로렌스 웡(Lawrence Wong)이 제13차 지도자 수련회를 위해 말레이시아에 도착했습니다.",
+"last": "2026-12-05"
+},
 "Singapore PM To Visit Malaysia For 13th Leaders’ Retreat": {
 "ko": "싱가포르 총리, 제13차 정상회담 참석차 말레이시아 방문",
 "last": "2026-12-04"
+},
+"Singapore PM Wong lands in Ipoh for annual retreat with Malaysia PM Anwar": {
+"ko": "싱가포르 총리 웡(Wong), 말레이시아 총리 안와르(Anwar)와 함께 연례 휴양을 위해 이포에 도착",
+"last": "2026-12-05"
 },
 "Singapore PM to take SIA’s inaugural flight to Western Sydney International Airport for three-day visit to Australia": {
 "ko": "싱가포르 총리, 3일간 호주 방문을 위해 SIA 첫 비행기를 타고 서부 시드니 국제공항으로 이동",
@@ -35778,6 +36338,10 @@
 "Singapore Stocks Set for Correction as Bank Profit Outlook Sours": {
 "ko": "싱가포르 주식, 은행 이익 전망 악화로 조정 예정",
 "last": "2026-11-05"
+},
+"Singapore Strait robbers strike again": {
+"ko": "싱가포르 해협 강도단 또 공격",
+"last": "2026-12-05"
 },
 "Singapore Study Reveals How School Placements Shift Bilingual Burdens to Autism Families": {
 "ko": "싱가포르 연구에서는 학교 배정이 이중 언어 부담을 자폐증 가족에게 어떻게 전가하는지 밝혀냈습니다.",
@@ -35830,6 +36394,10 @@
 "Singapore calls for deeper ASEAN integration to avoid ‘bending and begging’ to superpowers": {
 "ko": "싱가포르는 초강대국에 '구부리고 구걸'하는 것을 피하기 위해 더 깊은 ASEAN 통합을 요구합니다.",
 "last": "2026-12-02"
+},
+"Singapore central bank steps up cyber vigilance after breaches at two firms": {
+"ko": "싱가포르 중앙은행, 두 회사의 침해 사건 이후 사이버 경계 강화",
+"last": "2026-12-05"
 },
 "Singapore central bank tells banks to monitor customers' haze risks": {
 "ko": "싱가포르 중앙은행은 은행들에게 고객의 연무 위험을 모니터링하라고 지시했습니다.",
@@ -36047,6 +36615,10 @@
 "ko": "싱가포르는 영연방 국가들과 협력하여 무역 비용을 줄이고 생활비를 완화합니다: DPM Gan",
 "last": "2026-11-06"
 },
+"Singapore working with US on rerouted chips: PM Wong": {
+"ko": "싱가포르는 경로 변경된 칩을 위해 미국과 협력하고 있습니다: PM Wong",
+"last": "2026-12-05"
+},
 "Singapore yet to start tariff talks with US but open to deal for lower rate, says DPM Gan": {
 "ko": "싱가포르는 아직 미국과 관세 협상을 시작하지 않았지만 낮은 관세 협상을 시작할 것이라고 DPM Gan이 말했습니다.",
 "last": "2026-11-29"
@@ -36151,6 +36723,10 @@
 "ko": "싱가포르의 Wong, 근로자와 에너지 안보에 대한 더 많은 지원 약속",
 "last": "2026-10-26"
 },
+"Singapore’s billionaire population rises to 64, fourth highest in Asia-Pacific": {
+"ko": "싱가포르 억만장자 인구 64명으로 늘어 아시아태평양 지역에서 4번째로 높아",
+"last": "2026-12-05"
+},
 "Singapore’s financial success": {
 "ko": "싱가포르의 재정적 성공",
 "last": "2026-10-22"
@@ -36225,7 +36801,7 @@
 },
 "Skorokhodova pockets second gold at FIS event in Austria": {
 "ko": "Skorokhodova, 오스트리아 FIS 대회에서 두 번째 금메달 획득",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Sky-high borrowing costs push Russia towards debt trap": {
 "ko": "치솟는 차입 비용으로 인해 러시아는 부채 함정에 빠졌습니다.",
@@ -36422,6 +36998,10 @@
 "South Korea Exports Exhibition Platforms to Vietnam, India": {
 "ko": "한국, 베트남·인도에 전시 플랫폼 수출",
 "last": "2026-11-17"
+},
+"South Korea Eyes $4.2 Billion Kazakhstan Water Infrastructure Market": {
+"ko": "한국은 42억 달러 규모의 카자흐스탄 물 인프라 시장을 노리고 있습니다.",
+"last": "2026-12-05"
 },
 "South Korea Leads Spinal Endoscopy, Surpassing U.S., Germany": {
 "ko": "한국, 척추내시경 미국·독일 제치고 1위",
@@ -36623,10 +37203,6 @@
 "ko": "스페인은 프랑스와 맞붙고, 잉글랜드는 네이션스리그 8강에서 노르웨이와 맞붙는다.",
 "last": "2026-11-21"
 },
-"Spain floods kill four as torrential rain inundates eastern regions": {
-"ko": "스페인 홍수로 동부 지역에 폭우가 쏟아져 4명이 사망했습니다.",
-"last": "2026-10-20"
-},
 "Spain has an election on Sunday. What would a new government mean for Europe?": {
 "ko": "스페인은 일요일에 선거가 있습니다. 새로운 정부는 유럽에 어떤 의미를 갖게 될까요?",
 "last": "2026-11-29"
@@ -36638,6 +37214,10 @@
 "Spain in top 3 worst countries for extreme weather in 2025": {
 "ko": "2025년 극한 기후로 인해 최악의 국가 상위 3개 국가에 스페인",
 "last": "2026-11-20"
+},
+"Spain is more right wing than ever since its return to democracy, with young people and men driving the vote": {
+"ko": "스페인은 민주주의로 복귀한 이후 젊은이와 남성이 투표를 주도하면서 그 어느 때보다 우파가 많아졌습니다.",
+"last": "2026-12-05"
 },
 "Spain kicks off election campaign ahead of Nov. 29 vote": {
 "ko": "스페인, 11월 29일 투표를 앞두고 선거 캠페인 시작",
@@ -36737,7 +37317,7 @@
 },
 "Spain's PP and election-boosted far right open talks, eye government by mid-January": {
 "ko": "스페인 PP와 선거를 통해 극우 공개 회담, 1월 중순까지 정부 주목",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Spain's Passenger Car Market in October 2026: BYD Ranks Fifth, Hybrids Break Through": {
 "ko": "2026년 10월 스페인 승용차 시장: BYD가 5위, 하이브리드가 돌파",
@@ -36818,10 +37398,6 @@
 "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss": {
 "ko": "산체스, 선거 패배로 사회당 탈당…스페인 우파 정당 연합 결성 모색",
 "last": "2026-12-01"
-},
-"Spain's rush to clear Ceuta migrant backlog raises rights concerns": {
-"ko": "스페인이 서둘러 세우타 이주민 잔고 해제를 추진하면서 인권에 대한 우려가 제기되고 있다.",
-"last": "2026-10-20"
 },
 "Spain's snap election: Five key questions for financial markets": {
 "ko": "스페인의 조기 선거: 금융 시장에 대한 다섯 가지 주요 질문",
@@ -36938,6 +37514,10 @@
 "Spain’s entrenched poverty despite economic growth: ‘I can’t even afford a Coke with friends’": {
 "ko": "경제성장에도 불구하고 고질적인 빈곤: '친구들과 콜라 한 잔도 못해요'",
 "last": "2026-11-23"
+},
+"Spain’s far right clashes with major business lobby over migrant workers": {
+"ko": "스페인 극우, 이주 노동자 문제로 주요 기업 로비와 충돌",
+"last": "2026-12-05"
 },
 "Spain’s far right hasn’t governed since Franco. Immigration fears could change that": {
 "ko": "스페인의 극우파는 프랑코 이후 집권하지 않았다. 이민에 대한 두려움이 상황을 바꿀 수 있다",
@@ -37199,10 +37779,6 @@
 "ko": "Stellantis Italy 출력은 반등하지만 Fiat 500은 부족합니다",
 "last": "2026-10-22"
 },
-"Stellantis Italy output seen rebounding in 2026 after two years of decline, union says": {
-"ko": "Stellantis Italy 생산량은 2 년간의 감소 후 2026 년에 반등했다고 Union은 말합니다.",
-"last": "2026-10-20"
-},
 "Stellantis Offers to Repay C$24 Million to Canada but Government Says Automaker Breaching Commitments": {
 "ko": "Stellantis는 캐나다에 2,400만 달러를 상환하겠다고 제안했지만 정부는 자동차 제조업체가 약속을 위반했다고 밝혔습니다.",
 "last": "2026-11-15"
@@ -37221,7 +37797,7 @@
 },
 "Stellantis considering partnership with Chinese automaker in Germany, Le Monde says": {
 "ko": "르몽드는 스텔란티스가 독일에서 중국 자동차 제조사와 파트너십을 고려하고 있다고 밝혔다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Stellantis may face federal lawsuit over sale of Canadian auto plant": {
 "ko": "스텔란티스, 캐나다 자동차 공장 매각으로 연방 소송에 직면할 수도",
@@ -37319,10 +37895,6 @@
 "ko": "Boelo가 있은 지 며칠 만에 신선한 바람 경고가 발령되면서 폭풍 클로이가 스코틀랜드를 강타할 준비가 되어 있습니다.",
 "last": "2026-10-26"
 },
-"Storm Drives Another War Damaged Tanker Ashore in Turkey": {
-"ko": "폭풍이 터키의 또 다른 전쟁으로 손상된 유조선 해안을 몰고 간다.",
-"last": "2026-10-20"
-},
 "Storm Gust Pushes Cruise Ship Into Two Container Vessels in Germany": {
 "ko": "Storm Gust가 독일에서 유람선을 두 개의 컨테이너 선박으로 밀어 넣습니다.",
 "last": "2026-10-30"
@@ -37374,6 +37946,10 @@
 "Storms and flooding hit wide areas across the United States": {
 "ko": "폭풍과 홍수가 미국 전역을 강타했습니다.",
 "last": "2026-11-29"
+},
+"Strains emerge between Morocco and Spain after Partido Popular victory in the Iberian Peninsula": {
+"ko": "이베리아 반도에서 파르티도 대중이 승리한 후 모로코와 스페인 사이에 긴장이 고조되었습니다.",
+"last": "2026-12-05"
 },
 "Strajk Kobiet wraca na ulice. Dziś protesty w 27 miastach": {
 "ko": "여성파업이 거리로 돌아왔습니다. 오늘 27개 도시에서 시위가 벌어지고 있습니다.",
@@ -37627,6 +38203,10 @@
 "ko": "이집트 국경 공습으로 수단 금광 채굴자들 '산산조각' 발견",
 "last": "2026-10-21"
 },
+"Sudan welcomes UAE exit from group seeking to end country's civil war": {
+"ko": "수단, 내전 종식을 추구하는 단체에서 UAE의 탈퇴를 환영",
+"last": "2026-12-05"
+},
 "Sudanese International Conference on Education and “Building Hope in Darfur”, Open Sessions in Kuala Lumpur, Malaysia": {
 "ko": "교육과 “다르푸르에서의 희망 건설”에 관한 수단 국제 회의, 말레이시아 쿠알라룸푸르에서 공개 세션",
 "last": "2026-10-29"
@@ -37831,6 +38411,10 @@
 "ko": "스웨덴, 러시아 선수들의 경기 출전을 금지",
 "last": "2026-11-21"
 },
+"Sweden new government to consider adopting the euro": {
+"ko": "스웨덴 새 정부, 유로 채택 검토",
+"last": "2026-12-05"
+},
 "Sweden parliament rejects Centre leader as prime minister, as expected": {
 "ko": "스웨덴 의회, 예상대로 센터 지도자 총리직 거부",
 "last": "2026-11-05"
@@ -37983,6 +38567,10 @@
 "ko": "스웨덴 정부 기관은 채팅을 차단하고GPT와 Claude는 Microsoft Copilot을 유지합니다.",
 "last": "2026-10-25"
 },
+"Sweden's Kristersson begins second term as prime minister after months of talks": {
+"ko": "스웨덴 크리스테르손, 수개월간의 회담 끝에 두 번째 총리 임기 시작",
+"last": "2026-12-05"
+},
 "Sweden's Kristersson nominated for PM": {
 "ko": "스웨덴의 Kristersson이 총리 후보로 지명되었습니다.",
 "last": "2026-11-27"
@@ -38001,7 +38589,7 @@
 },
 "Sweden's Polestar Q3 revenue falls on lower used car sales": {
 "ko": "스웨덴의 Polestar Q3 매출은 중고차 판매 감소로 인해 감소했습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Sweden's TLV Conducts First EU JCA-Based Health Economic Assessment for Zepzelca in ES-SCLC": {
 "ko": "스웨덴의 TLV, ES-SCLC에서 Zepzelca에 대한 최초의 EU JCA 기반 건강 경제성 평가 수행",
@@ -38139,6 +38727,10 @@
 "ko": "스웨덴의 Kristersson, 총리 임기에 가까워졌습니다.",
 "last": "2026-11-28"
 },
+"Sweden’s Kristersson opens door to euro debate as minority coalition gets to work": {
+"ko": "스웨덴의 Kristersson은 소수 연합이 작동함에 따라 유로화 논쟁의 문을 열었습니다.",
+"last": "2026-12-05"
+},
 "Sweden’s Left Faces a Political Deadlock": {
 "ko": "스웨덴 좌파, 정치적 교착상태에 직면하다",
 "last": "2026-10-22"
@@ -38203,6 +38795,10 @@
 "ko": "스웨덴 중앙당 대표는 정부 연합 회담이 실패했다고 말했습니다.",
 "last": "2026-10-28"
 },
+"Swedish Dockworkers’ Union v. Sweden": {
+"ko": "스웨덴 부두노동자 연합 v. 스웨덴",
+"last": "2026-12-05"
+},
 "Swedish MEP submits “mosque ban” motion to European Parliament": {
 "ko": "스웨덴 국회의원, 유럽의회에 '모스크 금지' 법안 제출",
 "last": "2026-10-26"
@@ -38230,10 +38826,6 @@
 "Swedish foreign minister quits politics after new government formed": {
 "ko": "스웨덴 외무장관, 새 정부 구성 후 정치 사임",
 "last": "2026-12-04"
-},
-"Swedish hockey, fan culture, and my own Gordie Howe hat trick": {
-"ko": "스웨덴 하키, 팬 문화, 나만의 고디 하우 모자 트릭",
-"last": "2026-10-20"
 },
 "Swedish opposition leader Andersson wins crucial backing to form government": {
 "ko": "스웨덴 야당 지도자 안데르손, 정부 구성에 중요한 지지 획득",
@@ -38375,6 +38967,10 @@
 "ko": "제24회 FICM에서 오스카상을 수상한 칠레 대표 THE MELTDOWN",
 "last": "2026-10-21"
 },
+"THY’DE YENİ İŞTEN ÇIKARMA DALGASI!": {
+"ko": "THY의 새로운 해고 물결!",
+"last": "2026-12-05"
+},
 "TMD warns Thai South of heavy rain as Bay of Bengal storm develops": {
 "ko": "TMD는 벵골만 폭풍이 발달함에 따라 태국 남부에 폭우를 경고했습니다.",
 "last": "2026-10-26"
@@ -38502,6 +39098,10 @@
 "Taiwan appoints Acer founder as APEC envoy": {
 "ko": "대만, 에이서 창업자를 APEC 특사로 임명",
 "last": "2026-11-12"
+},
+"Taiwan can contribute to global green plans: official": {
+"ko": "대만은 글로벌 녹색 계획에 기여할 수 있습니다: 공식",
+"last": "2026-12-05"
 },
 "Taiwan central bank board members flag inflation woes, minutes show": {
 "ko": "대만 중앙은행 이사들은 인플레이션 우려를 표시하고 회의록에 표시됩니다.",
@@ -38643,6 +39243,10 @@
 "ko": "대만 규제 당국, 그랩의 대만 Foodpanda 배송 사업 인수 차단",
 "last": "2026-10-22"
 },
+"Taiwan reports 1st imported case of new PJ.2.1 COVID-19 variant": {
+"ko": "대만, 새로운 PJ.2.1 COVID-19 변종의 첫 번째 수입 사례 보고",
+"last": "2026-12-05"
+},
 "Taiwan reports more locally acquired dengue": {
 "ko": "대만, 현지에서 더 많은 뎅기열 감염 보고",
 "last": "2026-11-27"
@@ -38673,7 +39277,7 @@
 },
 "Taiwan sees continued U.S. arms sale support after midterm election": {
 "ko": "대만, 중간선거 이후에도 미국의 무기판매 지원 지속",
-"last": "2026-11-07"
+"last": "2026-12-05"
 },
 "Taiwan sees continued US arms sale support after midterm election": {
 "ko": "대만, 중간선거 이후에도 미국 무기판매 지원 지속",
@@ -38798,6 +39402,10 @@
 "Taiwan's retirees favor weekday breaks and longer holidays": {
 "ko": "대만 퇴직자들은 평일 휴식과 긴 휴가를 선호합니다.",
 "last": "2026-12-02"
+},
+"Taiwan's sovereign AI training corpus grows over tenfold: Ministry": {
+"ko": "대만의 주권 AI 훈련 코퍼스가 10배 이상 증가: 교육부",
+"last": "2026-12-05"
 },
 "Taiwan's unemployment rate lowest in 26 years for October": {
 "ko": "대만 10월 실업률 26년 만에 최저",
@@ -38955,13 +39563,13 @@
 "ko": "Tan See Leng의 무역 연계 강화 및 싱가포르의 에너지 탄력성 구축",
 "last": "2026-12-01"
 },
+"Tanker catches fire off UAE’s Fujairah, crew members reportedly injured, UKMTO says": {
+"ko": "UKMTO는 UAE 푸자이라에서 유조선에 화재가 발생해 승무원이 부상했다고 밝혔습니다.",
+"last": "2026-12-05"
+},
 "Target of Opportunity: Ukraine Just Bombed a Russian Warship in the Baltic Sea": {
 "ko": "기회의 표적: 우크라이나가 발트해에서 러시아 전함을 폭격했습니다.",
 "last": "2026-11-16"
-},
-"Targeted curfews helped keep the peace overnight in France, PM says": {
-"ko": "PM은 목표 통행금지가 프랑스에서 밤새 평화를 유지하는 데 도움이 되었다고 말합니다.",
-"last": "2026-10-20"
 },
 "Tariff trouble: India-US strategic partnership cannot guarantee trade fairness": {
 "ko": "관세 문제: 인도-미국의 전략적 파트너십은 무역 공정성을 보장할 수 없습니다",
@@ -39113,7 +39721,7 @@
 },
 "Tesla new car sales in Italy up 43% year-on-year in November": {
 "ko": "테슬라, 이탈리아 11월 신차 판매 전년 동기 대비 43% 증가",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Tesla new car sales in Italy up 94% year-on-year in October": {
 "ko": "테슬라, 이탈리아 10월 신차 판매 전년 동기 대비 94% 증가",
@@ -39129,7 +39737,7 @@
 },
 "Tesla’s November Registrations Rise 478.9% in France as Denmark and Sweden Record Gains but Norway Declines": {
 "ko": "Tesla의 11월 등록은 덴마크와 스웨덴의 기록적인 증가로 인해 프랑스에서 478.9% 증가했지만 노르웨이는 감소했습니다.",
-"last": "2026-12-03"
+"last": "2026-12-05"
 },
 "Texas Cattle Industry Looks to Rebuild Trade With Mexico": {
 "ko": "텍사스 소 산업은 멕시코와의 무역을 재건할 것으로 보입니다",
@@ -39355,9 +39963,17 @@
 "ko": "태국 법원, 왕실 명예훼손 혐의 탁신 친나왓에 무죄 선고",
 "last": "2026-12-04"
 },
+"Thailand extends trade privilege for LDCs until 2032": {
+"ko": "태국, 최빈국에 대한 무역 특권을 2032년까지 연장",
+"last": "2026-12-05"
+},
 "Thailand eyes faith tourism as global spiritual services market could double by 2035": {
 "ko": "태국, 2035년까지 글로벌 영적 서비스 시장이 두 배로 늘어날 수 있어 신앙 관광 주목",
 "last": "2026-11-22"
+},
+"Thailand eyes school curriculum and global exhibitions to promote Chud Thai after UNESCO listing": {
+"ko": "태국, 유네스코 등재 후 추드 타이어 홍보를 위해 학교 커리큘럼과 글로벌 전시회 주목",
+"last": "2026-12-05"
 },
 "Thailand finds no arsenic poisoning cases along four northern rivers": {
 "ko": "태국, 북부 4개 강에서 비소 중독 사례 발견되지 않음",
@@ -39779,10 +40395,6 @@
 "ko": "카터 센터는 2026년 중간고사를 위해 미국 5개 주에서 초당파 선거 감시 임무를 지원합니다.",
 "last": "2026-11-04"
 },
-"The Changing Nature of China’s Influence on Commodity Markets": {
-"ko": "중국이 상품시장에 미치는 영향의 변화",
-"last": "2026-10-20"
-},
 "The Chicago Boys and Chile’s Economic Success": {
 "ko": "시카고 보이즈와 칠레의 경제적 성공",
 "last": "2026-10-23"
@@ -39875,10 +40487,6 @@
 "ko": "깨지기 쉬운 종석: 이집트의 잘못된 관리, 이스라엘의 안보, 선거 후 중동",
 "last": "2026-10-23"
 },
-"The French are rioting as inflation hits 3.4% while wage growth and GDP remain stagnant. It’s higher in Trump’s America": {
-"ko": "인플레이션이 3.4% 를 기록하면서 프랑스는 폭동을 일으키고 있으며 임금 상승과 GDP는 정체 상태에 있다. 트럼프의 미국에서는 더 높습니다.",
-"last": "2026-10-20"
-},
 "The Goodyear Tire & Rubber Company (GT) Stock Price, News, Quote & History": {
 "ko": "굿이어 타이어 앤드 러버 컴퍼니(GT) 주가, 뉴스, 시세 및 주가 변동 내역",
 "last": "2026-11-27"
@@ -39905,7 +40513,7 @@
 },
 "The Italian Film Festival concludes its 21st edition in Brazil in Rio": {
 "ko": "제21회 브라질 영화제가 리우에서 브라질에서 막을 내렸습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "The June 24 national transport strike in the Netherlands: The political questions": {
 "ko": "6월 24일 네덜란드 전국 운송 파업: 정치적 문제",
@@ -40103,6 +40711,10 @@
 "ko": "UAE의 원자력 에너지 모델: 모호성을 우회하기 위한 청사진",
 "last": "2026-10-26"
 },
+"The UK Autumn Budget 2026: Key Takeaways For Individuals And Businesses": {
+"ko": "2026년 영국 가을 예산: 개인과 기업을 위한 주요 시사점",
+"last": "2026-12-05"
+},
 "The UK has set a symbolic budget of £1 for renewables in the AR8 auction and will decide on the funds after reviewing the bids.": {
 "ko": "영국은 AR8 경매에서 재생에너지에 대한 상징적인 예산을 £1로 설정했으며 입찰을 검토한 후 자금을 결정할 것입니다.",
 "last": "2026-11-26"
@@ -40254,6 +40866,10 @@
 "The financial exploitation of Latin American workers’ pension funds: From Paraguay’s banking collapse to Chile’s swap losses": {
 "ko": "라틴 아메리카 근로자 연금 기금의 재정적 착취: 파라과이의 은행 붕괴부터 칠레의 스왑 손실까지",
 "last": "2026-11-22"
+},
+"The gospel changes everything in England": {
+"ko": "복음은 영국의 모든 것을 변화시킵니다",
+"last": "2026-12-05"
 },
 "The growing popularity of pub quizzes in the Czech Republic": {
 "ko": "체코에서 펍 퀴즈의 인기가 높아지고 있습니다.",
@@ -40458,6 +41074,10 @@
 "This group in Chile brings together different generations to combat loneliness": {
 "ko": "칠레의 이 그룹은 다양한 세대를 모아 외로움에 맞서 싸우고 있습니다.",
 "last": "2026-11-02"
+},
+"This historic automaker is trading in the red. Morgan Stanley says it can stage a comeback": {
+"ko": "이 역사적인 자동차 제조업체는 적자 거래를 하고 있습니다. 모건스탠리는 재기할 수 있다고 말했다",
+"last": "2026-12-05"
 },
 "Thousands evacuated and flights grounded as Typhoon Champi hits eastern China": {
 "ko": "태풍 '참피' 중국 동부 강타로 수천명 대피 및 항공편 결항",
@@ -41051,6 +41671,10 @@
 "ko": "무역 통찰력: 아시아 구매자들이 기록적인 금액을 지불함에 따라 칠레 어분 수출액이 20년 만에 최고치를 기록했습니다.",
 "last": "2026-11-01"
 },
+"Trade minister Benjamin Dousa appointed Sweden's new migration minister": {
+"ko": "벤자민 두사(Benjamin Dousa) 무역장관이 스웨덴의 새 이민장관에 임명됐다.",
+"last": "2026-12-05"
+},
 "Trade on Chinese premier's Thai agenda": {
 "ko": "중국 총리의 태국 의제에 대한 무역",
 "last": "2026-11-12"
@@ -41062,6 +41686,10 @@
 "Trade, politics and security examined in latest Mexico Country Outlook by Rice’s Baker Institute": {
 "ko": "Rice’s Baker Institute의 최신 멕시코 국가 전망에서 무역, 정치 및 안보 조사",
 "last": "2026-11-03"
+},
+"Tradelanes The flavour of the Chile-China cherry trade is changing": {
+"ko": "Tradelanes 칠레-중국 체리 무역의 풍미가 변화하고 있습니다",
+"last": "2026-12-05"
 },
 "Traders encouraged to tap Chile market": {
 "ko": "거래자들에게 칠레 시장 진출을 권장",
@@ -41090,6 +41718,10 @@
 "Train collision in Egypt kills at least 7, injures dozens, health ministry says": {
 "ko": "이집트에서 열차 충돌로 최소 7명이 사망하고 수십명이 부상했다고 보건부가 밝혔습니다.",
 "last": "2026-11-11"
+},
+"Train collision in Egypt's Giza kills 4, injures 88: health ministry": {
+"ko": "이집트 기자에서 열차 충돌로 4명 사망, 88명 부상: 보건부",
+"last": "2026-12-05"
 },
 "Train disasters drive passengers away from Spain's high-speed network, in blow to tourism": {
 "ko": "열차 사고로 인해 승객들이 스페인 고속철도에서 멀어지고 관광업에 타격을 입었습니다.",
@@ -41133,7 +41765,7 @@
 },
 "Travellers can clear Singapore, Malaysia immigration at Woodlands North before taking RTS Link to JB": {
 "ko": "여행자는 RTS Link를 JB로 이용하기 전에 Woodlands North에서 싱가포르, 말레이시아 입국 심사를 통과할 수 있습니다.",
-"last": "2026-12-03"
+"last": "2026-12-05"
 },
 "Treasury proposes rule to curb high-tech investments in China and other adversaries": {
 "ko": "재무부는 중국과 다른 적국에 대한 첨단기술 투자를 억제하기 위한 규칙을 제안했습니다.",
@@ -41471,13 +42103,17 @@
 "ko": "트럼프 \"캐나다와 '공정한' 무역협상 노력 중\"",
 "last": "2026-11-22"
 },
+"Trump says it's up to Poland whether to shoot down Russian missiles": {
+"ko": "트럼프 \"러시아 미사일 격추 여부는 폴란드에 달렸다\"",
+"last": "2026-12-05"
+},
 "Trump says won’t ‘take sides’ in Brazil election, but calls it a ‘disgrace’": {
 "ko": "트럼프 \"브라질 선거, 어느 한쪽 편 들지 않겠다\"면서도 \"치욕\"",
 "last": "2026-10-30"
 },
 "Trump signs executive order renaming Lake Ontario to 'Lake America'": {
 "ko": "트럼프, 온타리오 호수 이름을 '레이크 아메리카'로 바꾸는 행정명령에 서명",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Trump slams Zelensky after Ukraine defies US president with major attack on Russia": {
 "ko": "트럼프는 우크라이나가 러시아에 대한 대규모 공격으로 미국 대통령을 무시하자 젤렌스키를 비난했다.",
@@ -41557,7 +42193,7 @@
 },
 "Trump-backed right-wing lawyer appears to win Colombia's presidential election": {
 "ko": "트럼프가 지지하는 우익 변호사, 콜롬비아 대선에서 승리할 듯",
-"last": "2026-12-03"
+"last": "2026-12-05"
 },
 "Trump: ‘Huge CARAVANS are … beginning illegal march through Mexico’": {
 "ko": "트럼프 “대형 캐러밴, 멕시코 불법 행진 시작”",
@@ -41613,7 +42249,7 @@
 },
 "Tulip fever grips the Netherlands": {
 "ko": "네덜란드를 사로잡은 튤립 열풍",
-"last": "2026-11-27"
+"last": "2026-12-05"
 },
 "Tunisia, France’s AFD sign $78.7m in agreements to support rail, sanitation, tourism": {
 "ko": "튀니지, 프랑스 AFD, 철도, 위생, 관광 지원을 위한 7,870만 달러 규모의 계약 체결",
@@ -41630,6 +42266,10 @@
 "Turkey Detains More Than 33,000 Afghans in First 10 Months Of 2026": {
 "ko": "터키, 2026년 첫 10개월 동안 33,000명 이상의 아프간인 구금",
 "last": "2026-11-08"
+},
+"Turkey Divided Over Christmas Celebrations": {
+"ko": "크리스마스 축하 행사로 분열된 터키",
+"last": "2026-12-05"
 },
 "Turkey Earns More From Fewer Tourists, But Hotels Miss Out": {
 "ko": "터키는 관광객 감소로 더 많은 수익을 창출하지만 호텔은 놓치고 있습니다",
@@ -41670,10 +42310,6 @@
 "Turkey Raises Inflation Forecasts on War, Fund-Rout Effects": {
 "ko": "터키, 전쟁, 자금 유출 효과에 대한 인플레이션 예측 상향",
 "last": "2026-11-14"
-},
-"Turkey Says $20 Billion Iraq-Europe Trade Route Could Generate $55 Billion Over Decade": {
-"ko": "터키는 $ 200억 이라크-유럽 교역로가 10년 동안 $ 550억 달러를 창출할 수 있다고 말합니다.",
-"last": "2026-10-20"
 },
 "Turkey Says COP31 Climate Summit to Focus on Clean Energy Shift": {
 "ko": "터키, COP31 기후 정상회담에서 청정에너지 전환에 초점을 맞출 것이라고 밝혔습니다",
@@ -41782,6 +42418,10 @@
 "Turkey opposition slams ruling against Istanbul mayor as ‘cowardice’": {
 "ko": "터키 야당, 이스탄불 시장 반대 판결 '비겁' 비난",
 "last": "2026-11-21"
+},
+"Turkey pledges $30 billion for AI, tech by 2030: What to know": {
+"ko": "터키, 2030년까지 AI와 기술에 300억 달러 투자 약속: 알아야 할 사항",
+"last": "2026-12-05"
 },
 "Turkey ranks 117th out of 143 countries in 2026 rule of law index": {
 "ko": "2026년 법치지수에서 터키는 143개국 중 117위를 차지했다.",
@@ -41983,6 +42623,10 @@
 "ko": "터키의 연간 인플레이션은 10월에 소폭 상승했습니다.",
 "last": "2026-11-04"
 },
+"Turkey’s central bank has sold $41.2 bln in foreign currency since onset of fund crisis": {
+"ko": "터키 중앙은행은 자금 위기 발생 이후 412억 달러의 외화를 매도했습니다.",
+"last": "2026-12-05"
+},
 "Turkey’s central bank reserves fall $17 billion to lowest level since May 2025": {
 "ko": "터키 중앙은행 준비금은 170억 달러 감소해 2025년 5월 이후 최저 수준으로 떨어졌다.",
 "last": "2026-11-27"
@@ -41997,7 +42641,11 @@
 },
 "Turkey’s inflation stands at 30% in November as essential expenses rise faster": {
 "ko": "필수 비용 증가 속도가 빨라지면서 터키의 11월 인플레이션은 30%에 이릅니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
+},
+"Turkey’s major produce suppliers face charges in price manipulation probe": {
+"ko": "터키 주요 농산물 공급업체, 가격 조작 조사 혐의로 기소",
+"last": "2026-12-05"
 },
 "Turkey’s parliament ratifies defense pact with Pakistan and Saudi Arabia": {
 "ko": "터키 의회, 파키스탄·사우디아라비아와 국방협정 비준",
@@ -42041,7 +42689,7 @@
 },
 "Turkish automotive supplier Karplastik invests EUR 4 mln in Romanian factory": {
 "ko": "터키 자동차 공급업체 Karplastik, 루마니아 공장에 400만 유로 투자",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Turkish defence minister, military chief attend Sofia meeting with Bulgaria, Romania": {
 "ko": "터키 국방장관, 군 사령관, 불가리아, 루마니아와 소피아 회담 참석",
@@ -42079,6 +42727,10 @@
 "ko": "투르크메니스탄과 오스트리아는 무역, ​​운송, 의회 연계 확대를 모색하고 있습니다.",
 "last": "2026-11-05"
 },
+"Turkmenistan, Sweden seek to strengthen bilateral and EU cooperation": {
+"ko": "투르크메니스탄, 스웨덴, 양자 및 EU 협력 강화 모색",
+"last": "2026-12-05"
+},
 "Turn Visit Malaysia sun bear mascots into cartoon stars, says MP": {
 "ko": "MP는 Visit Malaysia 태양곰 마스코트를 만화 스타로 바꾸라고 말합니다.",
 "last": "2026-11-18"
@@ -42090,6 +42742,10 @@
 "Turning Romania’s manufacturing strength into AM adoption at Next Layer": {
 "ko": "Next Layer에서 루마니아의 제조 역량을 AM 채택으로 전환",
 "last": "2026-11-09"
+},
+"Turning Vietnam-Czech political commitments into tangible projects": {
+"ko": "베트남-체코의 정치적 약속을 실질적인 프로젝트로 전환",
+"last": "2026-12-05"
 },
 "TurtleTree Moves Global Headquarters to the Netherlands, Hands LF+ Women’s Health Research to NIZO": {
 "ko": "TurtleTree, 글로벌 본사를 네덜란드로 이전하고 LF+ 여성 건강 연구를 NIZO에 맡김",
@@ -42126,6 +42782,10 @@
 "Tusk: Poland will not finance purchase of US weapons for Ukraine": {
 "ko": "투스크: 폴란드는 우크라이나를 위한 미국 무기 구입에 자금을 지원하지 않을 것이다",
 "last": "2026-11-14"
+},
+"Twitch Hires Former Google Exec Stephen Gillett as New CEO": {
+"ko": "트위치, 전 구글 CEO 스티븐 길렛을 새 CEO로 고용",
+"last": "2026-12-05"
 },
 "Two Die at Raucous Religious Festival in Japan. Will Anything Change?": {
 "ko": "일본의 소란스러운 종교 축제에서 두 명이 사망했습니다. 변화가 있을까요?",
@@ -42206,10 +42866,6 @@
 "Tyle wyniesie płaca minimalna w 2027 roku. Oto kwoty brutto, netto i ważne zmiany": {
 "ko": "2027년 최저임금은 다음과 같습니다. 총, 순, 중요한 변화는 다음과 같습니다.",
 "last": "2026-10-29"
-},
-"Tyler Cowen: America Needs African Immigrants": {
-"ko": "타일러 코웬 (Tyler Cowen): 미국에는 아프리카 이민자가 필요합니다.",
-"last": "2026-10-20"
 },
 "Type 2 diabetes increasingly diagnosed among children in Kazakhstan": {
 "ko": "카자흐스탄 어린이들 사이에서 제2형 당뇨병 진단이 증가하고 있습니다.",
@@ -42319,6 +42975,10 @@
 "ko": "터키와 싱가포르, 경제적 유대 강화를 위해 JETCO 의정서 체결",
 "last": "2026-11-16"
 },
+"Türkiye, Singapore’s joint trade committee to open new chapter in economic ties, boost investments": {
+"ko": "경제 관계의 새로운 장을 열고 투자를 늘리는 싱가포르 공동 무역위원회 Türkiye",
+"last": "2026-12-05"
+},
 "Türkiye, UK target 2027 for expanded trade deal": {
 "ko": "영국 투르키예, 무역 협정 확대를 위한 2027년 목표",
 "last": "2026-12-02"
@@ -42407,6 +43067,10 @@
 "ko": "영국 주식은 거래 마감 시 상승합니다. Investing.com 영국 100 Investing.com 기준 0.40% 상승",
 "last": "2026-11-13"
 },
+"U.K. stocks higher at close of trade; Investing.com United Kingdom 100 up 0.53% By Investing.com": {
+"ko": "영국 주식은 거래 마감 시 상승합니다. Investing.com 영국 100 Investing.com 기준 0.53% 상승",
+"last": "2026-12-05"
+},
 "U.K. stocks higher at close of trade; Investing.com United Kingdom 100 up 0.75% By Investing.com": {
 "ko": "영국 주식은 거래 마감 시 상승합니다. Investing.com 영국 100 0.75% 상승 By Investing.com",
 "last": "2026-11-12"
@@ -42478,10 +43142,6 @@
 "U.K. stocks lower at close of trade; Investing.com United Kingdom 100 down 1.04% By Investing.com": {
 "ko": "영국 주식은 거래 마감 후 하락합니다. Investing.com 영국 100 1.04% 하락 Investing.com 기준",
 "last": "2026-11-22"
-},
-"U.K. stocks lower at close of trade; Investing.com United Kingdom 100 down 1.08% By Investing.com": {
-"ko": "영국 주식은 거래 마감 시점에 하락; Investing.com 영국 100 하락 1.08% By Investing.com",
-"last": "2026-10-20"
 },
 "U.K. stocks lower at close of trade; Investing.com United Kingdom 100 down 1.20% By Investing.com": {
 "ko": "영국 주식은 거래 마감 후 하락합니다. Investing.com 영국 100 1.20% 하락 기준 Investing.com",
@@ -42683,6 +43343,10 @@
 "ko": "미국이 중재한 휴전이 기아에 가까운 우크라이나 마을에서 유지된 것으로 보입니다",
 "last": "2026-10-28"
 },
+"U.S.-China trade truce will likely be extended despite growing tensions: Economist": {
+"ko": "이코노미스트 “미중 무역 휴전, 긴장 고조에도 연장될 것”",
+"last": "2026-12-05"
+},
 "U.S.-China trade, Taiwan and tech tensions remain unresolved as Trump returns from Asia": {
 "ko": "트럼프 대통령이 아시아에서 귀국했지만 미중 무역, 대만, 기술 긴장은 여전히 해결되지 않은 채 남아있다.",
 "last": "2026-11-22"
@@ -42806,6 +43470,10 @@
 "UAE brings Emirati heritage to Tan-Tan Moussem in Morocco": {
 "ko": "UAE는 모로코의 Tan-Tan Moussem에 에미리트 유산을 가져왔습니다.",
 "last": "2026-11-01"
+},
+"UAE central bank finds anti-money laundering violations at Pakistani lender UBL’s branches": {
+"ko": "UAE 중앙은행, 파키스탄 대출기관 UBL 지점에서 자금세탁방지 위반 적발",
+"last": "2026-12-05"
 },
 "UAE company lobbying feds on Medicine Hat, Alta. data centre": {
 "ko": "알타의 Medicine Hat에 대한 UAE 회사 로비 연합. 데이터 센터",
@@ -42937,7 +43605,7 @@
 },
 "UAE’s 55th Eid Al Etihad: Key facts about how the Union was formed": {
 "ko": "UAE의 55번째 Eid Al Etihad: 연합이 어떻게 형성되었는지에 대한 주요 사실",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "UAE’s Lana Nusseibeh emerges as contender for UN secretary-general; Grynspan leads straw polls": {
 "ko": "UAE의 Lana Nusseibeh가 UN 사무총장의 경쟁자로 등장했습니다. 그린스팬(Grynspan)이 밀짚 여론조사에서 선두를 달리고 있습니다.",
@@ -43203,10 +43871,6 @@
 "ko": "영국, 국방 분야 민간 투자를 늘리기 위한 새로운 전략 공개",
 "last": "2026-12-03"
 },
-"UK wildfire preparedness “decades” behind others": {
-"ko": "영국 산불 대비 \"수십 년\" 남들보다 뒤쳐짐",
-"last": "2026-10-20"
-},
 "UK will be hit by ‘unprecedented rise’ in AI cyberattacks": {
 "ko": "영국, AI 사이버 공격 '전례 없는 증가'에 직면할 것",
 "last": "2026-11-03"
@@ -43281,7 +43945,7 @@
 },
 "UMP 2027 naik signifikan di berbagai daerah – Apakah buruh bisa jadi sejahtera?": {
 "ko": "UMP 2027은 다양한 지역에서 대폭 확대될 예정 - 노동자는 번영할 수 있을까?",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "UMP Bali 2027 naik drastis jadi Rp4,55 juta, ini pertimbangan yang dilakukan Gubernur Koster": {
 "ko": "발리의 2027 UMP는 IDR 455만으로 대폭 증가했습니다. 이는 Koster 주지사가 고려한 사항입니다.",
@@ -43289,7 +43953,7 @@
 },
 "UMP Gorontalo 2027 Rp3.748.000, Kenaikan Tertinggi se-Sulawesi di Atas KHL": {
 "ko": "Gorontalo UMP 2027 IDR 3,748,000, KHL보다 술라웨시에서 가장 높은 증가율",
-"last": "2026-11-27"
+"last": "2026-12-05"
 },
 "UMP Jawa Tengah 2027 Naik 14,10%, Rekor Tertinggi Satu Dekade Terakhir": {
 "ko": "Central Java UMP 2027 14.10% 증가, 지난 10년간 최고 기록",
@@ -43373,7 +44037,7 @@
 },
 "UNDP: Education and income gaps erode Morocco's human development gains": {
 "ko": "UNDP: 교육 및 소득 격차로 인해 모로코의 인간 개발 성과가 잠식됨",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "UNESCO adds Christmas Eve in Ukraine, Lithuania, and Poland to its heritage list. For Ukraine, it's one more defense of its culture against Russia's war": {
 "ko": "유네스코는 우크라이나, 리투아니아, 폴란드의 크리스마스 이브를 문화유산 목록에 추가했습니다. 우크라이나의 경우 이는 러시아 전쟁에 맞서 자국 문화를 방어하는 또 하나의 수단입니다.",
@@ -43510,6 +44174,10 @@
 "US Midterms Unlikely to be a Game Changer for Thailand, says KKP Economist": {
 "ko": "KKP 이코노미스트는 미국 중간고사가 태국의 게임 체인저가 될 가능성이 없다고 말합니다.",
 "last": "2026-11-03"
+},
+"US Midterms Won't Change Mining Policy. They'll Change Who Gets Subpoenaed": {
+"ko": "미국 중간고사는 채굴 정책을 바꾸지 않을 것입니다. 소환장을 받는 사람이 바뀔 것입니다",
+"last": "2026-12-05"
 },
 "US Panama Trade Promotion Agreement: 2026 Guide": {
 "ko": "미국 파나마 무역 진흥 협정: 2026 가이드",
@@ -43723,6 +44391,10 @@
 "ko": "미국, 쿠바에 새로운 제재 발표, 쿠바 경제 부문 겨냥",
 "last": "2026-11-06"
 },
+"US judge questions ICE arrest practices, raises backdated warrants concern": {
+"ko": "미국 판사, ICE 체포 관행에 의문 제기, 소급 영장 우려 제기",
+"last": "2026-12-05"
+},
 "US judge rules DOJ cannot link states' grant funding to immigration enforcement": {
 "ko": "미국 판사는 DOJ가 주의 보조금 자금을 이민 집행과 연결할 수 없다고 판결했습니다.",
 "last": "2026-11-07"
@@ -43857,7 +44529,7 @@
 },
 "US proposes tariffs of up to 18pc on Malaysian goods, with 25pc on the table": {
 "ko": "미국, 말레이시아산 제품에 최대 18% 관세 제안, 25% 추가 관세 제안",
-"last": "2026-11-30"
+"last": "2026-12-05"
 },
 "US pulls government employees from Saudi Arabia as kingdom comes under Houthi fire": {
 "ko": "미국, 왕국이 후티의 총격을 받자 사우디아라비아에서 정부 직원 철수",
@@ -44195,6 +44867,10 @@
 "ko": "우크라이나와 미국은 Starshield를 두고 대립하고 있습니다. 알아야 할 사항은 다음과 같습니다.",
 "last": "2026-10-22"
 },
+"Ukraine battling 'catastrophic' farm export losses, minister says": {
+"ko": "우크라이나는 '재앙적인' 농산물 수출 손실과 싸우고 있다고 장관은 말했습니다.",
+"last": "2026-12-05"
+},
 "Ukraine child death toll climbs to near 2022 levels, UNICEF says": {
 "ko": "유니세프는 우크라이나 어린이 사망자 수가 2022년 수준에 가까워졌다고 밝혔습니다.",
 "last": "2026-11-21"
@@ -44202,10 +44878,6 @@
 "Ukraine church destroyed in Russian missile strike seeks to endure": {
 "ko": "러시아의 미사일 공격으로 파괴된 우크라이나 교회, 버티려 노력하다",
 "last": "2026-10-24"
-},
-"Ukraine claims US missile holdup ahead of reported talks": {
-"ko": "우크라이나, 보고된 회담에 앞서 미국 미사일 보유 주장",
-"last": "2026-10-20"
 },
 "Ukraine claims drone strikes on Russian ships off Libya: What do we know?": {
 "ko": "우크라이나는 리비아 앞바다에서 러시아 선박에 대한 드론 공격을 주장합니다. 우리는 무엇을 알고 있습니까?",
@@ -44425,7 +45097,7 @@
 },
 "Ukraine urges countries to follow Canada’s lead in barring Russian athletes": {
 "ko": "우크라이나, 러시아 선수 출전 금지 관련 캐나다의 선례를 따르도록 각국에 촉구",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Ukraine war briefing: European leaders react with anger and alarm after Russian missiles crash in Poland": {
 "ko": "우크라이나 전쟁 브리핑: 폴란드에서 러시아 미사일이 추락한 후 유럽 지도자들은 분노와 경각심으로 반응",
@@ -44485,7 +45157,7 @@
 },
 "Ukraine's Mediterranean strike: New leverage? | Daily Sabah": {
 "ko": "우크라이나의 지중해 파업: 새로운 영향력? | 데일리 사바",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Ukraine's Security Service hits Russian missile ship Naro-Fominsk": {
 "ko": "우크라이나 보안국, 러시아 미사일 선박 나로포민스크 공격",
@@ -44502,6 +45174,10 @@
 "Ukraine's Zelenskiy says progress in peace talks hinges on US approach to Russia": {
 "ko": "우크라이나 젤렌스키 \"평화 회담 진전은 미국의 러시아 접근에 달려 있다\"",
 "last": "2026-11-12"
+},
+"Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia": {
+"ko": "우크라이나 동맹국, 러시아로의 연료 수송을 방해하기 위해 제재 고려",
+"last": "2026-12-05"
 },
 "Ukraine's ambulance workers are being punished for joining their union. PSI and EPSU stand with them.": {
 "ko": "우크라이나 구급차 노동자들이 노동조합에 가입했다는 이유로 처벌을 받고 있다. PSI와 EPSU는 그들과 함께합니다.",
@@ -44561,7 +45237,7 @@
 },
 "Ukraine: Germany's Pistorius warns Russia against 'escalation' after strike damages embassy": {
 "ko": "우크라이나: 독일 피스토리우스, 공습으로 대사관 손상 후 러시아에 '확대' 경고",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Ukraine: Parliament approves removal of VAT exemption for low-value parcels": {
 "ko": "우크라이나: 의회, 저가 소포에 대한 VAT 면제 폐지 승인",
@@ -44570,6 +45246,10 @@
 "Ukraine: Poland to create no-fly zone near Ukraine border": {
 "ko": "우크라이나: 폴란드, 우크라이나 국경 근처에 비행 금지 구역 만들기",
 "last": "2026-11-27"
+},
+"Ukraine: UK, France dismiss call transcript as 'nonsense'": {
+"ko": "우크라이나: 영국과 프랑스는 통화 녹취록을 '말도 안되는 소리'라고 일축",
+"last": "2026-12-05"
 },
 "Ukraine: Zelenskyy and Hungary's Magyar meet amid thaw in ties": {
 "ko": "우크라이나: 젤렌스키와 헝가리의 마자르족, 관계가 해빙되는 가운데 만남",
@@ -44595,9 +45275,17 @@
 "ko": "우크라이나의 전설적인 비르스키 댄스 앙상블이 역사적으로 최초로 \"12개월의 이야기\"를 유럽에 가져왔습니다.",
 "last": "2026-11-05"
 },
+"Ukraine’s National Opera Halts Performances After Russian Strike Kills Honored Artist": {
+"ko": "우크라이나 국립오페라, 러시아 공습으로 명예예술가 사망 후 공연 중단",
+"last": "2026-12-05"
+},
 "Ukraine’s Overnight Drone Attack Leaves Russian Industrial Facilities Burning Across Rostov Region": {
 "ko": "우크라이나의 밤새 드론 공격으로 로스토프 지역 전역의 러시아 산업 시설이 불탔습니다.",
 "last": "2026-11-14"
+},
+"Ukraine’s Parliament Seeks 37% More for 2027 as Government Looks for Funds to Raise Troops’ Base Pay": {
+"ko": "우크라이나 의회는 정부가 군대의 기본 급여를 인상하기 위한 자금을 모색함에 따라 2027년에 37% 더 많은 금액을 추구합니다.",
+"last": "2026-12-05"
 },
 "Ukraine’s Starlink woes should be a wake-up call for Taiwan, analysts say": {
 "ko": "분석가들은 우크라이나의 Starlink 문제가 대만에 경종을 울려야 한다고 말합니다.",
@@ -44645,7 +45333,7 @@
 },
 "Ukrainian Children in Polish Schools: What Has Changed in 2026?": {
 "ko": "폴란드 학교에 다니는 우크라이나 어린이: 2026년에는 무엇이 바뀌었나요?",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Ukrainian Drone Strike Sets Russia's Second-Largest Oil Refinery Ablaze": {
 "ko": "우크라이나 드론 공격으로 러시아에서 두 번째로 큰 정유소에 불타오르다",
@@ -44779,6 +45467,10 @@
 "ko": "12월 1일, 노동조합은 파업과 동원을 위한 새로운 요구를 시작하고, 민간 부문 직원들을 공공 부문 직원들과 함께 행진하도록 초대했습니다.",
 "last": "2026-12-02"
 },
+"Unemployment rate falls to 6.4% as Canadian economy adds 24,000 jobs in November": {
+"ko": "캐나다 경제가 11월에 24,000개의 일자리를 추가함에 따라 실업률은 6.4%로 하락",
+"last": "2026-12-05"
+},
 "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December": {
 "ko": "예상치 못한 GDP 강세로 인해 12월 캐나다 중앙은행(BoC)의 금리 인상에 대한 기대감이 높아졌습니다.",
 "last": "2026-12-01"
@@ -44801,7 +45493,7 @@
 },
 "Union Coop Marks 55th Eid Al Etihad with ‘55,000 Pledges. One United Arab Emirates’": {
 "ko": "Union Coop은 '55,000개의 서약'으로 55번째 Eid Al Etihad를 기념했습니다. 하나의 아랍에미리트'",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Union Leaders Appeal to Taiwan Government for Help in Micron Dispute": {
 "ko": "노조 지도자들, 마이크론 분쟁에 대한 도움을 대만 정부에 호소",
@@ -44914,6 +45606,10 @@
 "United Kingdom government ordered to confirm secret Apple encryption demand": {
 "ko": "영국 정부는 Apple의 비밀 암호화 요구를 확인하라는 명령을 받았습니다.",
 "last": "2026-11-22"
+},
+"United Kingdom government supports ofcom plan to combat fraudulent online advertising": {
+"ko": "영국 정부는 사기성 온라인 광고에 맞서기 위한 ofcom 계획을 지지합니다.",
+"last": "2026-12-05"
 },
 "United Kingdom inflation: Deutsche Bank sees further upside": {
 "ko": "영국 인플레이션: 도이체방크(Deutsche Bank)는 추가 상승 여력이 있다고 보고 있습니다.",
@@ -45047,10 +45743,6 @@
 "ko": "미국 | 사우디아라비아가 CBP의 Global Entry 파트너 국가 목록에 추가되었습니다.",
 "last": "2026-10-29"
 },
-"United States | Sudan, Ukraine TPS beneficiaries maintain work authorization pending further USCIS guidance": {
-"ko": "미국 | 수단, 우크라이나 TPS 수혜자는 추가 USCIS 지침에 따라 작업 허가를 유지합니다",
-"last": "2026-10-20"
-},
 "United States: 2026 Holiday Travel Guidelines for Foreign Nationals": {
 "ko": "미국: 2026년 외국인을 위한 휴가 여행 지침",
 "last": "2026-11-05"
@@ -45142,6 +45834,10 @@
 "Update: Inside Austria's network of Ukrainian fugitives, Russian elites, and political connections": {
 "ko": "업데이트: 오스트리아의 우크라이나 도망자, 러시아 엘리트, 정치적 연줄 네트워크 내부",
 "last": "2026-11-04"
+},
+"Update: Polish PM to visit China next week": {
+"ko": "업데이트: 폴란드 총리가 다음 주에 중국을 방문합니다.",
+"last": "2026-12-05"
 },
 "Upgraded China–ASEAN free trade agreement takes effect": {
 "ko": "업그레이드된 중국-아세안 자유무역협정(FTA)이 발효된다.",
@@ -45271,6 +45967,10 @@
 "ko": "바누아투안 총리 조탐 나팟(Jotham Napat)과 배우자가 베트남 공식 방문을 시작합니다.",
 "last": "2026-11-30"
 },
+"Vanuatuan PM concludes official visit to Vietnam": {
+"ko": "바누아투안 총리, 베트남 공식 방문 종료",
+"last": "2026-12-05"
+},
 "Vassallo: Serbia must bridge divisions in society and open dialogue on what the European path really entails": {
 "ko": "Vassallo: 세르비아는 사회 분열을 연결하고 유럽의 길에 실제로 수반되는 것이 무엇인지에 대해 대화를 열어야 합니다.",
 "last": "2026-11-13"
@@ -45278,6 +45978,10 @@
 "Vatan Kablo’daki ‘Kod 46’ ile işten çıkarma iddiaları Meclis gündeminde": {
 "ko": "Vatan Kablo의 'Code 46' 해고 혐의가 의회 의제에 올라 있습니다.",
 "last": "2026-10-22"
+},
+"Velké propouštění v Českých drahách. Nová šéfka Hamplová ruší až 900 míst kvůli boji o trh": {
+"ko": "체코 철도의 대규모 해고. 새 사장 Hamplová는 시장 경쟁으로 인해 최대 900명의 직위를 취소했습니다.",
+"last": "2026-12-05"
 },
 "Venerdì 20 novembre 2026 sciopero generale di tutte le categorie pubbliche e private": {
 "ko": "2026년 11월 20일 금요일 모든 공공 및 민간 부문의 총파업",
@@ -45329,7 +46033,7 @@
 },
 "Vice foreign minister celebrates Taiwan-Thailand ties": {
 "ko": "외교부 차관, 대만-태국 관계 축하",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Victoria Barracks in Sydney and Melbourne to remain in public hands after partial backtrack on defence property selloff": {
 "ko": "국방 자산 매각이 부분적으로 철회된 후 시드니와 멜버른의 빅토리아 막사(Victoria Barracks)는 공공 소유로 유지됩니다",
@@ -45358,6 +46062,10 @@
 "Video. Crimean bridge, French presidential elections and Serbia Students List": {
 "ko": "비디오. 크림 다리, 프랑스 대통령 선거 및 세르비아 학생 목록",
 "last": "2026-11-20"
+},
+"Video. Diplomatic fallout over Kyiv strikes as Hungary taxes the rich": {
+"ko": "동영상. 헝가리가 부자에게 세금을 부과하면서 키예프 파업으로 인한 외교적 낙진",
+"last": "2026-12-05"
 },
 "Video. Drone strike sets Ozon warehouse ablaze in southern Russia": {
 "ko": "동영상. 드론 공격으로 러시아 남부 오존(Ozon) 창고에 불타오르다",
@@ -45675,6 +46383,10 @@
 "ko": "베트남, 변화하는 세계에서 APEC 협력을 위한 새로운 방향 제시",
 "last": "2026-11-20"
 },
+"Vietnam proposes restricting international curricula to prioritize national language and history education": {
+"ko": "베트남, 자국어 및 역사 교육을 우선시하기 위해 국제 커리큘럼 제한 제안",
+"last": "2026-12-05"
+},
 "Vietnam provides Ukraine with humanitarian aid package": {
 "ko": "베트남, 우크라이나에 인도적 지원 패키지 제공",
 "last": "2026-10-21"
@@ -45831,6 +46543,10 @@
 "ko": "베트남의 1조 달러 무역 붐으로 인해 중국 공급망이 트럼프의 십자선에 놓이게 되었습니다.",
 "last": "2026-11-02"
 },
+"Vietnam, Austria promote cooperation in quantum technology": {
+"ko": "베트남, 오스트리아, 양자 기술 협력 촉진",
+"last": "2026-12-05"
+},
 "Vietnam, Azerbaijan explore new trade corridors and energy partnerships": {
 "ko": "베트남, 아제르바이잔, 새로운 무역 통로와 에너지 파트너십 모색",
 "last": "2026-11-23"
@@ -45929,11 +46645,15 @@
 },
 "Vietnam, UAE expand cooperation in trade, investment and technology": {
 "ko": "베트남, UAE와 무역, 투자, 기술 협력 확대",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Vietnam, US Atlas Air move toward stronger aviation and logistics cooperation": {
 "ko": "베트남, 미국 Atlas Air가 더욱 강력한 항공 및 물류 협력을 향해 나아가고 있습니다.",
 "last": "2026-11-13"
+},
+"Vietnam, Uruguay step up cooperation across multiple fields": {
+"ko": "베트남, 우루과이, 다양한 분야에서 협력 강화",
+"last": "2026-12-05"
 },
 "Vietnam, Vanuatu boost multifaceted cooperation": {
 "ko": "베트남, 바누아투, 다각적 협력 강화",
@@ -46027,6 +46747,10 @@
 "ko": "베트남 지방은 스웨덴과 덴마크에서 의료 훈련을 계획하고 있습니다.",
 "last": "2026-11-18"
 },
+"Vietnamese tea culture showcased at Myungwon World Tea Festival 2026": {
+"ko": "2026 명원세계차축제에서 선보이는 베트남 차문화",
+"last": "2026-12-05"
+},
 "Vietnamese youth explore China-Vietnam friendship during 'Red Study Tour' in Yunnan": {
 "ko": "운남성 '레드 스터디 투어' 중 베트남 청년들, 중국-베트남 우호 탐구",
 "last": "2026-11-21"
@@ -46042,6 +46766,10 @@
 "Vietnam–Denmark Comprehensive Strategic Partnership: Investor Outlook": {
 "ko": "베트남-덴마크 포괄적인 전략적 파트너십: 투자자 전망",
 "last": "2026-10-22"
+},
+"Vietnam–Vanuatu ties must go deeper, with practical benefits: Deputy FM": {
+"ko": "베트남-바누아투 관계는 실질적인 이점을 통해 더욱 깊어져야 합니다: Deputy FM",
+"last": "2026-12-05"
 },
 "Vietnam’s Draft Market Decree Signals Push for Investment and Modernisation": {
 "ko": "베트남 초안 시장 법령, 투자와 현대화 추진 신호",
@@ -46235,13 +46963,13 @@
 "ko": "카자흐스탄의 유권자 투표율은 Maslikhat 선거에서 58.55%에 도달했습니다.",
 "last": "2026-11-30"
 },
-"Voters in Oil-Rich Alberta Reject Leaving Canada": {
-"ko": "석유가 풍부한 앨버타 주의 유권자들은 캐나다를 떠나는 것을 거부합니다.",
-"last": "2026-10-20"
-},
 "Vujanović: We should turn to the international court and thus resolve the border issue with Croatia on Prevlaka": {
 "ko": "Vujanović: 우리는 국제 법원에 호소하여 프레블라카(Prevlaka)에서 크로아티아와의 국경 문제를 해결해야 합니다.",
 "last": "2026-11-22"
+},
+"Vučić’s party to boycott Serbia’s presidential election": {
+"ko": "부치치당, 세르비아 대선 보이콧 선언",
+"last": "2026-12-05"
 },
 "Vyacheslav Kim reclaims top spot on Kazakhstan’s most influential list": {
 "ko": "Vyacheslav Kim이 카자흐스탄의 가장 영향력 있는 목록에서 1위를 되찾았습니다.",
@@ -46391,6 +47119,10 @@
 "ko": "워싱턴 정책 주간: 미국은 제재와 봉쇄를 통해 이란에 대한 압박을 계속하고 있습니다.",
 "last": "2026-12-01"
 },
+"Washington Update: Sustainable Energy & Infrastructure — December 2026": {
+"ko": "워싱턴 업데이트: 지속 가능한 에너지 및 인프라 — 2026년 12월",
+"last": "2026-12-05"
+},
 "Washington orders US embassy staff, families to leave Saudi Arabia": {
 "ko": "워싱턴, 미국 대사관 직원과 가족들에게 사우디아라비아 떠나라고 명령",
 "last": "2026-10-22"
@@ -46466,6 +47198,10 @@
 "We were there when Serbia's student movement toppled the government": {
 "ko": "우리는 세르비아 학생 운동이 정부를 무너뜨렸을 때 그곳에 있었습니다.",
 "last": "2026-11-04"
+},
+"We will not participate in presidential election: Vucic": {
+"ko": "우리는 대선에 참여하지 않을 것이다: 부치치",
+"last": "2026-12-05"
 },
 "Weak growth threatens Thailand’s hopes of becoming Asia’s fifth tiger": {
 "ko": "성장 둔화로 아시아의 다섯 번째 호랑이가 되려는 태국의 희망이 위협받고 있습니다.",
@@ -46586,6 +47322,10 @@
 "What Donald Trump needs to understand about China and Taiwan": {
 "ko": "도널드 트럼프가 중국과 대만에 대해 이해해야 할 것",
 "last": "2026-11-12"
+},
+"What Egypt and America are building together": {
+"ko": "이집트와 미국이 함께 만들어가는 것",
+"last": "2026-12-05"
 },
 "What Germany’s schools taught a Globe reporter about education in America": {
 "ko": "독일 학교가 미국 교육에 관해 글로브 기자에게 가르친 것",
@@ -47235,10 +47975,6 @@
 "ko": "일부 운전자가 가장 좋아하는 미쉐린 타이어로 CrossClimate2를 선택하는 이유",
 "last": "2026-11-01"
 },
-"Why Spain’s Left missed the chance to unite ahead of November’s snap election": {
-"ko": "스페인의 좌파가 11월 SNAP 선거를 앞두고 단결의 기회를 놓친 이유",
-"last": "2026-10-20"
-},
 "Why Spain’s far-right surge is being watched by Putin": {
 "ko": "푸틴이 스페인의 극우파 급증을 감시하는 이유",
 "last": "2026-11-23"
@@ -47254,6 +47990,10 @@
 "Why Xi’s brief APEC handshake with Takaichi reflects a frozen China-Japan relationship": {
 "ko": "시과 다카이치의 짧은 APEC 악수가 얼어붙은 중일 관계를 반영하는 이유",
 "last": "2026-11-25"
+},
+"Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia?": {
+"ko": "민주당은 왜 사우디아라비아와 트럼프의 핵 협상을 막으려고 하는가?",
+"last": "2026-12-05"
 },
 "Why are French police so violent? Their job is to protect the state, not the people": {
 "ko": "프랑스 경찰은 왜 그렇게 폭력적일까요? 그들의 임무는 국민이 아닌 국가를 보호하는 것입니다.",
@@ -47375,6 +48115,10 @@
 "ko": "무역전쟁 2.0 이후 더 많은 중국 기업들이 베트남보다 태국을 주목하는 이유",
 "last": "2026-10-21"
 },
+"Why more Sri Lankans choose Germany for vocational training": {
+"ko": "더 많은 스리랑카인들이 직업 훈련을 위해 독일을 선택하는 이유",
+"last": "2026-12-05"
+},
 "Why organ donation is testing public trust in Vietnam": {
 "ko": "장기 기증이 베트남에 대한 대중의 신뢰를 시험하는 이유",
 "last": "2026-10-28"
@@ -47390,6 +48134,10 @@
 "Why the Netherlands Must Hold the Line on ASML": {
 "ko": "네덜란드가 ASML에 대해 입장을 고수해야 하는 이유",
 "last": "2026-10-28"
+},
+"Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint": {
+"ko": "러시아의 고립된 칼리닌그라드가 나토의 발화점으로 다시 주목받는 이유",
+"last": "2026-12-05"
 },
 "Why the end of Pedro Sánchez’s tenure in Spain has thrilled Trump and Europe’s far right": {
 "ko": "페드로 산체스의 스페인 임기가 끝나자 트럼프와 유럽 극우파가 흥분한 이유",
@@ -47511,6 +48259,10 @@
 "ko": "터키는 예멘 반군과 싸우기 위해 사우디아라비아에 군대를 파견할 것인가?",
 "last": "2026-12-02"
 },
+"Will UAE diplomat Lana Nusseibeh, accused of denying war crimes, be UN's next boss?": {
+"ko": "전쟁 범죄를 부인한 혐의로 기소된 UAE 외교관 라나 누세이베(Lana Nusseibeh)가 유엔의 차기 총장이 될 것인가?",
+"last": "2026-12-05"
+},
 "Will a Fiscal Miracle Happen in Colombia?": {
 "ko": "콜롬비아에서 재정 기적이 일어날 것인가?",
 "last": "2026-11-05"
@@ -47593,7 +48345,7 @@
 },
 "Więcej niż 23 tys. pracowników przerwie pracę w Niemczech. „Zwiększamy presję”": {
 "ko": "23,000명 이상의 직원이 독일에서 일을 그만둘 예정입니다. \"압력을 높이고 있다\"",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Woman Buys 4 All-Season Goodyear Tires. Then A Worker Says Something Shocking During Her Installation Appointment": {
 "ko": "한 여성이 사계절용 Goodyear 타이어 4개를 구입했습니다. 그러자 한 직원이 설치 약속 중에 충격적인 말을 했습니다.",
@@ -47634,6 +48386,10 @@
 "Woodside natural gas project unit paused after Greenpeace protest off Western Australia": {
 "ko": "웨스턴오스트레일리아주 그린피스 시위 이후 우드사이드 천연가스 프로젝트 부서 일시 중단",
 "last": "2026-10-21"
+},
+"Woolworths says 14 million Australian customers' data exposed in cyber breach": {
+"ko": "Woolworths는 1,400만 명의 호주 고객 데이터가 사이버 침해에 노출되었다고 밝혔습니다.",
+"last": "2026-12-05"
 },
 "Worker Killed in Drone Strike on Ukraine Nuclear Plant, Says IAEA": {
 "ko": "IAEA \"우크라이나 원전 드론 공격으로 근로자 사망\"",
@@ -47690,10 +48446,6 @@
 "World Green Economy Organisation reviews UAE’s pioneering sustainability initiatives": {
 "ko": "세계녹색경제기구(World Green Economy Organization)는 UAE의 선구적인 지속 가능성 이니셔티브를 검토합니다.",
 "last": "2026-11-18"
-},
-"World Juniors stock watch: Risers to make Canada, USA and Sweden rosters - The Athletic": {
-"ko": "월드 주니어스 스톡 워치: 캐나다, 미국, 스웨덴 로스터를 만들기 위한 라이저 - 더 애슬레틱",
-"last": "2026-10-20"
 },
 "World Kangaroo Day: How climate change impacts Australia’s macropods": {
 "ko": "세계 캥거루의 날: 기후 변화가 호주의 거대 동물에 미치는 영향",
@@ -47817,11 +48569,11 @@
 },
 "Xiaomi Begins Selling EVs Outside China in UAE": {
 "ko": "Xiaomi, UAE에서 중국 이외 지역의 EV 판매 시작",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Xiaomi’s 1,548 hp electric supercar is going global, starting in the UAE": {
 "ko": "Xiaomi의 1,548마력 전기 슈퍼카가 UAE를 시작으로 전 세계로 진출합니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Xiaomi’s 5C charging pile spotted as young automaker aims to create its own network": {
 "ko": "샤오미의 5C 충전 파일은 젊은 자동차 제조사가 자체 네트워크 구축을 목표로 하는 가운데 포착됐다.",
@@ -47953,7 +48705,7 @@
 },
 "Zamykane zakłady, zwolnienia grupowe. Ministerstwo pracy reaguje na protest": {
 "ko": "공장 폐쇄, 집단 해고. 노동부, 항의에 응하다",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "Zapatistas begin a ‘Tour for Life’ from Chiapas to Mexico City to meet with families of disappeared": {
 "ko": "사파티스타들은 실종자 가족들을 만나기 위해 치아파스에서 멕시코 시티까지 '인생 투어'를 시작합니다.",
@@ -48039,6 +48791,10 @@
 "ko": "젤렌스키는 트럼프가 푸틴에게 '철수'를 촉구하자 러시아의 대규모 공격을 경고했다.",
 "last": "2026-12-01"
 },
+"Zellige mosaic row puts Unesco in the middle of Morocco-Algeria rivalry": {
+"ko": "Zellige 모자이크 행으로 인해 유네스코가 모로코-알제리 경쟁의 한가운데에 놓이게 되었습니다.",
+"last": "2026-12-05"
+},
 "Zvýšení platů o 6 % a 12 miliard navíc. Zdravotnické odbory píšou Babišovi": {
 "ko": "급여 6% 인상, 120억 추가. 보건 조합은 Babiš에게 편지를 보냅니다.",
 "last": "2026-10-24"
@@ -48054,6 +48810,10 @@
 "Zwolnienia grupowe w Krakowie. Ponad 4 tys. osób ma stracić pracę": {
 "ko": "크라쿠프의 집단 해고. 4천명 이상이 일자리를 잃을 것이다",
 "last": "2026-11-10"
+},
+"Zwolnienia grupowe w Mławie potwierdzone. Setki osób stracą pracę": {
+"ko": "Mława의 그룹 정리 해고가 확인되었습니다. 수백명의 사람들이 일자리를 잃을 것이다",
+"last": "2026-12-05"
 },
 "Zwolnienia grupowe w dużym banku. Zapadła decyzja": {
 "ko": "대형은행의 집단해고. 결정이 내려졌습니다",
@@ -48110,10 +48870,6 @@
 "e-ticaret devinden yılın ikinci işten çıkarma kararı": {
 "ko": "전자상거래 대기업, 올해 두 번째 해고 결정",
 "last": "2026-10-27"
-},
-"easyJet adds further connections from the United Kingdom": {
-"ko": "easyJet은 영국에서 더 많은 연결을 추가합니다",
-"last": "2026-10-20"
 },
 "how to transition zero-hour contracts Netherlands 2026: The Employer's Calendar and Budget": {
 "ko": "제로아워 계약을 전환하는 방법 네덜란드 2026: 고용주의 일정 및 예산",
@@ -48205,7 +48961,7 @@
 },
 "ข่าวดีแรงงานไทย! เกาหลีใต้ขึ้นค่าแรงขั้นต่ำปี 70 เป็น 273 บาทต่อชม. ทำงานเดือนละ 209 ชั่วโมง รับกว่า 5.7 หมื่นบาท": {
 "ko": "태국 직장인들에게 희소식! 한국은 2070년 최저임금을 시간당 273바트로 인상했다. 한 달에 209시간 일하면 57,000바트 이상을 벌었습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "จับตา NGO รุกคืบยื่น สส.ส้ม หนุนแรงงานต่างด้าว ตั้งสหภาพแรงงานได้": {
 "ko": "외국인 근로자를 지원하기 위해 오렌지 의원을 제출하려는 NGO의 움직임을 계속 지켜보십시오. 노동조합을 설립할 수 있다",
@@ -48273,11 +49029,11 @@
 },
 "สหภาพแรงงาน ทอท. ยื่นบอร์ด-กอญ. ทบทวนโบนัสปี 69 ขอไม่ต่ำกว่า 5 เท่า": {
 "ko": "AOT노조가 이사회에 제출하였습니다. 2026년 보너스를 검토하고 5번 이상 요청하세요.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "สหภาพแรงงาน ทอท. ร่อนแถลง ยื่นหนังสือบอร์ด ขอจ่ายโบนัสไม่ต่ำกว่า 5 เดือน": {
 "ko": "AOT 노동조합은 성명서를 발표하고 이사회에 5개월 이상 보너스 지급을 요청하는 서한을 제출했다.",
-"last": "2026-12-02"
+"last": "2026-12-05"
 },
 "สหภาพแรงงานรัฐวิสาหกิจ ชื่นชม กกท. แก้ไขปัญหาอย่างโปร่งใสและเป็นธรรมให้พนักงานทุกคน": {
 "ko": "국영기업노동조합(State Enterprise Workers Union)은 모든 직원을 위한 투명성과 공정성으로 문제를 해결한 SAT를 칭찬합니다.",
@@ -48358,6 +49114,10 @@
 "‘Beauty’ Pervades Germany’s Enjoy Jazz Festival": {
 "ko": "독일 엔조이 재즈 페스티벌에 '아름다움'이 스며들다",
 "last": "2026-10-30"
+},
+"‘Betrayal against country’: Malaysia education minister condemns exam paper leak affecting over 420,000 students": {
+"ko": "'국가에 대한 배신': 말레이시아 교육부 장관, 42만 명 이상의 학생에게 영향을 미치는 시험지 유출 비난",
+"last": "2026-12-05"
 },
 "‘Better late than never,’ says Foreign Minister Balakrishnan on first Pakistan visit by Singapore leader in two decades": {
 "ko": "20년 만에 싱가포르 지도자의 첫 파키스탄 방문에 발라크리슈난 외무장관이 \"안하는 것보다는 늦는 것이 낫다\"고 말했다.",
@@ -48637,7 +49397,7 @@
 },
 "‘Very discouraging’: Immigrants in Spain worry after the election results": {
 "ko": "'매우 낙담': 스페인 이민자들은 선거 결과에 대해 걱정하고 있습니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade": {
 "ko": "'민주주의의 승리': 대만 집권당, 10년 만에 최고의 결과 확보",
@@ -48646,6 +49406,10 @@
 "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan": {
 "ko": "'전쟁은 내일 끝날 수 있다': 사우디 주도 연합군, 후티 반군에 유엔 계획 동참 촉구",
 "last": "2026-11-30"
+},
+"‘We are 100% driven by sunlight’ – Red Sea Global on Saudi Arabia’s tourism model": {
+"ko": "'우리는 100% 햇빛에 의해 움직인다' – 사우디아라비아의 관광 모델에 대한 Red Sea Global",
+"last": "2026-12-05"
 },
 "‘We are not your bank’: Azerbaijani outlet signals limits to Turkey ties": {
 "ko": "'우리는 당신의 은행이 아닙니다': 아제르바이잔 콘센트는 터키 관계에 대한 제한 신호를 보냅니다.",
@@ -48849,7 +49613,7 @@
 },
 "トヨタが春闘の労使協議を前倒し開催 危機感を共有、申し入れは2月 [愛知県] [春闘]": {
 "ko": "도요타가 춘투 노사 협의를 앞당겨 개최 위기감을 공유, 신청은 2월 [아이치현] [춘투]",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "バングラデシュ、縫製業界の最低賃金上げ 要求に届かず抗議再燃": {
 "ko": "방글라데시, 봉제 업계의 최저 임금 인상 요구에 도달하지 않고 항의 재연",
@@ -48903,6 +49667,10 @@
 "ko": "중소기업의 임금 인상률 4.52%, 두드러지는 방위적 임금 인상",
 "last": "2026-12-01"
 },
+"乌拉圭总工会代表团来校考察交流": {
+"ko": "우루과이 총노동조합 대표단이 학교를 방문하여 점검 및 교류를 하였음",
+"last": "2026-12-05"
+},
 "亚军！江门市教育工会教职工网球队“网”出精彩": {
 "ko": "준우승! 장먼시 교육연합 교직원 테니스팀이 네트에서 눈부신 활약을 펼쳤습니다.",
 "last": "2026-11-03"
@@ -48943,6 +49711,10 @@
 "ko": "하얼빈공업대학 제12기 노동조합위원회 제9차 전원회의를 개최",
 "last": "2026-11-10"
 },
+"四川12月起上调最低工资标准": {
+"ko": "쓰촨성, 12월부터 최저임금 기준 인상",
+"last": "2026-12-05"
+},
 "回答企業の半数近くが「最賃引き上げペース速すぎる」民間調査 岡山 [岡山県] [春闘]": {
 "ko": "회답 기업의 절반 근처가 「최임 인상 페이스 너무 빠르다」민간 조사 오카야마 [오카야마현] [춘투]",
 "last": "2026-11-26"
@@ -48965,7 +49737,7 @@
 },
 "工会多措并举加强劳动者权益保障": {
 "ko": "노동조합은 근로자의 권익 보호를 강화하기 위해 다양한 조치를 취합니다.",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "工资单之外的社保：没有稳定雇主的劳动者，缴费应该如何分担": {
 "ko": "급여 이상의 사회 보장: 안정적인 고용주가 없는 근로자들 사이에 기여금을 어떻게 공유해야 합니까?",
@@ -48997,7 +49769,7 @@
 },
 "来春闘は「6％中心、5％以上」の賃上げを 連合、目標を正式決定": {
 "ko": "내춘투는 '6%중심, 5%이상'의 임금 인상을 연합, 목표를 정식 결정",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "果洛机场工会开展职工厨艺大赛": {
 "ko": "Guoluo 공항 노동 조합, 직원 요리 대회 개최",
@@ -49057,7 +49829,7 @@
 },
 "穷人交社保、富人交税：中国“盯上”所有人的钱包": {
 "ko": "가난한 사람은 사회보장을 내고 부자는 세금을 낸다: 중국은 모든 사람의 지갑을 “표적”으로 삼는다",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "美光劳资纠纷峰回路转！称与台中工会已达成协议": {
 "ko": "마이크론의 노사분쟁은 더욱 악화되고 있다! 타이중 노동조합과 합의했다고 밝혔습니다",
@@ -49079,6 +49851,10 @@
 "ko": "중요 뉴스 논평 - 프랑스의 사회적 불만이 더욱 수렴되고 있습니다. 오늘의 노동 조합 파업과 시위, 구식 및 신형 노란색 조끼, 학생, 공공 및 민간 부문 등.",
 "last": "2026-11-09"
 },
+"診療報酬改定後、医療機関の賃上げ率4.11％ 厚労省が公表": {
+"ko": "진료 보수 개정 후, 의료 기관의 임금 인상률 4.11% 후생 노동성이 공표",
+"last": "2026-12-05"
+},
 "订立劳动合同需要注意哪些地方呢？来看市人社局的解答→": {
 "ko": "근로계약을 체결할 때 주의할 점은 무엇인가요? 지방자치단체 인사사회보장국의 답변 보기→",
 "last": "2026-11-04"
@@ -49097,7 +49873,7 @@
 },
 "賃上げ税制維持の提言、「しっかりフォロー」と城内経財相 成長会議で": {
 "ko": "임금 인상 세제 유지 제언, \"확실히 팔로우\"와 성내경 재상 성장 회의에서",
-"last": "2026-12-04"
+"last": "2026-12-05"
 },
 "賃上げ阻む非正規化と労組の弱体化 分断され、抵抗できぬ労働者 [春闘]": {
 "ko": "임금 인상을 막는 비정규화와 노조의 약체화 분단되어 저항할 수 없는 노동자 [춘투]",
